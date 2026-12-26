@@ -1,0 +1,11 @@
+.venv/
+venv/
+**/__pycache__/
+*.pyc
+.DS_Store
+env/
+*.egg-info/
+.pytest_cache/
+raw/injuries/*.parquet
+raw/injuries/reports_daily_*
+# Dated DARKO CSVs are useful to commit for the POC UI

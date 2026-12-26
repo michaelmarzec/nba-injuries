@@ -1,0 +1,187 @@
+{
+  "season": "2026-27",
+  "as_of": "2026-12-26",
+  "full_season": false,
+  "teams": [
+    {
+      "abbr": "SAS",
+      "wins": 27,
+      "losses": 6,
+      "gp": 33
+    },
+    {
+      "abbr": "BOS",
+      "wins": 23,
+      "losses": 8,
+      "gp": 31
+    },
+    {
+      "abbr": "LAL",
+      "wins": 23,
+      "losses": 8,
+      "gp": 31
+    },
+    {
+      "abbr": "HOU",
+      "wins": 22,
+      "losses": 8,
+      "gp": 30
+    },
+    {
+      "abbr": "MEM",
+      "wins": 21,
+      "losses": 11,
+      "gp": 32
+    },
+    {
+      "abbr": "MIN",
+      "wins": 21,
+      "losses": 11,
+      "gp": 32
+    },
+    {
+      "abbr": "MIA",
+      "wins": 20,
+      "losses": 11,
+      "gp": 31
+    },
+    {
+      "abbr": "PHI",
+      "wins": 20,
+      "losses": 11,
+      "gp": 31
+    },
+    {
+      "abbr": "ATL",
+      "wins": 18,
+      "losses": 11,
+      "gp": 29
+    },
+    {
+      "abbr": "DAL",
+      "wins": 18,
+      "losses": 11,
+      "gp": 29
+    },
+    {
+      "abbr": "DEN",
+      "wins": 17,
+      "losses": 12,
+      "gp": 29
+    },
+    {
+      "abbr": "DET",
+      "wins": 17,
+      "losses": 13,
+      "gp": 30
+    },
+    {
+      "abbr": "OKC",
+      "wins": 17,
+      "losses": 14,
+      "gp": 31
+    },
+    {
+      "abbr": "POR",
+      "wins": 17,
+      "losses": 14,
+      "gp": 31
+    },
+    {
+      "abbr": "ORL",
+      "wins": 15,
+      "losses": 14,
+      "gp": 29
+    },
+    {
+      "abbr": "PHX",
+      "wins": 15,
+      "losses": 15,
+      "gp": 30
+    },
+    {
+      "abbr": "GSW",
+      "wins": 15,
+      "losses": 16,
+      "gp": 31
+    },
+    {
+      "abbr": "NYK",
+      "wins": 15,
+      "losses": 16,
+      "gp": 31
+    },
+    {
+      "abbr": "CLE",
+      "wins": 14,
+      "losses": 17,
+      "gp": 31
+    },
+    {
+      "abbr": "CHI",
+      "wins": 13,
+      "losses": 17,
+      "gp": 30
+    },
+    {
+      "abbr": "IND",
+      "wins": 13,
+      "losses": 17,
+      "gp": 30
+    },
+    {
+      "abbr": "TOR",
+      "wins": 12,
+      "losses": 18,
+      "gp": 30
+    },
+    {
+      "abbr": "WAS",
+      "wins": 12,
+      "losses": 20,
+      "gp": 32
+    },
+    {
+      "abbr": "CHA",
+      "wins": 11,
+      "losses": 18,
+      "gp": 29
+    },
+    {
+      "abbr": "BKN",
+      "wins": 11,
+      "losses": 19,
+      "gp": 30
+    },
+    {
+      "abbr": "UTA",
+      "wins": 8,
+      "losses": 23,
+      "gp": 31
+    },
+    {
+      "abbr": "NOP",
+      "wins": 8,
+      "losses": 24,
+      "gp": 32
+    },
+    {
+      "abbr": "LAC",
+      "wins": 6,
+      "losses": 23,
+      "gp": 29
+    },
+    {
+      "abbr": "MIL",
+      "wins": 5,
+      "losses": 27,
+      "gp": 32
+    },
+    {
+      "abbr": "SAC",
+      "wins": 4,
+      "losses": 25,
+      "gp": 29
+    }
+  ]
+}

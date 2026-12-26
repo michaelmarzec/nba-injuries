@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NBA Team Injuries | Wins Lost</title>
+  <meta name="description" content="NBA injury impact for one team: wins, minutes, games, and salary lost, with player-level absences." />
+  <link rel="canonical" href="https://nbainjury.app/team.html" />
+  <link rel="stylesheet" href="styles.css?v=13" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="card team-hero">
+      <p class="back"><a href="index.html" id="backLink">← All teams</a></p>
+      <h1 class="header" id="teamTitle">Team</h1>
+      <p class="sub-header" id="teamQuestion">How many wins has injury cost this team?</p>
+      <p class="sub-sub" id="teamLede"></p>
+      <div class="year_select_nav" style="margin-bottom: 16px">
+        <label for="seasonSelect">Season:</label>
+        <select id="seasonSelect"></select>
+      </div>
+      <div class="mode-quiet" style="justify-content: center; margin-top: 8px" role="group" aria-label="Absence definition">
+        <span class="mode-quiet-label">Count as missed:</span>
+        <button type="button" data-mode="injury" class="active">Injury reports</button>
+        <button type="button" data-mode="gp">All missed games</button>
+      </div>
+      <div class="stat-row" id="statRow"></div>
+    </header>
+
+    <section class="card chart-panel">
+      <div class="chart-toolbar">
+        <p class="chart-toolbar-label">Chart</p>
+        <div class="metric-toggle" role="group" aria-label="Chart metric">
+          <button type="button" data-metric="wins" class="active">Wins</button>
+          <button type="button" data-metric="minutes">Minutes</button>
+          <button type="button" data-metric="games">Games</button>
+          <button type="button" data-metric="dollars">Dollars</button>
+        </div>
+      </div>
+      <canvas id="teamChart" height="100"></canvas>
+      <p class="hint" id="chartHint"></p>
+    </section>
+
+    <section class="card chart-panel" id="playerChartPanel">
+      <canvas id="playerChart" height="110"></canvas>
+      <p class="hint">Stacked by player — who actually drove the lost wins, minutes, games, or dollars.</p>
+    </section>
+
+    <section class="team-grid">
+      <div class="card">
+        <h2 class="panel-title">Contributors</h2>
+        <div class="table-wrap">
+          <table id="contribTable">
+            <thead>
+              <tr>
+                <th data-sort="player">Player</th>
+                <th data-sort="games_out">Games out</th>
+                <th data-sort="minutes">Minutes</th>
+                <th data-sort="dpm_avg">DPM avg</th>
+                <th data-sort="wins_lost">Wins lost</th>
+                <th data-sort="dollars_lost">$ lost</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h2 class="panel-title" id="absenceHeading">Biggest absences</h2>
+        <div class="table-wrap">
+          <table id="absenceTable">
+            <thead>
+              <tr>
+                <th data-sort="date">Date</th>
+                <th data-sort="player">Player</th>
+                <th data-sort="dpm">DPM</th>
+                <th data-sort="minutes">Min</th>
+                <th data-sort="wins_lost">Wins</th>
+                <th data-sort="dollars_lost">$</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="card table-panel">
+      <h2 class="panel-title">All absences</h2>
+      <div class="table-wrap">
+        <table id="allAbsencesTable">
+          <thead>
+              <tr>
+                <th data-sort="date">Date</th>
+                <th data-sort="player">Player</th>
+                <th data-sort="dpm">DPM</th>
+                <th data-sort="minutes">Minutes</th>
+                <th data-sort="wins_lost">Wins lost</th>
+                <th data-sort="dollars_lost">$ lost</th>
+                <th data-sort="reason">Reason</th>
+              </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card glossary method" id="methodology">
+      <p id="methodBlurb"></p>
+      <p>
+        <strong>DARKO DPM</strong> is a player-impact rating versus league average.
+        Replacement here is that average player (DPM = 0.0).
+      </p>
+      <p class="credits"><span id="updatedAt"></span></p>
+    </section>
+
+    <footer class="footer">
+      <p><a href="index.html" id="backHome">← NBA Injuries</a></p>
+    </footer>
+  </div>
+  <script src="team.js?v=17"></script>
+</body>
+</html>

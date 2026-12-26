@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NBA Injuries | Wins Lost to Injury</title>
+  <meta name="description" content="NBA injuries by team: wins, minutes, games, and salary lost when players sit, measured with DARKO DPM versus a league-average replacement." />
+  <link rel="canonical" href="https://nbainjury.app/" />
+  <meta property="og:title" content="NBA Injuries | Wins Lost to Injury" />
+  <meta property="og:description" content="See how many wins each NBA team lost to injury, with revised standings if those players had been healthy." />
+  <meta property="og:url" content="https://nbainjury.app/" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css?v=13" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="card">
+      <h1 class="header">NBA Injuries</h1>
+      <p class="sub-header">How many wins has injury cost each team?</p>
+      <p class="sub-sub">
+        Measured by Minutes, Games, Wins, and Dollars using
+        <a href="https://www.darko.app/" target="_blank" rel="noopener">DARKO DPM</a>.
+      </p>
+      <div class="year_select_nav">
+        <label for="seasonSelect">Season:</label>
+        <select id="seasonSelect"></select>
+        <label for="teamSelect">Go to a team:</label>
+        <select id="teamSelect">
+          <option value="">Choose a team…</option>
+        </select>
+      </div>
+      <nav class="toc" aria-label="On this page">
+        <span class="toc-label">On this page</span>
+        <a href="#leaderboard">Team Table</a>
+        <a href="#chart">Team Graph</a>
+        <a href="#standingsPanel">Revised Standings</a>
+        <a href="#methodology">Methodology</a>
+      </nav>
+    </header>
+
+    <section class="card flash-facts" id="flashFacts" aria-live="polite">
+      <div class="flash-head">
+        <h4 class="flash-facts-title">Season snapshot</h4>
+        <div class="mode-quiet" role="group" aria-label="Absence definition">
+          <span class="mode-quiet-label">Count as missed:</span>
+          <button type="button" data-mode="injury" class="active">Injury reports</button>
+          <button type="button" data-mode="gp">All missed games</button>
+        </div>
+      </div>
+      <div class="flash-summary" id="flashSummary"></div>
+      <div class="flash-facts-grid" id="flashFactsGrid"></div>
+    </section>
+
+    <section class="card table-panel" id="leaderboard">
+      <div class="panel-head">
+        <h2 class="panel-title">Team Table</h2>
+      </div>
+      <div class="table-wrap">
+        <table id="teamTable">
+          <thead>
+            <tr>
+              <th data-sort="name">Team</th>
+              <th data-sort="wins_lost">Wins lost</th>
+              <th data-sort="minutes_lost">Minutes lost</th>
+              <th data-sort="games_lost">Player-games</th>
+              <th data-sort="dollars_lost">$ lost</th>
+              <th data-sort="top_contributor">Top Contributor (Wins)</th>
+              <th class="row-go" aria-hidden="true"></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card chart-panel" id="chart">
+      <div class="chart-toolbar">
+        <h2 class="panel-title chart-heading">Team Graph</h2>
+        <div class="metric-toggle" role="group" aria-label="Chart metric">
+          <button type="button" data-metric="wins" class="active">Wins</button>
+          <button type="button" data-metric="minutes">Minutes</button>
+          <button type="button" data-metric="games">Games</button>
+          <button type="button" data-metric="dollars">Dollars</button>
+        </div>
+      </div>
+      <canvas id="cumChart" height="120"></canvas>
+      <p class="hint" id="chartHint">Hover a team for player breakdown. Click a team to open its page. Click a legend name to isolate that team.</p>
+    </section>
+
+    <section class="card table-panel" id="standingsPanel">
+      <div class="panel-head">
+        <h2 class="panel-title">Revised Standings</h2>
+        <div class="metric-toggle standings-conf" role="group" aria-label="Standings conference">
+          <button type="button" data-conf="all" class="active">League</button>
+          <button type="button" data-conf="east">East</button>
+          <button type="button" data-conf="west">West</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table id="standingsTable">
+          <thead>
+            <tr>
+              <th data-sort="actualRank">#</th>
+              <th data-sort="name">Team</th>
+              <th data-sort="wins">Actual</th>
+              <th data-sort="wins_lost">Wins lost</th>
+              <th data-sort="adjWins">If healthy</th>
+              <th data-sort="adjRank">If-healthy rank</th>
+              <th data-sort="move">Move</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div id="teamTip" class="team-tip hidden" role="tooltip"></div>
+
+    <section class="card glossary method" id="methodology">
+      <h4>Methodology</h4>
+      <p id="methodBlurb"></p>
+      <p>
+        <strong>DARKO DPM</strong> is a player-impact rating in points per 100 possessions
+        versus league average. This site uses an <strong>average replacement</strong>:
+        DPM = 0.0. If a +4.0 player sits, those minutes are treated as if filled by a
+        league-average player — not the actual next man up.
+      </p>
+      <p>
+        Open a team by clicking its name in a table, clicking the row, or using
+        <strong>Go to a team</strong> at the top. Hover a Team Table row for the injury mix.
+        <strong>Top Contributor (Wins)</strong> is the player who cost the team the most wins.
+      </p>
+      <p id="standingsMethod">
+        Revised Standings add each team’s estimated wins lost back to the actual record.
+        A team that lost 7 wins gets about 7 wins back; a team that lost 1 win gets about
+        1 win back. If-healthy wins are rounded to the nearest whole win, and 0.5 rounds up.
+        Losses are games played minus those wins, so every team still has 82 games.
+        Because each team is restored on its own, league if-healthy wins can add up to
+        more than the actual season total. League view ranks teams 1–30; East and West
+        rank teams 1–15. Click a column header to sort. This is a first-order what-if,
+        not a full schedule replay.
+      </p>
+      <p class="credits">
+        Injury designations: NBA official reports.
+        <a href="docs/METHODOLOGY.md">Full notes</a>.
+        <span id="updatedAt"></span>
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>POC · vs-average replacement only</p>
+      <p>Author: Michael Marzec</p>
+    </footer>
+  </div>
+  <script src="app.js?v=17"></script>
+</body>
+</html>

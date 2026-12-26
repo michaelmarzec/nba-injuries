@@ -1,0 +1,187 @@
+{
+  "season": "2024-25",
+  "as_of": "2025-04-13",
+  "full_season": true,
+  "teams": [
+    {
+      "abbr": "OKC",
+      "wins": 68,
+      "losses": 14,
+      "gp": 82
+    },
+    {
+      "abbr": "CLE",
+      "wins": 64,
+      "losses": 18,
+      "gp": 82
+    },
+    {
+      "abbr": "BOS",
+      "wins": 61,
+      "losses": 21,
+      "gp": 82
+    },
+    {
+      "abbr": "HOU",
+      "wins": 52,
+      "losses": 30,
+      "gp": 82
+    },
+    {
+      "abbr": "NYK",
+      "wins": 51,
+      "losses": 31,
+      "gp": 82
+    },
+    {
+      "abbr": "DEN",
+      "wins": 50,
+      "losses": 32,
+      "gp": 82
+    },
+    {
+      "abbr": "IND",
+      "wins": 50,
+      "losses": 32,
+      "gp": 82
+    },
+    {
+      "abbr": "LAC",
+      "wins": 50,
+      "losses": 32,
+      "gp": 82
+    },
+    {
+      "abbr": "LAL",
+      "wins": 50,
+      "losses": 32,
+      "gp": 82
+    },
+    {
+      "abbr": "MIN",
+      "wins": 49,
+      "losses": 33,
+      "gp": 82
+    },
+    {
+      "abbr": "GSW",
+      "wins": 48,
+      "losses": 34,
+      "gp": 82
+    },
+    {
+      "abbr": "MEM",
+      "wins": 48,
+      "losses": 34,
+      "gp": 82
+    },
+    {
+      "abbr": "MIL",
+      "wins": 48,
+      "losses": 34,
+      "gp": 82
+    },
+    {
+      "abbr": "DET",
+      "wins": 44,
+      "losses": 38,
+      "gp": 82
+    },
+    {
+      "abbr": "ORL",
+      "wins": 41,
+      "losses": 41,
+      "gp": 82
+    },
+    {
+      "abbr": "ATL",
+      "wins": 40,
+      "losses": 42,
+      "gp": 82
+    },
+    {
+      "abbr": "SAC",
+      "wins": 40,
+      "losses": 42,
+      "gp": 82
+    },
+    {
+      "abbr": "CHI",
+      "wins": 39,
+      "losses": 43,
+      "gp": 82
+    },
+    {
+      "abbr": "DAL",
+      "wins": 39,
+      "losses": 43,
+      "gp": 82
+    },
+    {
+      "abbr": "MIA",
+      "wins": 37,
+      "losses": 45,
+      "gp": 82
+    },
+    {
+      "abbr": "PHX",
+      "wins": 36,
+      "losses": 46,
+      "gp": 82
+    },
+    {
+      "abbr": "POR",
+      "wins": 36,
+      "losses": 46,
+      "gp": 82
+    },
+    {
+      "abbr": "SAS",
+      "wins": 34,
+      "losses": 48,
+      "gp": 82
+    },
+    {
+      "abbr": "TOR",
+      "wins": 30,
+      "losses": 52,
+      "gp": 82
+    },
+    {
+      "abbr": "BKN",
+      "wins": 26,
+      "losses": 56,
+      "gp": 82
+    },
+    {
+      "abbr": "PHI",
+      "wins": 24,
+      "losses": 58,
+      "gp": 82
+    },
+    {
+      "abbr": "NOP",
+      "wins": 21,
+      "losses": 61,
+      "gp": 82
+    },
+    {
+      "abbr": "CHA",
+      "wins": 19,
+      "losses": 63,
+      "gp": 82
+    },
+    {
+      "abbr": "WAS",
+      "wins": 18,
+      "losses": 64,
+      "gp": 82
+    },
+    {
+      "abbr": "UTA",
+      "wins": 17,
+      "losses": 65,
+      "gp": 82
+    }
+  ]
+}

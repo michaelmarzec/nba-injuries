@@ -1,0 +1,525 @@
+Player,Team,DPM,ODPM,DDPM,MPG,Salary
+Nikola Jokic,Denver Nuggets,7.14246,5.13811,2.00435,33.9798,59033114
+Shai Gilgeous-Alexander,Oklahoma City Thunder,6.38839,5.68379,0.704604,33.2136,40806150
+Victor Wembanyama,San Antonio Spurs,6.2903,3.71786,2.57244,33.14,16868246
+Kawhi Leonard,Toronto Raptors,5.65432,4.74398,0.910339,29.1505,50300000
+Luka Doncic,Los Angeles Lakers,5.21826,5.11386,0.104399,34.5145,49800000
+Giannis Antetokounmpo,Miami Heat,4.75685,3.21639,1.54046,31.7689,58456566
+Anthony Edwards,Minnesota Timberwolves,4.69641,5.02148,-0.325071,32.7811,48924624
+Jayson Tatum,Boston Celtics,4.44148,4.06173,0.379756,34.0197,58456566
+Kevin Durant,Houston Rockets,4.19947,3.50147,0.698008,35.5053,43902439
+Joel Embiid,Philadelphia 76ers,4.12755,2.83102,1.29653,33.1655,58100000
+Chet Holmgren,Oklahoma City Thunder,4.0994,1.51559,2.58381,28.6343,41500000
+Donovan Mitchell,Cleveland Cavaliers,4.07497,4.58873,-0.513757,34.4363,50105628
+Cade Cunningham,Detroit Pistons,4.02915,3.44597,0.583185,36.0381,50105628
+OG Anunoby,New York Knicks,3.47842,1.85566,1.62277,32.3468,42500000
+Jamal Murray,Denver Nuggets,3.46584,4.12044,-0.654599,35.9706,50105628
+Karl-Anthony Towns,New York Knicks,3.44421,1.96512,1.47909,31.1677,57078728
+Ty Jerome,Memphis Grizzlies,3.11707,3.62966,-0.512591,30.5721,9220050
+Bam Adebayo,Miami Heat,3.09937,1.80031,1.29906,30.057,49800000
+Scottie Barnes,Toronto Raptors,3.01891,1.35067,1.66824,33.2118,41754690
+Jalen Brunson,New York Knicks,3.00784,4.03308,-1.02523,33.8252,37739521
+Aaron Gordon,Denver Nuggets,2.97179,2.49359,0.478208,29.8949,33658037
+Tyrese Maxey,Philadelphia 76ers,2.91335,3.04574,-0.132389,37.8092,40770520
+Evan Mobley,Cleveland Cavaliers,2.77877,1.50046,1.27831,34.2014,50105628
+LaMelo Ball,Minnesota Timberwolves,2.75822,3.31139,-0.553168,29.1913,40770520
+Jarrett Allen,Cleveland Cavaliers,2.75222,0.98483,1.76739,28.7038,28000000
+Isaiah Hartenstein,Oklahoma City Thunder,2.75209,-0.387406,3.13949,22.0192,23148148
+Tyrese Haliburton,Indiana Pacers,2.72278,2.62741,0.0953724,32.5868,48924624
+James Harden,Cleveland Cavaliers,2.71397,3.30602,-0.592052,33.9028,30647619
+Rudy Gobert,Minnesota Timberwolves,2.63611,-1.21075,3.84686,29.3823,36500000
+Stephen Curry,Golden State Warriors,2.58233,4.1523,-1.56997,28.7453,62587158
+Jaylen Brown,Philadelphia 76ers,2.51309,3.22402,-0.710927,35.3068,57078728
+Neemias Queta,Boston Celtics,2.50305,0.174498,2.32855,21.5406,2667944
+Alperen Sengun,Houston Rockets,2.37587,1.21601,1.15986,34.7918,35642202
+Alex Caruso,Oklahoma City Thunder,2.34597,-0.0503724,2.39635,20.8421,19550160
+Robert Williams III,Portland Trail Blazers,2.3421,0.073321,2.26878,16.368,13968254
+Derrick White,Boston Celtics,2.31747,1.3804,0.937073,32.893,30348000
+De'Aaron Fox,San Antonio Spurs,2.31179,2.12684,0.184956,32.2017,49800000
+Jakob Poeltl,Toronto Raptors,2.24034,-0.108634,2.34898,23.2322,19500000
+Jalen Duren,Detroit Pistons,2.23155,1.57964,0.651905,24.2522,40160643
+Ja Morant,Portland Trail Blazers,2.21858,2.43308,-0.214502,25.2655,42166510
+Steven Adams,Houston Rockets,2.18723,-1.23419,3.42142,9.95804,13000000
+Deni Avdija,Portland Trail Blazers,2.10272,2.57992,-0.477206,30.2062,13125000
+Mitchell Robinson,Boston Celtics,2.06612,0.140338,1.92578,20.6161,15044000
+Cason Wallace,Oklahoma City Thunder,2.05095,0.468289,1.58266,24.2024,7420806
+Michael Porter Jr.,Brooklyn Nets,1.9763,2.66325,-0.686955,33.6019,40806150
+Kyrie Irving,Dallas Mavericks,1.96719,2.43667,-0.469479,28.0727,39491282
+Josh Minott,Brooklyn Nets,1.95549,0.611284,1.3442,6.47921,4500000
+Darius Garland,Los Angeles Clippers,1.94095,3.16813,-1.22718,33.3884,42166510
+Jimmy Butler,Golden State Warriors,1.91325,1.46071,0.452543,24.4824,56832773
+LeBron James,Philadelphia 76ers,1.90499,1.77742,0.127576,33.7829,3876529
+Day'Ron Sharpe,Brooklyn Nets,1.88058,0.150124,1.73045,26.2361,10000000
+Devin Booker,Phoenix Suns,1.86561,3.20229,-1.33668,32.937,57078728
+Franz Wagner,Orlando Magic,1.85837,1.87231,-0.0139366,32.2966,41754690
+Paul Reed,Detroit Pistons,1.82639,0.234464,1.59192,21.4619,5602689
+Kristaps Porzingis,Golden State Warriors,1.81685,0.619653,1.1972,23.7339,19512195
+Lauri Markkanen,Utah Jazz,1.81263,1.99991,-0.187275,31.8058,46113154
+Jalen Williams,Oklahoma City Thunder,1.81066,1.56796,0.242702,31.2391,41500000
+Paul George,Boston Celtics,1.76827,0.764071,1.0042,30.5837,54126380
+Onyeka Okongwu,Atlanta Hawks,1.73005,0.279331,1.45072,27.549,16120000
+Anthony Davis,Washington Wizards,1.72934,0.203971,1.52537,31.3314,58456566
+Austin Reaves,Los Angeles Lakers,1.62971,2.77255,-1.14284,34.1251,41240250
+Derrick Jones Jr.,Los Angeles Clippers,1.62662,0.350973,1.27565,28.9214,10476190
+Walker Kessler,Los Angeles Lakers,1.59784,0.680916,0.916923,29.3447,30232558
+Moussa Diabate,Charlotte Hornets,1.55684,0.478753,1.07809,26.1907,2461462
+Fred VanVleet,Houston Rockets,1.55623,0.391594,1.16463,28.3725,25000000
+Nickeil Alexander-Walker,Atlanta Hawks,1.55601,1.51989,0.0361142,30.1402,14403710
+Jalen Suggs,Orlando Magic,1.54659,-0.0450776,1.59167,32.3428,32400000
+CJ McCollum,Atlanta Hawks,1.53649,1.56462,-0.0281308,26.1077,21000000
+Pascal Siakam,Indiana Pacers,1.51759,1.93622,-0.418631,32.2806,48924624
+Stephon Castle,San Antonio Spurs,1.4944,1.61332,-0.118918,31.6572,10015920
+Donovan Clingan,Portland Trail Blazers,1.47255,0.0844643,1.38808,24.7482,7519920
+Payton Pritchard,Boston Celtics,1.46448,2.6676,-1.20312,27.2212,7767857
+Wendell Carter Jr.,Orlando Magic,1.45385,-0.5212,1.97505,29.5147,18102000
+Donte DiVincenzo,Minnesota Timberwolves,1.45354,0.184411,1.26913,22.4115,12535000
+Julian Champagnie,San Antonio Spurs,1.43277,0.807934,0.624836,25.8842,13888889
+Jaren Jackson Jr.,Utah Jazz,1.42343,0.114046,1.30939,29.761,49000000
+Sandro Mamukelashvili,Los Angeles Lakers,1.42229,0.758427,0.663862,21.2024,13000000
+Amen Thompson,Houston Rockets,1.38465,1.02983,0.354814,36.2968,12258609
+Grant Williams,Charlotte Hornets,1.37563,0.387142,0.988487,15.6307,14265750
+Goga Bitadze,Orlando Magic,1.35495,-0.151128,1.50607,13.4985,7608696
+RJ Barrett,Toronto Raptors,1.26851,1.85143,-0.582928,31.842,29616071
+Kon Knueppel,Charlotte Hornets,1.24632,2.321,-1.07468,31.758,10516560
+Zach Edey,Memphis Grizzlies,1.23659,-0.979764,2.21636,22.8267,6332760
+Devin Vassell,San Antonio Spurs,1.21859,0.666619,0.551971,31.8096,27000000
+Ajay Mitchell,Oklahoma City Thunder,1.218,0.884579,0.333424,22.4273,2850000
+Dereck Lively II,Dallas Mavericks,1.20426,-0.432302,1.63656,10.9955,7239131
+Isaiah Joe,Detroit Pistons,1.19141,1.37371,-0.182303,19.4433,11323006
+Javonte Green,Detroit Pistons,1.1847,-0.403741,1.58845,14.9318,3943679
+Brandon Miller,Charlotte Hornets,1.17539,1.73532,-0.559927,31.2171,15104626
+Marcus Smart,Houston Rockets,1.1633,-0.00713749,1.17044,22.9429,6064000
+Paolo Banchero,Orlando Magic,1.15729,1.47433,-0.317042,34.85,41500000
+Toumani Camara,Portland Trail Blazers,1.11931,0.212063,0.90725,27.6114,18080358
+Mouhamed Gueye,Atlanta Hawks,1.10635,-1.00377,2.11012,9.25769,2406205
+Luka Garza,Boston Celtics,1.10577,1.23429,-0.128521,7.53877,2801346
+Collin Gillespie,Phoenix Suns,1.09954,0.390808,0.708733,21.6938,10714286
+Oso Ighodaro,Phoenix Suns,1.02786,-1.06873,2.09659,16.0429,2296271
+Aaron Wiggins,Atlanta Hawks,1.0194,0.50662,0.512778,22.9072,9224300
+Matisse Thybulle,Los Angeles Lakers,1.01761,-1.24489,2.2625,22.1077,2449421
+Tristan Vukcevic,Washington Wizards,1.01661,0.437479,0.579132,12.4503,
+Tobias Harris,San Antonio Spurs,1.00785,0.187046,0.820799,25.3439,15044000
+Jrue Holiday,Portland Trail Blazers,1.00488,1.046,-0.0411188,23.3205,34800000
+Tari Eason,Houston Rockets,0.970767,-0.398155,1.36892,19.1932,14051724
+Moses Moody,Golden State Warriors,0.967395,0.632948,0.334447,28.5104,12500000
+Collin Murray-Boyles,Toronto Raptors,0.945836,0.0531436,0.892693,20.245,6649560
+Ivica Zubac,Indiana Pacers,0.943133,0.169085,0.774048,28.1048,20342140
+Trae Young,Washington Wizards,0.935392,3.03711,-2.10172,33.4297,49488300
+Ausar Thompson,Detroit Pistons,0.93045,-1.00964,1.94009,27.6438,11117925
+Zion Williamson,New Orleans Pelicans,0.926914,1.6409,-0.71399,32.1623,42166510
+Immanuel Quickley,Toronto Raptors,0.926113,1.18054,-0.25443,29.2088,32500000
+Clint Capela,Houston Rockets,0.923457,-2.04978,2.97324,4.79279,7035000
+Oscar Tshiebwe,Houston Rockets,0.915783,0.814484,0.1013,9.18054,2537526
+Ryan Rollins,Milwaukee Bucks,0.911218,1.11736,-0.206144,30.28,4000000
+Jabari Smith Jr.,Houston Rockets,0.9064,0.456667,0.449733,35.1479,23643411
+Keshad Johnson,Miami Heat,0.904857,0.0696213,0.835235,4.29731,
+Coby White,Charlotte Hornets,0.889165,2.16045,-1.27128,23.085,22839506
+Jonathan Isaac,Orlando Magic,0.881123,-1.97957,2.86069,7.74486,10449421
+Miles McBride,New York Knicks,0.874392,0.763269,0.111123,22.7593,3956523
+Dyson Daniels,Atlanta Hawks,0.872994,-0.206843,1.07984,29.187,25000000
+Tyler Herro,Milwaukee Bucks,0.846329,2.29472,-1.44839,31.0414,33000000
+Josh Hart,New York Knicks,0.842471,0.0776595,0.764811,32.2301,20923760
+De'Anthony Melton,Golden State Warriors,0.834239,-0.135846,0.970085,26.37,5477000
+Brandin Podziemski,Golden State Warriors,0.830952,0.556761,0.274191,33.7492,5679459
+Dylan Harper,San Antonio Spurs,0.820154,1.09194,-0.271789,32.3141,12989040
+Reed Sheppard,Houston Rockets,0.813644,0.397244,0.4164,20.369,11108880
+Jalen Johnson,Atlanta Hawks,0.809022,1.1876,-0.378578,31.5501,30000000
+Ron Harper Jr.,Boston Celtics,0.789472,0.234742,0.55473,1.97631,3150752
+DaRon Holmes II,Denver Nuggets,0.782645,0.64596,0.136685,4.15856,3372120
+Gui Santos,Golden State Warriors,0.777143,0.446933,0.33021,29.2901,4629630
+Naz Reid,Charlotte Hornets,0.776016,0.0819295,0.694086,29.4348,23275862
+Justin Champagnie,Washington Wizards,0.768059,0.684895,0.0831643,20.1551,2667944
+Jalen Smith,Chicago Bulls,0.765361,0.15908,0.606281,23.3868,9428571
+Grayson Allen,Charlotte Hornets,0.733411,1.33147,-0.598056,23.2138,18125000
+Luke Kornet,San Antonio Spurs,0.712779,-0.96611,1.67889,14.455,10450000
+Jaylin Williams,Oklahoma City Thunder,0.690536,-0.225098,0.915634,16.2283,7774648
+Desmond Bane,Orlando Magic,0.663706,0.883102,-0.219396,32.5435,39446090
+Deandre Ayton,Washington Wizards,0.629793,-0.578161,1.20795,15.3983,8104000
+Christian Braun,Denver Nuggets,0.603774,0.566077,0.0376972,32.205,21551726
+Cormac Ryan,Milwaukee Bucks,0.594624,0.704322,-0.109698,9.49487,
+Damian Lillard,Portland Trail Blazers,0.573004,1.53856,-0.965553,25.9029,35915403
+Jaden McDaniels,Minnesota Timberwolves,0.55312,-0.300125,0.853246,30.3527,26200001
+Duncan Robinson,Detroit Pistons,0.548723,0.490402,0.0583206,29.0371,15992957
+Dejounte Murray,New Orleans Pelicans,0.542409,0.834949,-0.29254,30.4262,32785071
+Cameron Johnson,Denver Nuggets,0.529064,0.695481,-0.166416,22.8301,23062500
+Kris Dunn,Los Angeles Clippers,0.511546,-0.850447,1.36199,27.7754,5684800
+Ryan Kalkbrenner,Charlotte Hornets,0.510187,-0.41865,0.928837,17.4318,2411090
+Jarred Vanderbilt,Los Angeles Lakers,0.501672,-1.33463,1.8363,2.16266,12428571
+Josh Okogie,Utah Jazz,0.48955,-1.04065,1.5302,5.61416,6000000
+Anthony Black,Orlando Magic,0.488664,-0.733113,1.22178,27.1994,10106316
+Brandon Ingram,Los Angeles Clippers,0.48026,0.750224,-0.269964,29.7327,40000000
+Jordan Walsh,Boston Celtics,0.479023,-0.429747,0.90877,15.829,2406205
+Norman Powell,Chicago Bulls,0.471797,1.376,-0.904199,28.5678,21500000
+Herbert Jones,New Orleans Pelicans,0.469493,-0.579723,1.04922,16.5943,14898786
+Mikal Bridges,New York Knicks,0.467663,0.578131,-0.110468,30.1631,33482145
+John Collins,Detroit Pistons,0.456776,0.10555,0.351226,28.7599,17000000
+Sam Hauser,Boston Celtics,0.451369,0.84954,-0.398171,19.7014,10848215
+Olivier-Maxence Prosper,Memphis Grizzlies,0.447987,0.499431,-0.0514439,3.95256,3500172
+Jose Alvarado,New York Knicks,0.42827,-0.309762,0.738032,13.0499,4500000
+Scotty Pippen Jr.,Memphis Grizzlies,0.404845,-0.0708363,0.475682,17.6872,2461462
+Daniel Gafford,Dallas Mavericks,0.396593,-0.672799,1.06939,21.4065,17263584
+Dean Wade,Philadelphia 76ers,0.39424,-0.504741,0.898981,27.7648,9000000
+Sam Merrill,Cleveland Cavaliers,0.3814,0.964461,-0.583061,22.2047,9160715
+Javon Small,Memphis Grizzlies,0.376735,0.615781,-0.239046,14.1825,
+Tacko Fall,Philadelphia 76ers,0.375219,-1.56959,1.94481,4.03422,1357763
+Trey Murphy III,New Orleans Pelicans,0.343967,1.17782,-0.833849,32.4207,27000000
+Jake LaRavia,Los Angeles Lakers,0.342946,-0.951021,1.29397,12.5615,6000000
+Kyle Filipowski,Utah Jazz,0.338338,0.251714,0.0866237,12.4897,3000000
+Jaxson Hayes,Utah Jazz,0.326153,-0.625083,0.951236,21.4754,6000000
+Josh Green,Utah Jazz,0.308925,-0.433724,0.742649,3.73538,14679012
+Shaedon Sharpe,Portland Trail Blazers,0.296242,1.38237,-1.08613,19.8182,20089287
+Jalen Green,Phoenix Suns,0.293275,1.35361,-1.06034,30.9251,36251166
+Quenton Jackson,Indiana Pacers,0.291614,0.214612,0.0770016,16.2687,
+Karlo Matkovic,New Orleans Pelicans,0.287042,-0.994822,1.28186,6.69068,2296271
+Jordan Goodwin,Phoenix Suns,0.284665,-0.444263,0.728928,20.2191,5864198
+Landry Shamet,New York Knicks,0.262678,-0.108376,0.371054,21.8102,5357143
+Harrison Barnes,San Antonio Spurs,0.255202,0.311631,-0.0564293,9.43299,8000000
+Jamal Shead,Toronto Raptors,0.252532,-0.424821,0.677353,21.6806,2296271
+Myles Turner,Milwaukee Bucks,0.251986,-0.973917,1.2259,28.4954,26584164
+Santi Aldama,Dallas Mavericks,0.239788,0.384826,-0.145038,17.5553,17007043
+Mark Williams,Phoenix Suns,0.226896,0.131307,0.0955885,20.9194,11728395
+Isaiah Jackson,Los Angeles Clippers,0.225735,-0.129428,0.355163,23.6398,7000000
+Jordan Miller,Los Angeles Clippers,0.223507,0.561311,-0.337804,17.5232,5300000
+Julius Randle,Brooklyn Nets,0.219047,0.687767,-0.46872,34.6914,33333334
+Kris Murray,Memphis Grizzlies,0.19787,-1.30513,1.503,7.33324,5315004
+Kenrich Williams,Oklahoma City Thunder,0.190556,-0.488892,0.679448,6.07206,5000000
+Jay Huff,Indiana Pacers,0.178442,-0.747018,0.925459,5.58533,2667944
+Noa Essengue,Chicago Bulls,0.158746,-1.49704,1.65578,8.62873,5701200
+Davion Mitchell,Miami Heat,0.15035,-0.0235867,0.173936,30.7194,12400000
+Dylan Cardwell,Sacramento Kings,0.114596,-1.70228,1.81687,13.0738,
+Keon Ellis,Brooklyn Nets,0.108286,-0.643524,0.75181,27.2688,8780488
+Tre Jones,Chicago Bulls,0.10764,0.840409,-0.732769,20.0217,8000000
+Nah'Shon Hyland,Minnesota Timberwolves,0.0878916,0.560862,-0.47297,7.98185,2845883
+Cooper Flagg,Dallas Mavericks,0.0832413,0.555232,-0.47199,30.2189,14517480
+Kevin Huerter,Detroit Pistons,0.0689216,-0.0396588,0.10858,19.938,8333333
+Obi Toppin,Indiana Pacers,0.0455354,1.14409,-1.09856,21.9645,15000000
+Collin Sexton,Los Angeles Lakers,0.0323986,0.664924,-0.632525,18.0794,9366000
+Ja'Kobe Walter,Toronto Raptors,0.0251822,-0.351127,0.376309,23.0965,3811800
+Ryan Dunn,Phoenix Suns,0.0219795,-1.16021,1.18219,11.5536,2784240
+A.J. Green,Milwaukee Bucks,0.0214408,0.329533,-0.308092,18.4082,10044644
+Cam Spencer,Memphis Grizzlies,0.00205022,0.921031,-0.918981,16.2312,2411090
+Rocco Zikarsky,Minnesota Timberwolves,-0.0268452,-1.80276,1.77592,3.81206,
+Keegan Murray,Sacramento Kings,-0.0469171,-0.222991,0.176074,27.7385,24137936
+Brandon Williams,Golden State Warriors,-0.0498244,0.527331,-0.577155,23.4431,2449421
+Miles Bridges,Phoenix Suns,-0.0752735,0.738123,-0.813397,29.4818,22826087
+Baylor Scheierman,Boston Celtics,-0.0834047,-0.250466,0.167062,17.696,2744040
+Domantas Sabonis,Sacramento Kings,-0.0926214,0.403717,-0.496339,33.8394,45472000
+Yanic Konan Niederhäuser,Los Angeles Clippers,-0.0952666,-1.4992,1.40394,8.01315,2880960
+Jamir Watkins,Washington Wizards,-0.0953167,-0.781484,0.686167,11.7483,
+Simone Fontecchio,Miami Heat,-0.0977693,0.141383,-0.239153,4.84007,2449421
+Malevy Leons,Golden State Warriors,-0.106268,-1.31677,1.2105,15.5902,
+Luguentz Dort,Atlanta Hawks,-0.108198,-0.921792,0.813595,21.2178,18222222
+Draymond Green,Golden State Warriors,-0.112417,-2.35044,2.23802,27.0537,27678571
+Micah Potter,Portland Trail Blazers,-0.135869,0.221861,-0.35773,12.4649,2801346
+Aaron Nesmith,Indiana Pacers,-0.143095,0.359004,-0.502099,21.1656,11000000
+Keldon Johnson,San Antonio Spurs,-0.149654,0.275387,-0.425041,19.7131,17500000
+Jalen Slawson,Indiana Pacers,-0.156831,-1.70067,1.54383,9.40899,
+Gary Payton II,Golden State Warriors,-0.16969,-0.606089,0.436399,20.4778,2449421
+Jonathan Kuminga,Minnesota Timberwolves,-0.178087,0.0192167,-0.197304,28.0797,6064000
+Marcus Sasser,Dallas Mavericks,-0.178957,0.128049,-0.307006,27.5139,5198983
+Saddiq Bey,New Orleans Pelicans,-0.187922,0.969104,-1.15703,24.0692,6440678
+Nae'Qwan Tomlin,Cleveland Cavaliers,-0.208405,-0.456354,0.247949,5.62956,2411090
+Josh Giddey,Chicago Bulls,-0.218117,0.496815,-0.714932,28.4667,25000000
+Branden Carlson,Portland Trail Blazers,-0.225369,-0.587637,0.362269,7.0706,2449421
+Ronald Holland II,Detroit Pistons,-0.241706,-1.37183,1.13013,15.6041,9069600
+Luke Kennard,Phoenix Suns,-0.265962,0.336742,-0.602704,21.3917,6064000
+Dominick Barlow,Philadelphia 76ers,-0.275365,-0.992373,0.717008,14.111,3415000
+Hugo González,Boston Celtics,-0.277268,-1.2802,1.00293,6.94447,2923560
+Joan Beringer,Minnesota Timberwolves,-0.294025,-0.0558416,-0.238183,12.8395,4411200
+Precious Achiuwa,Sacramento Kings,-0.295653,-0.340497,0.044844,27.994,5477000
+Svi Mykhailiuk,Utah Jazz,-0.301,0.741672,-1.04267,19.5594,3850000
+Max Strus,Los Angeles Clippers,-0.322155,0.0509939,-0.373149,15.5664,16660836
+Devin Carter,Boston Celtics,-0.331321,-0.134337,-0.196984,16.2339,7607501
+Kasparas Jakučionis,Milwaukee Bucks,-0.335359,-0.504859,0.1695,20.8567,3841680
+Dillon Brooks,Phoenix Suns,-0.339494,0.657904,-0.997398,29.9553,19992727
+Brook Lopez,Los Angeles Clippers,-0.340501,-2.06889,1.72839,22.8092,9187500
+Moussa Cisse,Dallas Mavericks,-0.341485,-1.13084,0.789358,10.8759,2185116
+Cedric Coward,Memphis Grizzlies,-0.353818,0.267683,-0.621501,25.8867,6001080
+David Jones,San Antonio Spurs,-0.355895,-0.263897,-0.0919983,2.40899,
+Adem Bona,Philadelphia 76ers,-0.361112,-1.62106,1.25995,12.2973,2296271
+Jaylen Clark,Minnesota Timberwolves,-0.361235,-0.745271,0.384036,3.215,3086420
+Vit Krejci,Portland Trail Blazers,-0.377832,-0.663089,0.285257,10.6248,2667944
+Thomas Bryant,Cleveland Cavaliers,-0.416642,-0.554321,0.137679,2.93836,2449421
+Ayo Dosunmu,Minnesota Timberwolves,-0.417509,0.156427,-0.573936,25.4354,19310345
+Derik Queen,New Orleans Pelicans,-0.429738,-0.626764,0.197026,23.2406,5416080
+Pelle Larsson,Miami Heat,-0.440754,-0.239844,-0.20091,25.0105,2296271
+Trey Lyles,Minnesota Timberwolves,-0.444228,-0.578834,0.134606,15.3531,2449421
+Jusuf Nurkic,Utah Jazz,-0.452768,-2.04392,1.59115,10.2738,10576923
+Jaime Jaquez Jr.,Milwaukee Bucks,-0.453499,0.269653,-0.723152,30.9098,5939141
+Kentavious Caldwell-Pope,Philadelphia 76ers,-0.454567,-0.700363,0.245796,24.9418,20194392
+Quinten Post,Memphis Grizzlies,-0.457106,-0.769737,0.312631,17.1622,8285714
+Scoot Henderson,Portland Trail Blazers,-0.462766,-0.000407581,-0.462359,21.0907,13585523
+Jock Landale,Atlanta Hawks,-0.492817,-0.657366,0.164549,17.6432,14100000
+Yves Missi,New Orleans Pelicans,-0.504225,-0.841526,0.337302,19.1859,3512760
+Tristan Enaruna,Cleveland Cavaliers,-0.504874,-0.535449,0.0305751,2.83861,
+Kelly Oubre Jr.,Indiana Pacers,-0.507543,-0.0694078,-0.438136,21.3736,8050000
+Asa Newell,Atlanta Hawks,-0.509707,-0.446385,-0.0633223,3.48618,3399480
+Isaiah Crawford,Houston Rockets,-0.539379,-0.512705,-0.0266741,1.49695,2449421
+Myron Gardner,Miami Heat,-0.542306,-0.885011,0.342705,2.69223,2150917
+Matas Buzelis,Chicago Bulls,-0.543518,0.142704,-0.686223,25.7547,5715360
+VJ Edgecombe,Philadelphia 76ers,-0.555054,-0.364331,-0.190723,33.9107,11663880
+Johnny Furphy,Indiana Pacers,-0.584321,-1.12729,0.542966,9.34703,2296271
+Kel'el Ware,Milwaukee Bucks,-0.588438,-0.191071,-0.397367,15.2684,4654920
+Andrew Nembhard,Indiana Pacers,-0.611569,0.467149,-1.07872,31.2637,19550160
+Will Richard,Golden State Warriors,-0.630893,-0.837407,0.206514,20.4106,2150917
+T.J. McConnell,Indiana Pacers,-0.638909,-0.0835417,-0.555367,13.3136,11000000
+Tristan da Silva,Orlando Magic,-0.642603,-0.530477,-0.112127,25.753,3991200
+Zach Collins,Chicago Bulls,-0.648064,-1.54366,0.895595,4.61437,8292683
+Kevon Looney,Los Angeles Lakers,-0.654218,-1.75408,1.09987,5.8549,2449421
+Bogdan Bogdanovic,Houston Rockets,-0.660609,-0.783503,0.122894,10.2781,2449421
+Taylor Hendricks,Memphis Grizzlies,-0.663585,-0.477857,-0.185728,4.66856,7805900
+Jevon Carter,Orlando Magic,-0.666397,-0.521303,-0.145094,8.49803,2449421
+Charles Bassey,Golden State Warriors,-0.675049,-0.803294,0.128246,11.7435,2449421
+Tolu Smith,Detroit Pistons,-0.67789,-1.16027,0.482383,1.66535,2411090
+Ben Simmons,Sacramento Kings,-0.683842,-2.37194,1.6881,9.58073,2449421
+Julian Phillips,Houston Rockets,-0.690044,-0.387957,-0.302088,3.31745,2537526
+Sidy Cissoko,Portland Trail Blazers,-0.702035,-1.63563,0.933598,19.3808,2497812
+Leonard Miller,Chicago Bulls,-0.708937,0.0728616,-0.781798,22.8996,2406205
+Jaylon Tyson,Cleveland Cavaliers,-0.714948,-0.31792,-0.397028,20.8605,3658560
+Jamaree Bouyea,Phoenix Suns,-0.715845,-1.09206,0.376213,3.0329,2584539
+Colin Castleton,Orlando Magic,-0.748069,-1.39403,0.645964,2.41316,
+Buddy Hield,Chicago Bulls,-0.791156,-0.493636,-0.297519,14.0556,9658536
+Malachi Smith,Toronto Raptors,-0.824249,-0.411831,-0.412418,6.07641,
+Andrew Wiggins,Miami Heat,-0.832671,-0.707327,-0.125344,26.1886,30169644
+Jabari Walker,Philadelphia 76ers,-0.841646,-0.802614,-0.0390326,9.72896,2584539
+Pete Nance,Milwaukee Bucks,-0.876418,-1.22873,0.352314,11.0032,2537526
+Al Horford,Golden State Warriors,-0.883982,-1.55206,0.66808,20.7645,6822000
+Trayce Jackson-Davis,Toronto Raptors,-0.88838,-0.661594,-0.226785,2.92789,2406205
+Nikola Jovic,Miami Heat,-0.898071,-1.29294,0.394874,16.9136,16200000
+Ariel Hukporti,Philadelphia 76ers,-0.915279,-2.35025,1.43497,4.18287,3400000
+Jared McCain,Oklahoma City Thunder,-0.919775,0.644376,-1.56415,20.3317,4422600
+Pacôme Dadiet,New York Knicks,-0.927949,-0.276302,-0.651648,2.12751,2983680
+Brice Sensabaugh,Utah Jazz,-0.927962,0.899229,-1.82719,17.3923,4862237
+AJ Dybantsa,Washington Wizards,-0.93787,-0.380361,-0.557509,21.3823,14748000
+Reece Beekman,Washington Wizards,-0.958094,-1.44755,0.489451,1.6619,
+Tyler Kolek,New York Knicks,-0.97366,-0.369658,-0.604003,3.16143,2296271
+Tony Bradley,Utah Jazz,-0.984861,-1.93531,0.950453,3.28889,
+Daniss Jenkins,Detroit Pistons,-0.995424,-0.645921,-0.349502,22.3629,4000000
+Malik Monk,Sacramento Kings,-0.999891,0.432639,-1.43253,16.6365,20190035
+Quentin Grimes,Los Angeles Lakers,-1.00518,-0.250775,-0.754402,26.0559,13953489
+Dalton Knecht,New York Knicks,-1.02215,-0.144166,-0.877985,7.21744,4201080
+Justin Edwards,Philadelphia 76ers,-1.02482,-0.516808,-0.508011,4.78005,2411090
+Jaylen Wells,Memphis Grizzlies,-1.03617,0.144754,-1.18093,26.8965,2296271
+Riley Minix,Cleveland Cavaliers,-1.04112,-0.472936,-0.568181,1.89634,
+Duop Reath,Phoenix Suns,-1.05223,-1.05124,-0.00098887,4.81005,
+Jordan McLaughlin,San Antonio Spurs,-1.05286,-1.07409,0.0212338,1.22206,2449421
+Noah Penda,Orlando Magic,-1.05461,-1.34223,0.287619,7.12575,2150917
+Ziaire Williams,Los Angeles Lakers,-1.06855,-1.38894,0.320389,25.9283,2449421
+Kobe Sanders,Los Angeles Clippers,-1.07133,-0.948109,-0.123221,18.6305,2622139
+Chaney Johnson,Brooklyn Nets,-1.0735,-1.2247,0.151207,17.4109,
+Elijah Harkless,Detroit Pistons,-1.07411,-1.69675,0.622642,11.027,
+Zeke Nnaji,Denver Nuggets,-1.07562,-2.36164,1.28602,3.86507,7466667
+Rui Hachimura,Los Angeles Clippers,-1.07666,-0.486319,-0.590337,32.052,14000000
+Dru Smith,Miami Heat,-1.09629,-1.45417,0.357882,2.88848,2584539
+Keaton Wagler,Los Angeles Clippers,-1.10694,-0.619331,-0.487613,25.5533,9674760
+Harrison Ingram,Utah Jazz,-1.11393,-1.13381,0.0198795,2.05497,2449421
+Andre Drummond,New York Knicks,-1.12194,-2.38634,1.2644,14.2326,2449421
+Khaman Maluach,Phoenix Suns,-1.14235,-2.40803,1.26567,15.6682,6316680
+Craig Porter,Cleveland Cavaliers,-1.15583,-1.74931,0.59348,7.19581,2406205
+Marvin Bagley III,Denver Nuggets,-1.15592,-0.898643,-0.257282,15.837,2449421
+Danny Wolf,Brooklyn Nets,-1.15698,-1.31067,0.153688,3.85224,2941440
+Jerami Grant,Memphis Grizzlies,-1.16363,-0.714885,-0.448748,23.7324,34206898
+Peyton Watson,Cleveland Cavaliers,-1.16557,-0.762547,-0.40302,28.9368,20465116
+Thomas Sorber,Oklahoma City Thunder,-1.17162,-1.00041,-0.171217,5.02023,4887720
+Jalen Pickett,Los Angeles Clippers,-1.18104,-0.572662,-0.60838,3.71269,
+Chris Mañon,Los Angeles Lakers,-1.19419,-1.31614,0.121953,2.17535,
+Tyrese Proctor,Cleveland Cavaliers,-1.19457,-0.632092,-0.562476,3.35244,2150917
+Naji Marshall,Dallas Mavericks,-1.19746,-0.36825,-0.829209,33.9059,9428571
+Blake Hinson,Utah Jazz,-1.24491,0.237258,-1.48216,8.48721,
+Jeremiah Fears,New Orleans Pelicans,-1.24606,-0.156484,-1.08958,27.4901,7896240
+Dorian Finney-Smith,Atlanta Hawks,-1.24832,-2.25152,1.0032,4.21409,13335000
+Nikola Topić,Oklahoma City Thunder,-1.27042,-0.738397,-0.532028,4.18125,5429760
+Cam Whitmore,Denver Nuggets,-1.27351,-0.564471,-0.709036,10.5266,1819437
+Kobe Brown,Indiana Pacers,-1.28447,-0.319723,-0.964746,3.78893,
+Egor Dëmin,Brooklyn Nets,-1.30195,-0.812179,-0.489771,29.7303,7233720
+Spencer Jones,Denver Nuggets,-1.31466,-1.61457,0.299909,18.6974,6000000
+Isaiah Evans,Minnesota Timberwolves,-1.31754,-1.37685,0.0593039,2.0112,1357763
+De'Andre Hunter,Sacramento Kings,-1.34189,-0.556854,-0.78504,25.257,24910714
+Tim Hardaway Jr.,Miami Heat,-1.3428,0.0903672,-1.43316,19.8884,6500000
+Keyonte George,Utah Jazz,-1.35036,0.90163,-2.25199,30.8094,6563925
+Bobby Portis,Miami Heat,-1.36193,-0.284955,-1.07697,21.9544,14521414
+Isaiah Stewart,Memphis Grizzlies,-1.38691,-2.30549,0.918588,15.1214,15000000
+Jamison Battle,Toronto Raptors,-1.38739,-0.559374,-0.828012,11.1358,2296271
+DeAndre Jordan,New Orleans Pelicans,-1.3891,-3.20047,1.81136,0.458937,3876529
+Jonathan Mogbo,Sacramento Kings,-1.39064,-2.49765,1.10701,3.78614,
+Georges Niang,Golden State Warriors,-1.3948,-0.734989,-0.659807,21.3379,2449421
+Noah Clowney,Brooklyn Nets,-1.41704,-1.04921,-0.367829,21.473,5414034
+Brayden Burries,Milwaukee Bucks,-1.42562,-1.02763,-0.397981,10.3686,6417360
+GG Jackson,Memphis Grizzlies,-1.42696,-0.0899971,-1.33696,17.8658,2406205
+Kyle Anderson,Toronto Raptors,-1.4357,-2.93318,1.49748,2.99092,2449421
+Micah Peavy,Oklahoma City Thunder,-1.43587,-1.58233,0.146464,6.05586,2150917
+Rasheer Fleming,Phoenix Suns,-1.43907,-1.85845,0.419384,8.95309,2150917
+Nikola Vucevic,Orlando Magic,-1.44454,-1.73163,0.287086,6.28539,2449421
+Cameron Boozer,Memphis Grizzlies,-1.44652,-0.810354,-0.636165,32.996,11849760
+Liam McNeeley,Charlotte Hornets,-1.45456,-1.13721,-0.317346,7.12614,2902080
+P.J. Washington,Dallas Mavericks,-1.45557,-1.24981,-0.205762,31.6849,19813044
+Allen Graves,Toronto Raptors,-1.47095,-2.23301,0.762057,10.1098,4065720
+Royce O'Neale,Charlotte Hornets,-1.47549,-1.79142,0.315936,17.406,10875000
+Bronny James,Los Angeles Lakers,-1.47951,-1.37249,-0.107014,2.0415,2296271
+Ben Sheppard,Indiana Pacers,-1.50745,-1.04001,-0.467446,9.8038,5031669
+PJ Hall,Charlotte Hornets,-1.51619,-2.09734,0.581155,4.80721,
+Terrence Shannon Jr.,Minnesota Timberwolves,-1.52056,0.019714,-1.54028,20.2959,2801640
+Zaccharie Risacher,Dallas Mavericks,-1.5373,-1.15265,-0.384643,29.8585,13826040
+Max Christie,Dallas Mavericks,-1.5667,-0.549112,-1.01759,33.147,8285714
+Corey Kispert,Atlanta Hawks,-1.57534,-0.0134877,-1.56185,9.07201,13975000
+Bryce McGowens,New Orleans Pelicans,-1.57996,-1.17247,-0.407491,3.17152,2584539
+Julian Strawther,Denver Nuggets,-1.58444,-0.320454,-1.26399,14.9253,4826931
+Jamal Cain,Orlando Magic,-1.59634,-0.940502,-0.655842,14.2834,2584539
+Moritz Wagner,Brooklyn Nets,-1.61948,-1.05774,-0.561742,13.8688,9268293
+Jordan Clarkson,New York Knicks,-1.62094,-0.78894,-0.831997,7.5146,2449421
+Taurean Prince,Detroit Pistons,-1.63677,-0.96324,-0.673534,7.97596,3815861
+Bilal Coulibaly,Washington Wizards,-1.63853,-1.09228,-0.546246,27.3276,9240012
+Trey Alexander,Utah Jazz,-1.65578,-1.27857,-0.377209,4.34288,
+Kam Jones,Milwaukee Bucks,-1.66397,-1.01404,-0.649927,4.97276,
+Chris Youngblood,Portland Trail Blazers,-1.67052,-1.26885,-0.401677,3.1183,
+Sion James,Charlotte Hornets,-1.67965,-1.81356,0.133902,25.1984,2411090
+Mike Conley,Boston Celtics,-1.68916,-2.20216,0.513003,4.65901,2449421
+Daeqwon Plowden,Sacramento Kings,-1.69586,-0.482974,-1.21289,20.0678,2449421
+LJ Cryer,Golden State Warriors,-1.69681,-0.139654,-1.55716,19.6549,
+Gradey Dick,Los Angeles Clippers,-1.7076,-1.33849,-0.369102,14.9562,7131511
+Yang Hansen,Portland Trail Blazers,-1.70876,-2.07559,0.366831,5.97474,4643520
+Pat Spencer,Phoenix Suns,-1.71438,-1.39744,-0.316945,5.70504,
+Bradley Beal,Los Angeles Clippers,-1.73158,-0.503008,-1.22857,12.2662,25807810
+Mario Hezonja,Cleveland Cavaliers,-1.73322,-1.56428,-0.168942,17.2484,2449421
+Anthony Gill,Washington Wizards,-1.75201,-1.58896,-0.163056,3.03249,2449421
+Alpha Diallo,Denver Nuggets,-1.76008,-1.62535,-0.134722,17.8634,
+Sergio de Larrea,Dallas Mavericks,-1.7728,-1.5812,-0.191603,10.2588,3182280
+Nicolas Claxton,Chicago Bulls,-1.77349,-1.46466,-0.308837,17.3157,23147727
+Trendon Watford,New Orleans Pelicans,-1.77853,-2.03039,0.251867,2.20369,2449421
+Jase Richardson,Orlando Magic,-1.7918,-0.912541,-0.879254,14.9198,3132360
+Julian Reese,New Orleans Pelicans,-1.82106,-1.86271,0.0416494,9.27214,
+Tyus Jones,Denver Nuggets,-1.82137,-1.2169,-0.604467,14.5818,2449421
+Kevin McCullar Jr.,New York Knicks,-1.84924,-1.84232,-0.00692082,2.84724,
+Jae'Sean Tate,Houston Rockets,-1.84963,-2.16333,0.313697,2.2572,2449421
+Caleb Wilson,Chicago Bulls,-1.85047,-1.21713,-0.633338,31.2505,10683720
+Karim Lopez,Memphis Grizzlies,-1.85543,-2.04749,0.192056,1.75872,3746760
+Tidjane Salaün,Charlotte Hornets,-1.85803,-1.29122,-0.566804,15.5466,8237880
+RayJ Dennis,Atlanta Hawks,-1.86156,-1.55646,-0.305098,5.63874,
+Yaxel Lendeborg,Golden State Warriors,-1.86518,-1.68257,-0.182615,33.5044,6096240
+Isaac Okoro,Chicago Bulls,-1.86641,-0.667773,-1.19864,22.4286,11814814
+Kyshawn George,Washington Wizards,-1.86797,-1.42423,-0.443741,27.8507,3108000
+Nick Richards,Miami Heat,-1.9101,-2.23925,0.329151,4.5867,2449421
+Khris Middleton,Washington Wizards,-1.91372,-1.24081,-0.672914,12.4492,5591122
+Mo Bamba,Utah Jazz,-1.91592,-3.0869,1.17098,1.84734,3286399
+Maliq Brown,San Antonio Spurs,-1.93142,-1.62152,-0.309897,1.90478,
+Tobe Awaka,Chicago Bulls,-1.93572,-2.19216,0.256441,4.00069,
+Mikel Brown Jr.,Brooklyn Nets,-1.94095,-1.32124,-0.61971,19.4071,8787000
+Tarik Biberovic,Dallas Mavericks,-1.94572,-1.58998,-0.355732,6.37887,3000000
+Graham Ike,Golden State Warriors,-1.95467,-1.92175,-0.0329201,21.0377,
+Jaden Hardy,Los Angeles Lakers,-1.95986,-0.35467,-1.60519,4.50692,6000000
+Carter Bryant,San Antonio Spurs,-1.96841,-1.71489,-0.25352,7.60488,5145360
+Grant Nelson,Brooklyn Nets,-1.97283,-2.56783,0.594992,3.36917,
+Alexandre Sarr,Washington Wizards,-1.98633,-1.45133,-0.535006,26.2158,12370680
+Dillon Mitchell,Boston Celtics,-1.98674,-1.7075,-0.279233,2.27518,
+Jalen Wilson,Atlanta Hawks,-1.99346,-1.61498,-0.37848,7.399,
+Jericho Sims,Milwaukee Bucks,-1.99933,-1.78532,-0.214011,3.58926,2801346
+Aday Mara,Oklahoma City Thunder,-2.00594,-2.1013,0.095361,10.1758,5791680
+Keshon Gilbert,Atlanta Hawks,-2.04861,-1.86943,-0.179178,6.21693,
+Ryan Nembhard,Denver Nuggets,-2.05104,-1.00522,-1.04582,9.25358,2150917
+Isaac Jones,Detroit Pistons,-2.05635,-1.95236,-0.10399,3.72324,
+Klay Thompson,Miami Heat,-2.06267,-0.914078,-1.14859,22.1511,23060317
+Jaron Pierre Jr.,New Orleans Pelicans,-2.0645,-1.60652,-0.457984,2.14647,
+Quadir Copeland,Houston Rockets,-2.07051,-1.64688,-0.423631,1.91038,
+Jett Howard,Dallas Mavericks,-2.0748,-0.863831,-1.21097,13.0071,
+Bennedict Mathurin,New Orleans Pelicans,-2.07592,-0.671748,-1.40417,16.8992,7804878
+DeMar DeRozan,Denver Nuggets,-2.08116,-0.0962746,-1.98489,29.8374,2449421
+Labaron Philon,Philadelphia 76ers,-2.0844,-1.46715,-0.617249,3.83696,3597120
+Maxime Raynaud,Sacramento Kings,-2.08882,-1.13105,-0.957772,22.2139,2150917
+Tobi Lawal,Dallas Mavericks,-2.10279,-1.72493,-0.377858,4.80497,
+Will Riley,Washington Wizards,-2.11075,-0.698372,-1.41238,4.95688,3688320
+Zyon Pullin,Minnesota Timberwolves,-2.12189,-1.32616,-0.795724,3.79607,
+Alijah Martin,Toronto Raptors,-2.12918,-2.02065,-0.108534,2.62787,2185116
+Meleek Thomas,Cleveland Cavaliers,-2.13869,-1.70735,-0.431342,1.82999,1357763
+Zach LaVine,Sacramento Kings,-2.13936,0.152915,-2.29227,35.1217,48967380
+Anfernee Simons,Philadelphia 76ers,-2.14487,-0.116067,-2.02881,21.0828,6000000
+Adou Thiero,Los Angeles Lakers,-2.14897,-2.12336,-0.0256125,3.6196,2150917
+Josh Dix,Oklahoma City Thunder,-2.15227,-1.84591,-0.306364,1.57911,
+Kingston Flemings,Atlanta Hawks,-2.18796,-1.74606,-0.441903,19.2818,7348680
+Jordan Poole,New Orleans Pelicans,-2.18831,-0.833733,-1.35457,14.4858,34044642
+Kylan Boswell,Charlotte Hornets,-2.20244,-1.62858,-0.573859,2.26539,
+Trevon Brazile,Denver Nuggets,-2.20377,-1.74754,-0.456231,16.9631,1357763
+Nique Clifford,Sacramento Kings,-2.20925,-1.77728,-0.431977,15.7887,3263400
+Drew Timme,Phoenix Suns,-2.21059,-2.06301,-0.147572,4.6199,
+Arthur Kaluma,Los Angeles Lakers,-2.26551,-1.74131,-0.524209,1.73994,
+Caris LeVert,Milwaukee Bucks,-2.27737,-2.80057,0.523201,2.04821,14809200
+Tyler Nickel,New York Knicks,-2.30964,-1.78732,-0.522321,2.04577,
+Joshua Jefferson,Brooklyn Nets,-2.3169,-1.95502,-0.361879,3.10205,2969520
+John Tonje,Portland Trail Blazers,-2.31817,-1.58742,-0.730749,3.54678,
+Ace Bailey,Utah Jazz,-2.32427,-0.802106,-1.52217,24.747,9523080
+Bryce Hopkins,Denver Nuggets,-2.33166,-1.83421,-0.497448,4.56177,
+Khalifa Diop,Cleveland Cavaliers,-2.3421,-1.90551,-0.436583,2.87331,1357763
+Bennett Stirtz,Oklahoma City Thunder,-2.34716,-1.38777,-0.959387,2.71378,4717320
+Patrick Williams,Chicago Bulls,-2.35698,-2.12888,-0.228099,4.75831,18000000
+Nick Martinelli,Los Angeles Clippers,-2.36573,-2.04417,-0.321562,2.25395,
+Chaz Lanier,Detroit Pistons,-2.376,-1.53348,-0.842522,1.75924,2150917
+Gary Trent Jr.,Milwaukee Bucks,-2.37778,-0.369855,-2.00792,3.72619,15200000
+Cameron Carr,Los Angeles Lakers,-2.38413,-1.64,-0.744128,2.79518,3315360
+Nate Ament,Milwaukee Bucks,-2.39288,-2.42764,0.0347659,2.3106,5502000
+Caleb Martin,Dallas Mavericks,-2.40247,-2.99526,0.592796,11.7062,10001493
+Tyler Bilodeau,Brooklyn Nets,-2.41052,-2.01032,-0.400203,2.39921,
+"Ernest Udeh, Jr.",Cleveland Cavaliers,-2.4133,-2.38653,-0.0267666,1.64393,
+Braden Smith,Indiana Pacers,-2.4385,-1.15769,-1.28082,3.50038,
+Jayson Kent,Portland Trail Blazers,-2.43894,-2.12486,-0.314083,1.93508,
+Bruce Thornton,Houston Rockets,-2.44689,-1.46295,-0.983931,2.6515,1357763
+Larry Nance Jr.,Indiana Pacers,-2.4523,-3.53575,1.08345,2.77319,2449421
+Mohamed Diawara,New York Knicks,-2.46894,-1.60898,-0.859959,2.45503,2232143
+Zuby Ejiofor,Atlanta Hawks,-2.47128,-1.91821,-0.553068,4.85966,3453360
+Malik Dia,New Orleans Pelicans,-2.4719,-2.37793,-0.0939733,1.65905,
+Walter Clayton Jr.,Dallas Mavericks,-2.47702,-1.25912,-1.2179,8.0833,4190520
+Dailyn Swain,Chicago Bulls,-2.48727,-1.91979,-0.567475,2.84219,4965480
+Alex Karaban,Sacramento Kings,-2.49372,-1.76427,-0.729453,5.68021,2948280
+Brooks Barnhizer,Oklahoma City Thunder,-2.51204,-2.3456,-0.166442,3.03328,
+Cam Christie,Los Angeles Clippers,-2.51569,-2.41356,-0.102136,3.58034,2296271
+Amari Williams,Boston Celtics,-2.52423,-3.03753,0.513305,1.97055,
+Otega Oweh,Oklahoma City Thunder,-2.55851,-1.88485,-0.673667,2.33191,
+James Wiseman,New York Knicks,-2.58608,-2.69449,0.108411,3.72488,2449421
+Jaylin Sellers,Chicago Bulls,-2.58793,-1.94315,-0.644782,3.75994,
+Jayden Quaintance,San Antonio Spurs,-2.59235,-2.49317,-0.09918,2.77917,3902760
+Michael Ajayi,Charlotte Hornets,-2.59465,-1.96202,-0.632635,2.09574,
+Tre Johnson,Washington Wizards,-2.61777,-0.811723,-1.80604,22.4368,8649600
+AK Okereke,Los Angeles Lakers,-2.61887,-1.94906,-0.669813,1.33858,
+Morez Johnson Jr.,Dallas Mavericks,-2.63618,-2.3971,-0.239085,18.6686,6754800
+Isaiah Collier,Utah Jazz,-2.6531,-1.00778,-1.64532,18.9813,2763960
+Jahmai Mashack,Memphis Grizzlies,-2.66507,-2.69787,0.0327985,3.10514,
+Nolan Traore,Brooklyn Nets,-2.67374,-1.9217,-0.752038,11.3072,4002000
+Tre Donaldson,Miami Heat,-2.67775,-1.91337,-0.764379,1.66103,
+Jarace Walker,Indiana Pacers,-2.67863,-1.44536,-1.23326,20.5696,8478542
+Cody Williams,Minnesota Timberwolves,-2.68699,-1.88549,-0.801492,4.98935,6015600
+Ryan Conwell,Miami Heat,-2.6986,-1.68811,-1.01049,3.15789,1357763
+Terance Mann,Brooklyn Nets,-2.70687,-1.77817,-0.928699,2.49398,15500000
+Kobe Bufkin,Utah Jazz,-2.71031,-1.87869,-0.831628,5.15942,2449421
+Darryn Peterson,Utah Jazz,-2.71471,-1.5066,-1.20811,29.7511,13195320
+Leaky Black,Sacramento Kings,-2.73971,-2.19766,-0.542055,3.77379,
+Dennis Schroder,Charlotte Hornets,-2.74411,-1.36652,-1.37759,27.2977,14809200
+Tre Mann,Washington Wizards,-2.75223,-2.0982,-0.654028,1.83098,8000000
+Jaden Akins,New York Knicks,-2.75533,-1.78358,-0.971753,2.64945,
+Ja'Kobi Gillespie,San Antonio Spurs,-2.78535,-1.56757,-1.21778,2.29836,
+Emanuel Sharp,Sacramento Kings,-2.7899,-1.68493,-1.10497,16.1401,1357763
+Chris Cenac Jr.,Boston Celtics,-2.82367,-2.9648,0.141124,1.91257,2988120
+Drake Powell,Brooklyn Nets,-2.84833,-1.67014,-1.17819,2.91827,3540600
+Bogoljub Marković,Milwaukee Bucks,-2.8575,-2.79564,-0.0618696,1.38935,1357763
+Nate Bittle,Toronto Raptors,-2.9046,-2.89136,-0.0132376,1.81557,1357763
+Sean Pedulla,Sacramento Kings,-2.9177,-1.73615,-1.18154,2.65283,
+Rayan Rupert,Philadelphia 76ers,-2.92923,-2.32546,-0.603777,2.94665,
+Ebuka Okorie,Detroit Pistons,-2.94187,-1.93211,-1.00976,2.58291,4481280
+Jaden Bradley,Toronto Raptors,-2.9456,-1.89731,-1.04829,2.76067,1357763
+Vladislav Goldin,Miami Heat,-2.96606,-2.94796,-0.0180994,1.42047,
+Izaiyah Nelson,Orlando Magic,-2.97353,-2.66343,-0.310106,1.93393,
+Ben Saraf,Brooklyn Nets,-3.02546,-2.40775,-0.617702,4.1273,3028560
+Ugonna Onyenso,Detroit Pistons,-3.04577,-3.23728,0.191511,1.62115,
+Christian Anderson,Charlotte Hornets,-3.04682,-1.98267,-1.06414,14.023,4257480
+Henri Veesaar,Atlanta Hawks,-3.10168,-3.18641,0.0847358,1.62861,1357763
+Alex Morales,Orlando Magic,-3.13611,-2.5813,-0.55481,1.9228,
+Baba Miller,Los Angeles Clippers,-3.16692,-2.44391,-0.723013,5.17592,1705630
+Caleb Love,Philadelphia 76ers,-3.17159,-1.38054,-1.79105,3.96492,
+Koa Peat,Phoenix Suns,-3.18305,-2.8514,-0.331641,3.62148,2926800
+Darius Acuff Jr.,Sacramento Kings,-3.18656,-1.39532,-1.79124,34.3576,8021640
+Hannes Steinbach,Charlotte Hornets,-3.21341,-2.54486,-0.668556,7.06234,5227200
+Tarris Reed Jr.,San Antonio Spurs,-3.3043,-2.74785,-0.55645,2.17443,3076920
+Carson Cooper,Memphis Grizzlies,-3.36203,-3.10912,-0.252912,1.66768,
+Felix Okpara,Washington Wizards,-3.39259,-3.07408,-0.318509,1.20465,
+AJ Johnson,New Orleans Pelicans,-3.45113,-2.15715,-1.29398,1.23632,3237120
+Jordan Hawkins,Chicago Bulls,-3.46174,-1.58221,-1.87953,6.73794,7021895
+Kyle Kuzma,Milwaukee Bucks,-3.55184,-1.94115,-1.61069,26.9232,20345152
+Ousmane Dieng,Milwaukee Bucks,-3.56577,-2.01584,-1.54993,17.1704,5750000
+Carlton Carrington,Washington Wizards,-3.62837,-1.63285,-1.99552,16.4549,4900560

@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+nba_api>=1.4
+requests>=2.31
+aiohttp>=3.9
+python-dateutil>=2.8
+pdfplumber>=0.11
+# Optional (needs Java): nbainjuries>=1.1

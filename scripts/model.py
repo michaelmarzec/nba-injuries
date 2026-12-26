@@ -7,6 +7,7 @@ v2 hook: set REPLACEMENT_MODE = "roster" and implement roster_delta() — not us
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from typing import Literal
 
@@ -20,18 +21,35 @@ MINUTES_PER_GAME = 48.0
 
 # Injury reason include / exclude (substring, case-insensitive)
 INJURY_INCLUDE = ("injury/illness", "injury", "illness")
+# PDF extraction often drops the "Injury/Illness -" prefix and leaves the
+# procedure or body part, e.g. "Arthroscopy" or "Sprain".
+INJURY_HINTS = (
+    "surgery", "arthroscopy", "sprain", "strain", "fracture", "tear",
+    "soreness", "contusion", "bruise", "concussion", "inflammation",
+    "tendin", "rupture", "herniation", "edema", "swelling", "tightness",
+    "hyperextension", "recovery", "recondition", "reaction", "impingement",
+    "subluxation", "capsulitis", "extraction", "hamstring",
+    "pain", "symptom", "mcl", "acl", "repair", "procedure",
+)
 INJURY_EXCLUDE = (
     "rest",
     "personal",
     "g league",
     "g-league",
+    "gleague",
     "two-way",
+    "two way",
+    "twoway",
     "assignment",
     "suspension",
     "not with team",
+    "notwithteam",
     "coach's decision",
     "coaches decision",
+    "coachdecision",
     "healthy",
+    "trade pending",
+    "tradepending",
 )
 
 
@@ -56,24 +74,33 @@ def is_injury_illness_reason(reason: str | None) -> bool:
     if not reason:
         return False
     r = reason.strip().lower()
-    if any(x in r for x in INJURY_EXCLUDE):
-        # Explicit "Injury/Illness - ..." should still count even if odd tokens appear;
-        # only exclude when Rest/Personal/etc. is the primary framing.
-        if r.startswith("rest") or " - rest" in r or r.startswith("personal"):
-            return False
-        if any(
-            tag in r
-            for tag in (
-                "rest -",
-                "personal reason",
-                "g league",
-                "g-league",
-                "suspension",
-                "not with team",
-            )
-        ):
-            return False
-    return any(x in r for x in INJURY_INCLUDE)
+    compact = re.sub(r"[^a-z0-9]+", "", r)
+    if not compact:
+        return False
+    # Rest / G League / personal / suspension stay excluded even if a body part
+    # is mentioned, matching the injury-report default.
+    if r.startswith("rest") or compact.startswith("rest") or " - rest" in r:
+        return False
+    if r.startswith("personal") or compact.startswith("personal"):
+        return False
+    if any(
+        tag in compact
+        for tag in (
+            "gleague",
+            "twoway",
+            "onassignment",
+            "notwithteam",
+            "leaguesuspension",
+            "coachdecision",
+            "tradepending",
+        )
+    ):
+        return False
+    if compact.startswith("management") and "injury" not in compact and "illness" not in compact:
+        return False
+    if any(x in r for x in INJURY_INCLUDE):
+        return True
+    return any(hint in compact or hint in r for hint in INJURY_HINTS)
 
 
 def is_out_status(status: str | None) -> bool:

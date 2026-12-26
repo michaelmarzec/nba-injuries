@@ -219,10 +219,10 @@ function updateModeChrome() {
 
 async function loadSeason(file) {
   const clean = file.replace(/^data\//, "");
-  state.data = await fetchJson(`data/${clean}?v=17`);
+  state.data = await fetchJson(`data/${clean}?v=18`);
   const seasonId = clean.replace(/\.json$/, "");
   try {
-    state.standings = await fetchJson(`data/${seasonId}_standings.json?v=17`);
+    state.standings = await fetchJson(`data/${seasonId}_standings.json?v=18`);
   } catch {
     state.standings = null;
   }

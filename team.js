@@ -184,7 +184,7 @@ function syncUrl() {
 }
 
 async function load() {
-  const res = await fetch(`data/${state.seasonFile}?v=17`);
+  const res = await fetch(`data/${state.seasonFile}?v=18`);
   state.data = await res.json();
   document.getElementById("updatedAt").textContent = state.data.updated_at
     ? `Updated ${state.data.updated_at}.`

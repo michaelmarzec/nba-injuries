@@ -111,10 +111,44 @@ def fetch_games_espn(season_key: str) -> list[dict]:
     return rows
 
 
+def _espn_team_ids() -> dict[str, str]:
+    payload = _get("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams")
+    out: dict[str, str] = {}
+    for sport in payload.get("sports") or []:
+        for league in sport.get("leagues") or []:
+            for item in league.get("teams") or []:
+                team = item.get("team") or {}
+                abbr = espn_abbr(team.get("abbreviation") or "")
+                tid = str(team.get("id") or "")
+                if abbr in TEAM_ORDER and tid:
+                    out[abbr] = tid
+    if len(out) != 30:
+        raise RuntimeError(f"ESPN team list returned {len(out)} teams")
+    return out
+
+
+def _overview_gp_mpg(athlete_id: str) -> tuple[int, float]:
+    payload = _get(
+        "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/"
+        f"{athlete_id}/overview"
+    )
+    splits = ((payload.get("statistics") or {}).get("splits") or [])
+    for split in splits:
+        name = str(split.get("displayName") or "").lower()
+        if "regular" not in name:
+            continue
+        stats = split.get("stats") or []
+        gp = int(float(stats[0])) if stats else 0
+        mpg = float(stats[1]) if len(stats) > 1 else 0.0
+        return gp, mpg
+    return 0, 0.0
+
+
 def fetch_player_gp_espn(season_key: str) -> list[dict]:
     year = espn_season_year(season_key)
     page = 1
     rows = []
+    seen: set[tuple[str, str]] = set()
     while True:
         payload = _get(
             "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/statistics/byathlete"
@@ -124,7 +158,8 @@ def fetch_player_gp_espn(season_key: str) -> list[dict]:
         for item in payload.get("athletes") or []:
             athlete = item.get("athlete") or {}
             abbr = espn_abbr(athlete.get("teamShortName") or "")
-            if abbr not in TEAM_ORDER:
+            name = athlete.get("displayName") or ""
+            if abbr not in TEAM_ORDER or not name:
                 continue
             general = next(
                 (c for c in item.get("categories") or [] if c.get("name") == "general"),
@@ -135,16 +170,43 @@ def fetch_player_gp_espn(season_key: str) -> list[dict]:
             mpg = float(values[1]) if len(values) > 1 else 0.0
             rows.append(
                 {
-                    "player": athlete.get("displayName") or "",
+                    "player": name,
                     "team_abbr": abbr,
                     "gp": gp,
                     "mpg": mpg,
                 }
             )
+            seen.add((name.lower(), abbr))
         pages = int((payload.get("pagination") or {}).get("pages") or page)
         if page >= pages:
             break
         page += 1
+
+    # byathlete is a qualified leaderboard and drops low-GP stars such as
+    # injured players. Fill those from team rosters + player overviews.
+    for abbr, team_id in _espn_team_ids().items():
+        roster = _get(
+            f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}/roster"
+        )
+        for athlete in roster.get("athletes") or []:
+            name = athlete.get("displayName") or ""
+            athlete_id = str(athlete.get("id") or "")
+            if not name or not athlete_id or (name.lower(), abbr) in seen:
+                continue
+            try:
+                gp, mpg = _overview_gp_mpg(athlete_id)
+            except Exception:
+                gp, mpg = 0, 0.0
+            rows.append(
+                {
+                    "player": name,
+                    "team_abbr": abbr,
+                    "gp": gp,
+                    "mpg": mpg,
+                }
+            )
+            seen.add((name.lower(), abbr))
+
     if len(rows) < 200:
         raise RuntimeError(f"ESPN player GP returned only {len(rows)} players")
     return rows

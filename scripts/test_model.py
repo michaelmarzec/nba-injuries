@@ -28,7 +28,13 @@ def test_filters():
     assert is_out_status("Out")
     assert not is_out_status("Questionable")
     assert is_injury_illness_reason("Injury/Illness - Right Knee; Sprain")
+    assert is_injury_illness_reason("Arthroscopy")
+    assert is_injury_illness_reason("Surgery")
+    assert is_injury_illness_reason("Sprain")
     assert not is_injury_illness_reason("Rest - Injury Management")
+    assert not is_injury_illness_reason("Management")
+    assert not is_injury_illness_reason("GLeague-Two-Way")
+    assert not is_injury_illness_reason("NotWithTeam")
 
 
 if __name__ == "__main__":

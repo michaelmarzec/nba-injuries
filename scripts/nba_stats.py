@@ -8,10 +8,10 @@ from typing import TypeVar
 
 T = TypeVar("T")
 
-NBA_TIMEOUT = 60
+NBA_TIMEOUT = 15
 
 
-def nba_call(fn: Callable[[], T], *, attempts: int = 4, delay: float = 2.0) -> T:
+def nba_call(fn: Callable[[], T], *, attempts: int = 2, delay: float = 2.0) -> T:
     last: Exception | None = None
     for i in range(attempts):
         try:

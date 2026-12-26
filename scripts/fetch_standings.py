@@ -13,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from constants import DATA_DIR, SEASONS, TEAM_NAME_TO_ABBR, TEAM_ORDER
+from espn import fetch_standings_espn
 from nba_stats import NBA_TIMEOUT, nba_call
 
 ABBR_NORMALIZE = {
@@ -34,7 +35,22 @@ def fetch_standings(season_key: str) -> dict:
             timeout=NBA_TIMEOUT,
         ).get_data_frames()[0]
 
-    df = nba_call(_fetch)
+    try:
+        df = nba_call(_fetch)
+    except Exception as e:
+        print(f"NBA standings fetch failed ({e}); trying ESPN")
+        teams = fetch_standings_espn(season_key)
+        teams.sort(key=lambda t: (-t["wins"], t["losses"], t["abbr"]))
+        today = date.today().isoformat()
+        season_end = meta["end"]
+        full_season = today > season_end and all(t["gp"] >= 82 for t in teams)
+        as_of = season_end if full_season else today
+        return {
+            "season": season_key,
+            "as_of": as_of,
+            "full_season": full_season,
+            "teams": teams,
+        }
 
     teams = []
     for row in df.itertuples(index=False):

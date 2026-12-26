@@ -9,6 +9,7 @@ from pathlib import Path
 import pandas as pd
 
 from constants import RAW_DIR, SEASONS, TEAM_NAME_TO_ABBR
+from espn import fetch_games_espn
 from nba_stats import NBA_TIMEOUT, nba_call
 
 
@@ -45,8 +46,18 @@ def fetch_season_games(season_key: str, *, cache: bool = True) -> pd.DataFrame:
     try:
         games = nba_call(_fetch)
     except Exception as e:
+        print(f"NBA schedule fetch failed ({e}); trying ESPN")
+        try:
+            rows = fetch_games_espn(season_key)
+            df = pd.DataFrame(rows)
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            df.to_csv(cache_path, index=False)
+            print(f"Wrote {cache_path.name} from ESPN ({len(df)} games)")
+            return df
+        except Exception as espn_err:
+            print(f"ESPN schedule fetch failed ({espn_err})")
         if cache_path.exists():
-            print(f"Live schedule fetch failed ({e}); using {cache_path.name}")
+            print(f"Using cached schedule {cache_path.name}")
             return pd.read_csv(cache_path)
         raise
     # Each game appears twice (once per team). Collapse by GAME_ID.

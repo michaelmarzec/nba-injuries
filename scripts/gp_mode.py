@@ -19,6 +19,7 @@ import pandas as pd
 
 from constants import ABBR_TO_NAME, RAW_DIR, SEASONS, TEAM_COLORS, TEAM_ORDER
 from darko import DarkoStore
+from espn import fetch_player_gp_espn
 from model import REPLACEMENT_MODE, estimate_absence
 from names import normalize_name
 from nba_stats import NBA_TIMEOUT, nba_call
@@ -63,14 +64,19 @@ def fetch_player_gp(season_key: str, *, cache: bool = True) -> pd.DataFrame:
 
     try:
         stats = nba_call(_fetch)
+        out = stats[["PLAYER_NAME", "TEAM_ABBREVIATION", "GP", "MIN"]].copy()
+        out.columns = ["player", "team_abbr", "gp", "mpg"]
     except Exception as e:
-        if cache_path.exists():
-            print(f"Live player GP fetch failed ({e}); using {cache_path.name}")
-            return pd.read_csv(cache_path)
-        raise
+        print(f"NBA player GP fetch failed ({e}); trying ESPN")
+        try:
+            out = pd.DataFrame(fetch_player_gp_espn(season_key))
+        except Exception as espn_err:
+            print(f"ESPN player GP fetch failed ({espn_err})")
+            if cache_path.exists():
+                print(f"Using cached player GP {cache_path.name}")
+                return pd.read_csv(cache_path)
+            raise
 
-    out = stats[["PLAYER_NAME", "TEAM_ABBREVIATION", "GP", "MIN"]].copy()
-    out.columns = ["player", "team_abbr", "gp", "mpg"]
     out["team_abbr"] = out["team_abbr"].map(_norm_abbr)
     out = out[out["team_abbr"].isin(TEAM_ORDER)].copy()
     out["gp"] = pd.to_numeric(out["gp"], errors="coerce").fillna(0).astype(int)

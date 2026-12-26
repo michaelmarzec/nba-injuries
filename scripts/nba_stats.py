@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import time
 from collections.abc import Callable
 from typing import TypeVar
@@ -12,6 +13,8 @@ NBA_TIMEOUT = 15
 
 
 def nba_call(fn: Callable[[], T], *, attempts: int = 2, delay: float = 2.0) -> T:
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        raise RuntimeError("stats.nba.com is skipped on GitHub Actions")
     last: Exception | None = None
     for i in range(attempts):
         try:

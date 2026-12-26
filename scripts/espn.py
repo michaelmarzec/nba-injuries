@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import time
 import urllib.request
 from datetime import date, timedelta
 
@@ -32,9 +33,18 @@ def espn_season_year(season_key: str) -> int:
 
 
 def _get(url: str) -> dict:
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=30) as res:
-        return json.loads(res.read().decode("utf-8"))
+    last: Exception | None = None
+    for i in range(3):
+        try:
+            req = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=30) as res:
+                return json.loads(res.read().decode("utf-8"))
+        except Exception as e:
+            last = e
+            if i < 2:
+                time.sleep(1.5 * (i + 1))
+    assert last is not None
+    raise last
 
 
 def fetch_standings_espn(season_key: str) -> list[dict]:

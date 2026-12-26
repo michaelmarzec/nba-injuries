@@ -210,7 +210,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-10-28,Minnesota Timberwolves,MIN,Donte DiVincenzo,donte divincenzo,Out,Repair/Surgery Injury/Illness-RightKneeInjury,2026-10-28T17:30:00
 2026-10-28,Atlanta Hawks,ATL,Mouhamed Gueye,mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-10-28T17:30:00
 2026-10-28,Atlanta Hawks,ATL,Henri Veesaar,henri veesaar,Out,Injury/Illness-RightACLTear,2026-10-28T17:30:00
-2026-10-28,Philadelphia 76ers,PHI,Tacko Fall,tacko fall,Out,Injury/Illness-LeftQuadricepsStrain Injury/Illness-RightAchillesTendon,2026-10-28T17:30:00
+2026-10-28,Atlanta Hawks,ATL,Tacko Fall,tacko fall,Out,Injury/Illness-LeftQuadricepsStrain Injury/Illness-RightAchillesTendon,2026-10-28T17:30:00
 2026-10-28,Philadelphia 76ers,PHI,Jabari Walker,jabari walker,Out,Injury/Illness-LeftKneeSoreness,2026-10-28T17:30:00
 2026-10-28,Indiana Pacers,IND,Johnny Furphy,johnny furphy,Out,Surgery Injury/Illness-LeftHamstring,2026-10-28T17:30:00
 2026-10-28,Indiana Pacers,IND,T.J. McConnell,t j mcconnell,Out,Injury/Illness-RightHamstringStrain Injury/Illness-NeckStiffness/,2026-10-28T17:30:00
@@ -352,7 +352,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-02,Golden State Warriors,GSW,Jimmy ButlerIII,jimmy butler,Out,Surgery Injury/Illness-BilateralLowBack,2026-11-02T17:30:00
 2026-11-02,Golden State Warriors,GSW,Al Horford,al horford,Out,InjuryManagement Injury/Illness-LeftPatellarTendon,2026-11-02T17:30:00
 2026-11-02,Toronto Raptors,TOR,Nate Bittle,nate bittle,Out,Fracture Injury/Illness-LeftKneeInjury,2026-11-02T17:30:00
-2026-11-02,Toronto Raptors,TOR,Malachi Smith,malachi smith,Out,GLeague-Two-Way Injury/Illness-RightKneeInjury,2026-11-02T17:30:00
+2026-11-02,Golden State Warriors,GSW,Malachi Smith,malachi smith,Out,GLeague-Two-Way Injury/Illness-RightKneeInjury,2026-11-02T17:30:00
 2026-11-02,Golden State Warriors,GSW,Bradley Beal,bradley beal,Out,Management Injury/Illness-LeftQuadriceps,2026-11-02T17:30:00
 2026-11-02,LA Clippers,LAC,YanicKonan Niederhauser,yanickonan niederhauser,Out,Injury/Illness-RightLisfrancSurgery,2026-11-02T17:30:00
 2026-11-02,Denver Nuggets,DEN,Derrick Jones Jr.,derrick jones,Out,Injury/Illness-RightKneeSoreness Injury/Illness-LeftRotatorCuff,2026-11-02T17:30:00
@@ -701,6 +701,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-13,New Orleans Pelicans,NOP,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-LeftElbowInfection Injury/Illness-LeftKneeContusion/,2026-11-13T17:30:00
 2026-11-13,New Orleans Pelicans,NOP,Yves Missi,yves missi,Out,BoneBruise Injury/Illness-BilateralPatellar,2026-11-13T17:30:00
 2026-11-13,Houston Rockets,HOU,Steven Adams,steven adams,Out,Injury/Illness-RightSoleusStrain,2026-11-13T17:30:00
+2026-11-13,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-13T17:30:00
 2026-11-13,New Orleans Pelicans,NOP,Trendon Watford,trendon watford,Out,Injury/Illness-RightAnkleSprain,2026-11-13T17:30:00
 2026-11-13,Utah Jazz,UTA,Jaren Jackson Jr.,jaren jackson,Out,Injury/Illness-RightMCLTear,2026-11-13T17:30:00
 2026-11-13,Utah Jazz,UTA,Lauri Markkanen,lauri markkanen,Out,Injury/Illness-RightHandFracture Injury/Illness-Right2ndPlantar,2026-11-13T17:30:00
@@ -714,6 +715,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-14,Memphis Grizzlies,MEM,Richie Saunders,richie saunders,Out,Injury/Illness-RightKneeSurgery,2026-11-14T17:30:00
 2026-11-14,Denver Nuggets,DEN,Julian Strawther,julian strawther,Out,Injury/Illness-LeftKneeSprain,2026-11-14T17:30:00
 2026-11-14,New Orleans Pelicans,NOP,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-LeftElbowInfection Injury/Illness-LeftKneeContusion/,2026-11-14T17:30:00
+2026-11-14,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-14T17:30:00
 2026-11-14,Dallas Mavericks,DAL,Tarik Biberovic,tarik biberovic,Out,Injury/Illness-RightHeelBursitis,2026-11-14T17:30:00
 2026-11-14,New Orleans Pelicans,NOP,Trendon Watford,trendon watford,Out,Injury/Illness-RightAnkleSprain,2026-11-14T17:30:00
 2026-11-14,Dallas Mavericks,DAL,Dereck LivelyII,dereck lively,Out,Injury/Illness-RightFootSurgery,2026-11-14T17:30:00
@@ -728,7 +730,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-15,Oklahoma City Thunder,OKC,Jaylin Williams,jaylin williams,Out,Injury/Illness-LowBackSpasms,2026-11-15T17:30:00
 2026-11-15,Oklahoma City Thunder,OKC,Cason Wallace,cason wallace,Out,Injury/Illness-LeftShoulderSurgery,2026-11-15T17:30:00
 2026-11-15,Atlanta Hawks,ATL,Kingston Flemings,kingston flemings,Out,Injury/Illness-LumbarStrain Injury/Illness-LeftKnee,2026-11-15T17:30:00
-2026-11-15,Milwaukee Bucks,MIL,Cormac Ryan,cormac ryan,Out,GLeague-Two-Way Injury/Illness-RightKnee/Injury,2026-11-15T17:30:00
+2026-11-15,Washington Wizards,WAS,Cormac Ryan,cormac ryan,Out,GLeague-Two-Way Injury/Illness-RightKnee/Injury,2026-11-15T17:30:00
 2026-11-15,Milwaukee Bucks,MIL,Ousmane Dieng,ousmane dieng,Out,Injury/Illness-LeftFingerFracture,2026-11-15T17:30:00
 2026-11-15,Atlanta Hawks,ATL,Henri Veesaar,henri veesaar,Out,Injury/Illness-RightACLTear,2026-11-15T17:30:00
 2026-11-15,Atlanta Hawks,ATL,Mouhamed Gueye,mouhamed gueye,Out,Injury/Illness-LeftFootFracture Injury/Illness-RightHip,2026-11-15T17:30:00
@@ -767,7 +769,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-16,New Orleans Pelicans,NOP,Bennedict Mathurin,bennedict mathurin,Out,Injury/Illness-LeftPlantarFasciitis,2026-11-16T17:30:00
 2026-11-16,Minnesota Timberwolves,MIN,Jaylen Clark,jaylen clark,Out,Injury/Illness-RightHamstringStrain Injury/Illness-RightAchillesTendon,2026-11-16T17:30:00
 2026-11-16,New Orleans Pelicans,NOP,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-LeftElbowInfection Injury/Illness-BilateralPatellar,2026-11-16T17:30:00
-2026-11-16,Phoenix Suns,PHX,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-16T17:30:00
+2026-11-16,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-16T17:30:00
 2026-11-16,New Orleans Pelicans,NOP,Trendon Watford,trendon watford,Out,Injury/Illness-RightAnkleSprain,2026-11-16T17:30:00
 2026-11-16,Portland Trail Blazers,POR,Vit Krejci,vit krejci,Out,Injury/Illness-LeftAnkleFracture,2026-11-16T17:30:00
 2026-11-16,Portland Trail Blazers,POR,Ja Morant,ja morant,Out,Injury/Illness-LeftHamstringStrain,2026-11-16T17:30:00
@@ -829,10 +831,10 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-18,Oklahoma City Thunder,OKC,Thomas Sorber,thomas sorber,Out,Injury/Illness-RightKneeSurgery,2026-11-18T17:30:00
 2026-11-18,Atlanta Hawks,ATL,Henri Veesaar,henri veesaar,Out,Injury/Illness-RightACLTear Injury/Illness-RightKnee/Injury,2026-11-18T17:30:00
 2026-11-18,Atlanta Hawks,ATL,Asa Newell,asa newell,Out,Injury/Illness-LeftGreatToeSurgery,2026-11-18T17:30:00
-2026-11-18,New Orleans Pelicans,NOP,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-LeftElbowInfection Injury/Illness-BilateralPatellar,2026-11-18T17:30:00
+2026-11-18,Detroit Pistons,DET,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-LeftElbowInfection Injury/Illness-BilateralPatellar,2026-11-18T17:30:00
 2026-11-18,Atlanta Hawks,ATL,CJ McCollum,cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-11-18T17:30:00
 2026-11-18,Oklahoma City Thunder,OKC,Jalen Williams,jalen williams,Out,Injury/Illness-LeftAnkleSurgery,2026-11-18T17:30:00
-2026-11-18,Phoenix Suns,PHX,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-18T17:30:00
+2026-11-18,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-18T17:30:00
 2026-11-18,Dallas Mavericks,DAL,Sergio deLarrea,sergio delarrea,Out,Injury/Illness-RightKneeSprain,2026-11-18T17:30:00
 2026-11-18,Golden State Warriors,GSW,Stephen Curry,stephen curry,Out,Injury/Illness-RightObliqueTear Injury/Illness-RightElbow,2026-11-18T17:30:00
 2026-11-18,Golden State Warriors,GSW,Moses Moody,moses moody,Out,Injury/Illness-LeftPatellarTendon Repair/Surgery,2026-11-18T17:30:00
@@ -928,7 +930,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-20,Brooklyn Nets,BKN,Grant Nelson,grant nelson,Out,Injury/Illness-RightAnkleSprain,2026-11-20T17:30:00
 2026-11-20,Orlando Magic,ORL,Izaiyah Nelson,izaiyah nelson,Out,recovery Injury/Illness-RightPartiallytorn,2026-11-20T17:30:00
 2026-11-20,New Orleans Pelicans,NOP,Trendon Watford,trendon watford,Out,Injury/Illness-RightAnkleSprain,2026-11-20T17:30:00
-2026-11-20,Phoenix Suns,PHX,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-20T17:30:00
+2026-11-20,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-20T17:30:00
 2026-11-20,New Orleans Pelicans,NOP,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-LeftElbowInfection Injury/Illness-BilateralPatellar,2026-11-20T17:30:00
 2026-11-20,New Orleans Pelicans,NOP,Bennedict Mathurin,bennedict mathurin,Out,Injury/Illness-LeftPlantarFasciitis,2026-11-20T17:30:00
 2026-11-20,Detroit Pistons,DET,Duncan Robinson,duncan robinson,Out,Injury/Illness-LeftQuadricepsStrain,2026-11-20T17:30:00
@@ -963,7 +965,8 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-21,Dallas Mavericks,DAL,Dereck LivelyII,dereck lively,Out,Injury/Illness-RightFootSurgery,2026-11-21T17:30:00
 2026-11-21,San Antonio Spurs,SAS,Ja'Kobi Gillespie,jakobi gillespie,Out,GLeague-Two-Way Injury/Illness-LeftHipExternal,2026-11-21T17:30:00
 2026-11-21,New Orleans Pelicans,NOP,Trendon Watford,trendon watford,Out,Injury/Illness-RightAnkleSprain,2026-11-21T17:30:00
-2026-11-21,New Orleans Pelicans,NOP,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-LeftElbowInfection Injury/Illness-BilateralPatellar,2026-11-21T17:30:00
+2026-11-21,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-21T17:30:00
+2026-11-21,Memphis Grizzlies,MEM,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-LeftElbowInfection Injury/Illness-BilateralPatellar,2026-11-21T17:30:00
 2026-11-21,Memphis Grizzlies,MEM,Trey MurphyIII,trey murphy,Out,TendinopathyInjuryMaintenance,2026-11-21T17:30:00
 2026-11-21,Minnesota Timberwolves,MIN,Donte DiVincenzo,donte divincenzo,Out,Repair/Surgery Injury/Illness-RightKnee,2026-11-21T17:30:00
 2026-11-21,Minnesota Timberwolves,MIN,Jaylen Clark,jaylen clark,Out,Injury/Illness-RightHamstringStrain Injury/Illness-RightAchillesTendon,2026-11-21T17:30:00
@@ -1018,7 +1021,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-23,San Antonio Spurs,SAS,Jayden Quaintance,jayden quaintance,Out,Injury/Illness-RightKneeSurgery Injury/Illness-BilateralLowBack,2026-11-23T17:30:00
 2026-11-23,San Antonio Spurs,SAS,Tobias Harris,tobias harris,Out,Injury/Illness-LeftCalfStrain Injury/Illness-LeftShoulder,2026-11-23T17:30:00
 2026-11-23,New Orleans Pelicans,NOP,Trendon Watford,trendon watford,Out,Injury/Illness-RightAnkleSprain,2026-11-23T17:30:00
-2026-11-23,Phoenix Suns,PHX,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-23T17:30:00
+2026-11-23,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-23T17:30:00
 2026-11-23,New Orleans Pelicans,NOP,Bennedict Mathurin,bennedict mathurin,Out,Injury/Illness-LeftPlantarFasciitis,2026-11-23T17:30:00
 2026-11-23,Utah Jazz,UTA,Jaxson Hayes,jaxson hayes,Out,Injury/Illness-LeftKneeStrain,2026-11-23T17:30:00
 2026-11-23,Phoenix Suns,PHX,Mark Williams,mark williams,Out,Injury/Illness-LeftShoulderSurgery,2026-11-23T17:30:00
@@ -1114,7 +1117,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-27,Utah Jazz,UTA,Jaren Jackson Jr.,jaren jackson,Out,Injury/Illness-RightMCLTear,2026-11-27T17:30:00
 2026-11-27,San Antonio Spurs,SAS,Jayden Quaintance,jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-11-27T17:30:00
 2026-11-27,Minnesota Timberwolves,MIN,Donte DiVincenzo,donte divincenzo,Out,Repair/Surgery Injury/Illness-RightKnee,2026-11-27T17:30:00
-2026-11-27,Phoenix Suns,PHX,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-27T17:30:00
+2026-11-27,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-27T17:30:00
 2026-11-27,Minnesota Timberwolves,MIN,Jaylen Clark,jaylen clark,Out,Injury/Illness-RightHamstringStrain Injury/Illness-RightAchillesTendon,2026-11-27T17:30:00
 2026-11-27,Atlanta Hawks,ATL,Mouhamed Gueye,mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-11-27T17:30:00
 2026-11-27,Memphis Grizzlies,MEM,Richie Saunders,richie saunders,Out,Injury/Illness-RightKneeSurgery,2026-11-27T17:30:00
@@ -1143,7 +1146,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-27,Indiana Pacers,IND,Ben Sheppard,ben sheppard,Out,Injury/Illness-LeftMeniscusSurgery,2026-11-27T17:30:00
 2026-11-27,Indiana Pacers,IND,Tyrese Haliburton,tyrese haliburton,Out,Injury/Illness-LeftHamstringStrain Injury/Illness-LeftHamstringInjury,2026-11-27T17:30:00
 2026-11-27,Atlanta Hawks,ATL,CJ McCollum,cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-11-27T17:30:00
-2026-11-28,Milwaukee Bucks,MIL,Bogoljub Markovic,bogoljub markovic,Out,GLeague-OnAssignment Injury/Illness-LowBackInjury,2026-11-28T17:30:00
+2026-11-28,Chicago Bulls,CHI,Bogoljub Markovic,bogoljub markovic,Out,GLeague-OnAssignment Injury/Illness-LowBackInjury,2026-11-28T17:30:00
 2026-11-28,Philadelphia 76ers,PHI,Dominick Barlow,dominick barlow,Out,Management Injury/Illness-LeftHamstringInjury,2026-11-28T17:30:00
 2026-11-28,Philadelphia 76ers,PHI,Joel Embiid,joel embiid,Out,FasciaInjuryManagement Injury/Illness-RightAchillesTendon,2026-11-28T17:30:00
 2026-11-28,Philadelphia 76ers,PHI,Ariel Hukporti,ariel hukporti,Out,Rupture/Tear Injury/Illness-LowBack/Sciatica,2026-11-28T17:30:00
@@ -1182,7 +1185,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-29,Detroit Pistons,DET,Jalen Duren,jalen duren,Out,Injury/Illness-RightHamstringStrain,2026-11-29T17:30:00
 2026-11-29,Orlando Magic,ORL,Jonathan Isaac,jonathan isaac,Out,Management Injury/Illness-LeftAnkleinjury,2026-11-29T17:30:00
 2026-11-29,Detroit Pistons,DET,Ebuka Okorie,ebuka okorie,Out,Injury/Illness-LeftObliqueStrain,2026-11-29T17:30:00
-2026-11-29,Orlando Magic,ORL,Kevin Porter Jr.,kevin porter,Out,Reconditioning Injury/Illness-RightKnee,2026-11-29T17:30:00
+2026-11-29,New Orleans Pelicans,NOP,Kevin Porter Jr.,kevin porter,Out,Reconditioning Injury/Illness-RightKnee,2026-11-29T17:30:00
 2026-11-29,Orlando Magic,ORL,Izaiyah Nelson,izaiyah nelson,Out,recovery Injury/Illness-RightPartiallytorn,2026-11-29T17:30:00
 2026-11-29,Minnesota Timberwolves,MIN,Donte DiVincenzo,donte divincenzo,Out,Repair/Surgery Injury/Illness-RightKnee,2026-11-29T17:30:00
 2026-11-29,Detroit Pistons,DET,Ugonna Onyenso,ugonna onyenso,Out,GLeague-Two-Way Injury/Illness-RightKnee,2026-11-29T17:30:00
@@ -1213,7 +1216,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-29,Utah Jazz,UTA,Svi Mykhailiuk,svi mykhailiuk,Out,Injury/Illness-LeftCalfStrain,2026-11-29T17:30:00
 2026-11-29,New Orleans Pelicans,NOP,Zion Williamson,zion williamson,Out,InjuryManagement,2026-11-29T17:30:00
 2026-11-29,New Orleans Pelicans,NOP,Julian Reese,julian reese,Out,GLeague-Two-Way Injury/Illness-LeftThighContusion,2026-11-29T17:30:00
-2026-11-29,Phoenix Suns,PHX,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-29T17:30:00
+2026-11-29,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-29T17:30:00
 2026-11-29,New Orleans Pelicans,NOP,Bennedict Mathurin,bennedict mathurin,Out,Injury/Illness-LeftPlantarFasciitis,2026-11-29T17:30:00
 2026-11-29,Toronto Raptors,TOR,Kevin McCullar Jr.,kevin mccullar,Out,GLeague-Two-Way Injury/Illness-LeftKneeContusion/,2026-11-29T17:30:00
 2026-11-29,Portland Trail Blazers,POR,Vit Krejci,vit krejci,Out,Injury/Illness-LeftAnkleFracture Injury/Illness-RightCalfTightness/,2026-11-29T17:30:00
@@ -1227,7 +1230,8 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-11-30,Sacramento Kings,SAC,Maxime Raynaud,maxime raynaud,Out,Subluxation Injury/Illness-RightAchillesTendon,2026-11-30T17:30:00
 2026-11-30,Sacramento Kings,SAC,Ben Simmons,ben simmons,Out,Repair/Surgery Injury/Illness-RightACLRepair/,2026-11-30T17:30:00
 2026-11-30,Sacramento Kings,SAC,Sean Pedulla,sean pedulla,Out,GLeague-Two-Way Injury/Illness-RightPatellar,2026-11-30T17:30:00
-2026-11-30,New Orleans Pelicans,NOP,Julian Reese,julian reese,Out,GLeague-Two-Way Injury/Illness-RightPatellofemoral,2026-11-30T17:30:00
+2026-11-30,San Antonio Spurs,SAS,Julian Reese,julian reese,Out,GLeague-Two-Way Injury/Illness-RightPatellofemoral,2026-11-30T17:30:00
+2026-11-30,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-11-30T17:30:00
 2026-11-30,New Orleans Pelicans,NOP,Yves Missi,yves missi,Out,Injury/Illness-LeftKneeSoreness Injury/Illness-BilateralPatellar,2026-11-30T17:30:00
 2026-11-30,New Orleans Pelicans,NOP,Herbert Jones,herbert jones,Out,Injury/Illness-RightKneeTendinitis,2026-11-30T17:30:00
 2026-11-30,Milwaukee Bucks,MIL,Kasparas Jakucionis,kasparas jakucionis,Out,Tenosynovitis Injury/Illness-RightAnkle,2026-11-30T17:30:00
@@ -1283,7 +1287,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-01,Memphis Grizzlies,MEM,Jerami Grant,jerami grant,Out,Injury/Illness-LeftCalfStrain Injury/Illness-Left5thMetatarsal,2026-12-01T17:30:00
 2026-12-01,Memphis Grizzlies,MEM,Karim Lopez,karim lopez,Out,GLeague-OnAssignment Injury/Illness-LumbarDisc,2026-12-01T17:30:00
 2026-12-01,Memphis Grizzlies,MEM,Richie Saunders,richie saunders,Out,Injury/Illness-RightKneeSurgery Injury/Illness-RightHip,2026-12-01T17:30:00
-2026-12-01,Philadelphia 76ers,PHI,Justin Edwards,justin edwards,Out,GLeague-OnAssignment Injury/Illness-RightAchillesTendon,2026-12-01T17:30:00
+2026-12-01,Memphis Grizzlies,MEM,Justin Edwards,justin edwards,Out,GLeague-OnAssignment Injury/Illness-RightAchillesTendon,2026-12-01T17:30:00
 2026-12-01,Philadelphia 76ers,PHI,Ariel Hukporti,ariel hukporti,Out,Rupture/Tear Injury/Illness-LeftHamstringInjury,2026-12-01T17:30:00
 2026-12-01,Atlanta Hawks,ATL,Mouhamed Gueye,mouhamed gueye,Out,Injury/Illness-LeftFootFracture,2026-12-01T17:30:00
 2026-12-01,Memphis Grizzlies,MEM,Cameron Boozer,cameron boozer,Out,Sprain Injury/Illness-LeftAnkleInjury,2026-12-01T17:30:00
@@ -1345,7 +1349,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-02,Philadelphia 76ers,PHI,Jaylen Brown,jaylen brown,Out,Management Injury/Illness-RightFootPlantar,2026-12-02T17:30:00
 2026-12-02,Brooklyn Nets,BKN,Moritz Wagner,moritz wagner,Out,Management Injury/Illness-RightKnee/Injury,2026-12-02T17:30:00
 2026-12-02,Brooklyn Nets,BKN,Nolan Traore,nolan traore,Out,Injury/Illness-RightHamstringStrain Injury/Illness-LeftKneeInjury,2026-12-02T17:30:00
-2026-12-02,Phoenix Suns,PHX,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-12-02T17:30:00
+2026-12-02,New Orleans Pelicans,NOP,Dejounte Murray,dejounte murray,Out,Injury/Illness-LeftAnkleSprain,2026-12-02T17:30:00
 2026-12-02,New Orleans Pelicans,NOP,Bennedict Mathurin,bennedict mathurin,Out,Injury/Illness-LeftPlantarFasciitis,2026-12-02T17:30:00
 2026-12-02,Atlanta Hawks,ATL,Asa Newell,asa newell,Out,Injury/Illness-LeftGreatToeSurgery Injury/Illness-RightACLRepair/,2026-12-02T17:30:00
 2026-12-02,Atlanta Hawks,ATL,CJ McCollum,cj mccollum,Out,Injury/Illness-LeftCalfStrain,2026-12-02T17:30:00
@@ -1497,6 +1501,9 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-10,Washington Wizards,WAS,Tristan Vukcevic,tristan vukcevic,Out,Injury/Illness-LeftHipImpingement Injury/Illness-LeftACLRepair/,2026-12-10T17:30:00
 2026-12-10,Washington Wizards,WAS,Justin Champagnie,justin champagnie,Out,Injury/Illness-RightFootSurgery,2026-12-10T17:30:00
 2026-12-10,Cleveland Cavaliers,CLE,Craig Porter Jr.,craig porter,Out,Injury/Illness-Illness,2026-12-10T17:30:00
+2026-12-11,San Antonio Spurs,SAS,Tobias Harris,tobias harris,Out,Injury/Illness-LeftCalfStrain,2026-12-11T17:30:00
+2026-12-11,San Antonio Spurs,SAS,Keldon Johnson,keldon johnson,Out,Injury/Illness-RightHamstringStrain,2026-12-11T17:30:00
+2026-12-11,San Antonio Spurs,SAS,Jayden Quaintance,jayden quaintance,Out,Injury/Illness-RightKneeSurgery,2026-12-11T17:30:00
 2026-12-12,Portland Trail Blazers,POR,Vit Krejci,vit krejci,Out,Injury/Illness-LeftAnkleFracture Injury/Illness-RightCalfInjury,2026-12-12T17:30:00
 2026-12-12,Phoenix Suns,PHX,Mark Williams,mark williams,Out,Injury/Illness-LeftShoulderSurgery,2026-12-12T17:30:00
 2026-12-12,Utah Jazz,UTA,Josh Green,josh green,Out,Injury/Illness-RightAnkleSprain,2026-12-12T17:30:00
@@ -1703,11 +1710,11 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-18,Phoenix Suns,PHX,Mark Williams,mark williams,Out,Injury/Illness-LeftShoulderSurgery,2026-12-18T17:30:00
 2026-12-18,Milwaukee Bucks,MIL,Kam Jones,kam jones,Out,GLeague-Two-Way Injury/Illness-RightAdductorInjury,2026-12-18T17:30:00
 2026-12-18,Milwaukee Bucks,MIL,Myles Turner,myles turner,Out,Injury/Illness-RightMCLSprain,2026-12-18T17:30:00
-2026-12-18,Sacramento Kings,SAC,Jonathan Mogbo,jonathan mogbo,Out,GLeague-Two-Way Injury/Illness-LeftAnkleInjury,2026-12-18T17:30:00
+2026-12-18,Milwaukee Bucks,MIL,Jonathan Mogbo,jonathan mogbo,Out,GLeague-Two-Way Injury/Illness-LeftAnkleInjury,2026-12-18T17:30:00
 2026-12-18,Sacramento Kings,SAC,Sean Pedulla,sean pedulla,Out,GLeague-Two-Way Injury/Illness-RightAchillesTendon,2026-12-18T17:30:00
 2026-12-18,New Orleans Pelicans,NOP,Bennedict Mathurin,bennedict mathurin,Out,Injury/Illness-LeftPlantarFasciitis,2026-12-18T17:30:00
 2026-12-18,New Orleans Pelicans,NOP,Karlo Matkovic,karlo matkovic,Out,Injury/Illness-LeftAchillesTendinitis,2026-12-18T17:30:00
-2026-12-18,New Orleans Pelicans,NOP,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-Flu-LikeSymptoms,2026-12-18T17:30:00
+2026-12-18,Milwaukee Bucks,MIL,Bryce McGowens,bryce mcgowens,Out,Injury/Illness-Flu-LikeSymptoms,2026-12-18T17:30:00
 2026-12-18,San Antonio Spurs,SAS,De'Aaron Fox,deaaron fox,Out,Injury/Illness-RightHamstringStrain,2026-12-18T17:30:00
 2026-12-18,Milwaukee Bucks,MIL,Nate Ament,nate ament,Out,Injury/Illness-LumbarSpineSpasm,2026-12-18T17:30:00
 2026-12-18,Chicago Bulls,CHI,Dailyn Swain,dailyn swain,Out,GLeague-OnAssignment Injury/Illness-RightMetacarpal,2026-12-18T17:30:00
@@ -1760,7 +1767,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-19,Dallas Mavericks,DAL,Tarik Biberovic,tarik biberovic,Out,Injury/Illness-RightHeelBursitis,2026-12-19T17:30:00
 2026-12-19,Chicago Bulls,CHI,Jaylin Sellers,jaylin sellers,Out,GLeague-OnAssignment Injury/Illness-LeftCalfTightness/,2026-12-19T17:30:00
 2026-12-19,Atlanta Hawks,ATL,Henri Veesaar,henri veesaar,Out,Surgery Injury/Illness-LeftAchillesTendinitis,2026-12-19T17:30:00
-2026-12-19,Dallas Mavericks,DAL,Jett Howard,jett howard,Out,Injury/Illness-RightKneeSprain Injury/Illness-LeftKneeInjury,2026-12-19T17:30:00
+2026-12-19,Orlando Magic,ORL,Jett Howard,jett howard,Out,Injury/Illness-RightKneeSprain Injury/Illness-LeftKneeInjury,2026-12-19T17:30:00
 2026-12-20,Indiana Pacers,IND,Tyrese Haliburton,tyrese haliburton,Out,Injury/Illness-LeftHamstringStrain Injury/Illness-Left5thMetatarsal,2026-12-20T17:30:00
 2026-12-20,Golden State Warriors,GSW,Draymond Green,draymond green,Out,Management Injury/Illness-LeftKneeInjury,2026-12-20T17:30:00
 2026-12-20,Milwaukee Bucks,MIL,Myles Turner,myles turner,Out,Injury/Illness-RightMCLSprain ReturntoCompetition,2026-12-20T17:30:00
@@ -1775,7 +1782,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-20,New Orleans Pelicans,NOP,Karlo Matkovic,karlo matkovic,Out,Injury/Illness-LeftAchillesTendinitis,2026-12-20T17:30:00
 2026-12-20,New Orleans Pelicans,NOP,Bennedict Mathurin,bennedict mathurin,Out,Injury/Illness-LeftPlantarFasciitis,2026-12-20T17:30:00
 2026-12-20,Indiana Pacers,IND,Ben Sheppard,ben sheppard,Out,Injury/Illness-LeftMeniscusSurgery,2026-12-20T17:30:00
-2026-12-20,Boston Celtics,BOS,Dillon Mitchell,dillon mitchell,Out,GLeague-Two-Way Injury/Illness-RightKneeContusion,2026-12-20T17:30:00
+2026-12-20,Detroit Pistons,DET,Dillon Mitchell,dillon mitchell,Out,GLeague-Two-Way Injury/Illness-RightKneeContusion,2026-12-20T17:30:00
 2026-12-20,LA Clippers,LAC,Jordan Miller,jordan miller,Out,Surgery Injury/Illness-RightToeInjury,2026-12-20T17:30:00
 2026-12-20,San Antonio Spurs,SAS,Keldon Johnson,keldon johnson,Out,Injury/Illness-RightHamstringStrain,2026-12-20T17:30:00
 2026-12-20,San Antonio Spurs,SAS,De'Aaron Fox,deaaron fox,Out,Injury/Illness-RightHamstringStrain Injury/Illness-LeftCalfInjury,2026-12-20T17:30:00
@@ -1811,7 +1818,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-20,Utah Jazz,UTA,Darryn Peterson,darryn peterson,Out,Injury/Illness-RightAdductorStrain,2026-12-20T17:30:00
 2026-12-20,Utah Jazz,UTA,Josh Green,josh green,Out,Injury/Illness-RightAnkleSprain,2026-12-20T17:30:00
 2026-12-20,Miami Heat,MIA,Andrew Wiggins,andrew wiggins,Out,Injury/Illness-BilateralBackSpasms,2026-12-20T17:30:00
-2026-12-20,Oklahoma City Thunder,OKC,Chet Holmgren,chet holmgren,Out,Recovery Injury/Illness-LeftKnee/TornACL/,2026-12-20T17:30:00
+2026-12-20,Cleveland Cavaliers,CLE,Chet Holmgren,chet holmgren,Out,Recovery Injury/Illness-LeftKnee/TornACL/,2026-12-20T17:30:00
 2026-12-20,Miami Heat,MIA,Keshad Johnson,keshad johnson,Out,GLeague-Two-Way Injury/Illness-BilateralHamstring,2026-12-20T17:30:00
 2026-12-21,Minnesota Timberwolves,MIN,Joan Beringer,joan beringer,Out,Injury/Illness-LeftKneeSprain Injury/Illness-RightAchillesTendon,2026-12-21T17:30:00
 2026-12-21,Phoenix Suns,PHX,Mark Williams,mark williams,Out,Injury/Illness-LeftShoulderSurgery,2026-12-21T17:30:00
@@ -1844,7 +1851,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-21,Cleveland Cavaliers,CLE,Khalifa Diop,khalifa diop,Out,GLeague-OnAssignment Injury/Illness-LowBackStress,2026-12-21T17:30:00
 2026-12-21,Philadelphia 76ers,PHI,Joel Embiid,joel embiid,Out,Sprain/BoneBruise Injury/Illness-RightAchillesTendon,2026-12-21T17:30:00
 2026-12-21,Charlotte Hornets,CHA,Kon Knueppel,kon knueppel,Out,Injury/Illness-LeftHamstringStrain,2026-12-21T17:30:00
-2026-12-21,Sacramento Kings,SAC,Jonathan Mogbo,jonathan mogbo,Out,GLeague-Two-Way Injury/Illness-LeftAnkleInjury,2026-12-21T17:30:00
+2026-12-21,Charlotte Hornets,CHA,Jonathan Mogbo,jonathan mogbo,Out,GLeague-Two-Way Injury/Illness-LeftAnkleInjury,2026-12-21T17:30:00
 2026-12-21,Sacramento Kings,SAC,Sean Pedulla,sean pedulla,Out,GLeague-Two-Way Injury/Illness-RightAchillesTendon,2026-12-21T17:30:00
 2026-12-21,Sacramento Kings,SAC,Ben Simmons,ben simmons,Out,Repair/Surgery Injury/Illness-RightHighAnkle,2026-12-21T17:30:00
 2026-12-21,Orlando Magic,ORL,Paolo Banchero,paolo banchero,Out,Sprain Injury/Illness-LeftRupturedpectoral,2026-12-21T17:30:00
@@ -1855,7 +1862,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-21,Brooklyn Nets,BKN,Nolan Traore,nolan traore,Out,Injury/Illness-RightHamstringStrain Injury/Illness-RightMedialAnkle,2026-12-21T17:30:00
 2026-12-21,Orlando Magic,ORL,Goga Bitadze,goga bitadze,Out,tendon Injury/Illness-LeftKneeInjury,2026-12-21T17:30:00
 2026-12-21,Portland Trail Blazers,POR,Chris Youngblood,chris youngblood,Out,"GLeague-Two-Way Injury/Illness-Back,Injury",2026-12-21T17:30:00
-2026-12-21,Brooklyn Nets,BKN,Ben Saraf,ben saraf,Out,GLeague-OnAssignment Injury/Illness-RightHip,2026-12-21T17:30:00
+2026-12-21,Portland Trail Blazers,POR,Ben Saraf,ben saraf,Out,GLeague-OnAssignment Injury/Illness-RightHip,2026-12-21T17:30:00
 2026-12-21,Portland Trail Blazers,POR,Vit Krejci,vit krejci,Out,Injury/Illness-LeftAnkleFracture Injury/Illness-RightCalfInjury,2026-12-21T17:30:00
 2026-12-21,Chicago Bulls,CHI,Jalen Smith,jalen smith,Out,Injury/Illness-LeftCalfStrain Injury/Illness-RightMetacarpal,2026-12-21T17:30:00
 2026-12-21,Chicago Bulls,CHI,Tobe Awaka,tobe awaka,Out,GLeague-Two-Way Injury/Illness-RightAdductor/Groin,2026-12-21T17:30:00
@@ -1882,7 +1889,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-22,Golden State Warriors,GSW,Jimmy ButlerIII,jimmy butler,Out,Surgery Injury/Illness-RightElbowInjury,2026-12-22T17:30:00
 2026-12-22,Dallas Mavericks,DAL,P.J. Washington,p j washington,Out,Injury/Illness-LeftFourthFinger Sprain,2026-12-22T17:30:00
 2026-12-22,Dallas Mavericks,DAL,Dereck LivelyII,dereck lively,Out,Injury/Illness-RightFootSurgery,2026-12-22T17:30:00
-2026-12-22,Dallas Mavericks,DAL,Jett Howard,jett howard,Out,Injury/Illness-RightKneeSprain Injury/Illness-LeftKneeInjury,2026-12-22T17:30:00
+2026-12-22,Detroit Pistons,DET,Jett Howard,jett howard,Out,Injury/Illness-RightKneeSprain Injury/Illness-LeftKneeInjury,2026-12-22T17:30:00
 2026-12-22,Golden State Warriors,GSW,Stephen Curry,stephen curry,Out,Management Injury/Illness-LeftAbdominalInjury,2026-12-22T17:30:00
 2026-12-23,Toronto Raptors,TOR,Trayce Jackson-Davis,trayce jackson-davis,Out,Injury/Illness-LeftAnkleSprain,2026-12-23T17:30:00
 2026-12-23,Oklahoma City Thunder,OKC,Jalen Williams,jalen williams,Out,Injury/Illness-LeftAnkleSurgery,2026-12-23T17:30:00
@@ -1911,7 +1918,7 @@ game_date,team,team_abbr,player,player_key,status,reason,report_time
 2026-12-23,Sacramento Kings,SAC,Leaky Black,leaky black,Out,Injury/Illness-LeftAnkleSoreness,2026-12-23T17:30:00
 2026-12-23,Dallas Mavericks,DAL,Dereck LivelyII,dereck lively,Out,Injury/Illness-RightFootSurgery,2026-12-23T17:30:00
 2026-12-23,Dallas Mavericks,DAL,Kyrie Irving,kyrie irving,Out,Management Injury/Illness-RightAnkle,2026-12-23T17:30:00
-2026-12-23,Dallas Mavericks,DAL,Jett Howard,jett howard,Out,Injury/Illness-RightKneeSprain Injury/Illness-LeftKneeInjury,2026-12-23T17:30:00
+2026-12-23,Indiana Pacers,IND,Jett Howard,jett howard,Out,Injury/Illness-RightKneeSprain Injury/Illness-LeftKneeInjury,2026-12-23T17:30:00
 2026-12-23,Phoenix Suns,PHX,Mark Williams,mark williams,Out,Injury/Illness-LeftShoulderSurgery,2026-12-23T17:30:00
 2026-12-23,Indiana Pacers,IND,Ben Sheppard,ben sheppard,Out,Injury/Illness-LeftMeniscusTear,2026-12-23T17:30:00
 2026-12-23,Indiana Pacers,IND,Quenton Jackson,quenton jackson,Out,Fracture(JonesFracture) Injury/Illness-LeftHamstringInjury,2026-12-23T17:30:00

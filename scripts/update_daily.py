@@ -15,7 +15,9 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 import sys
+import tempfile
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -24,7 +26,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from aggregate import build_season_payload, wrap_dual_modes, write_season_json
-from constants import INJURY_DIR, SEASONS
+from constants import DATA_DIR, INJURY_DIR, SEASONS
 from darko import DarkoStore
 from fetch_darko_snapshot import fetch_darko_web_rows, write_darko_csv
 from fetch_standings import write_standings
@@ -85,12 +87,13 @@ def main() -> None:
         if csv.exists():
             existing = pd.read_csv(csv)
 
-    fresh = fetch_reports_range(
-        window_start,
-        window_end,
-        cache_path=INJURY_DIR / f"reports_daily_{today.isoformat()}.parquet",
-        prefer_cache=False,
-    )
+    with tempfile.TemporaryDirectory(prefix="nba-injuries-") as tmp:
+        fresh = fetch_reports_range(
+            window_start,
+            window_end,
+            cache_path=Path(tmp) / f"reports_daily_{today.isoformat()}.parquet",
+            prefer_cache=False,
+        )
     if not fresh.empty:
         if existing.empty:
             merged = fresh
@@ -150,6 +153,15 @@ def main() -> None:
         gp = build_gp_payload(season, darko)
     except Exception as e:
         print(f"GP mode skipped ({e})")
+        existing_path = DATA_DIR / f"{season}.json"
+        if existing_path.exists():
+            try:
+                prev = json.loads(existing_path.read_text(encoding="utf-8"))
+                gp = (prev.get("modes") or {}).get("gp")
+                if gp:
+                    print("Keeping previous GP mode payload")
+            except Exception:
+                gp = None
     payload = wrap_dual_modes(season, injury, gp)
     path = write_season_json(payload, season)
     try:

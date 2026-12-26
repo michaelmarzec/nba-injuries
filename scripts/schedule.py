@@ -9,6 +9,7 @@ from pathlib import Path
 import pandas as pd
 
 from constants import RAW_DIR, SEASONS, TEAM_NAME_TO_ABBR
+from nba_stats import NBA_TIMEOUT, nba_call
 
 
 def season_in_progress(season_key: str) -> bool:
@@ -31,14 +32,23 @@ def fetch_season_games(season_key: str, *, cache: bool = True) -> pd.DataFrame:
     except ImportError as e:
         raise SystemExit("nba_api required. pip install -r requirements.txt") from e
 
-    # Pull all games for season; filter regular season via season_type
-    time.sleep(0.6)
-    finder = leaguegamefinder.LeagueGameFinder(
-        season_nullable=meta["nba_api_season"],
-        season_type_nullable="Regular Season",
-        league_id_nullable="00",
-    )
-    games = finder.get_data_frames()[0]
+    def _fetch():
+        time.sleep(0.6)
+        finder = leaguegamefinder.LeagueGameFinder(
+            season_nullable=meta["nba_api_season"],
+            season_type_nullable="Regular Season",
+            league_id_nullable="00",
+            timeout=NBA_TIMEOUT,
+        )
+        return finder.get_data_frames()[0]
+
+    try:
+        games = nba_call(_fetch)
+    except Exception as e:
+        if cache_path.exists():
+            print(f"Live schedule fetch failed ({e}); using {cache_path.name}")
+            return pd.read_csv(cache_path)
+        raise
     # Each game appears twice (once per team). Collapse by GAME_ID.
     rows = []
     for gid, grp in games.groupby("GAME_ID"):

@@ -13,6 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from constants import DATA_DIR, SEASONS, TEAM_NAME_TO_ABBR, TEAM_ORDER
+from nba_stats import NBA_TIMEOUT, nba_call
 
 ABBR_NORMALIZE = {
     "BRK": "BKN",
@@ -25,11 +26,15 @@ def fetch_standings(season_key: str) -> dict:
     from nba_api.stats.endpoints import leaguestandingsv3
 
     meta = SEASONS[season_key]
-    time.sleep(0.6)
-    df = leaguestandingsv3.LeagueStandingsV3(
-        season=meta["nba_api_season"],
-        season_type="Regular Season",
-    ).get_data_frames()[0]
+    def _fetch():
+        time.sleep(0.6)
+        return leaguestandingsv3.LeagueStandingsV3(
+            season=meta["nba_api_season"],
+            season_type="Regular Season",
+            timeout=NBA_TIMEOUT,
+        ).get_data_frames()[0]
+
+    df = nba_call(_fetch)
 
     teams = []
     for row in df.itertuples(index=False):

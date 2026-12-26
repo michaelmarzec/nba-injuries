@@ -1,11 +1,11 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-12-26T15:12:57Z",
+  "updated_at": "2026-12-26T15:18:14Z",
   "mode_default": "injury",
   "modes": {
     "injury": {
       "season": "2026-27",
-      "updated_at": "2026-12-26T15:12:57Z",
+      "updated_at": "2026-12-26T15:18:14Z",
       "methodology": {
         "replacement": "average",
         "wins_per_team_rating": 2.7,

@@ -21,6 +21,7 @@ from constants import ABBR_TO_NAME, RAW_DIR, SEASONS, TEAM_COLORS, TEAM_ORDER
 from darko import DarkoStore
 from model import REPLACEMENT_MODE, estimate_absence
 from names import normalize_name
+from nba_stats import NBA_TIMEOUT, nba_call
 from schedule import fetch_season_games, season_in_progress, team_game_dates
 
 # nba_api sometimes uses legacy abbreviations
@@ -51,12 +52,22 @@ def fetch_player_gp(season_key: str, *, cache: bool = True) -> pd.DataFrame:
 
     from nba_api.stats.endpoints import leaguedashplayerstats
 
-    time.sleep(0.6)
-    stats = leaguedashplayerstats.LeagueDashPlayerStats(
-        season=meta["nba_api_season"],
-        season_type_all_star="Regular Season",
-        per_mode_detailed="PerGame",
-    ).get_data_frames()[0]
+    def _fetch():
+        time.sleep(0.6)
+        return leaguedashplayerstats.LeagueDashPlayerStats(
+            season=meta["nba_api_season"],
+            season_type_all_star="Regular Season",
+            per_mode_detailed="PerGame",
+            timeout=NBA_TIMEOUT,
+        ).get_data_frames()[0]
+
+    try:
+        stats = nba_call(_fetch)
+    except Exception as e:
+        if cache_path.exists():
+            print(f"Live player GP fetch failed ({e}); using {cache_path.name}")
+            return pd.read_csv(cache_path)
+        raise
 
     out = stats[["PLAYER_NAME", "TEAM_ABBREVIATION", "GP", "MIN"]].copy()
     out.columns = ["player", "team_abbr", "gp", "mpg"]

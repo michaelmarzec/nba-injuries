@@ -29,7 +29,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data raw/darko raw/injuries/absences_*.csv raw/injuries/absences_*.json raw/injuries/reports_*.csv raw/schedule
+          git add data raw/darko raw/schedule
+          git add raw/injuries/absences_*.csv raw/injuries/absences_*.json raw/injuries/reports_20*.csv
           if git diff --cached --quiet; then
             echo "No data changes"
             exit 0

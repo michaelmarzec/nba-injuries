@@ -18,12 +18,20 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=21" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body>
   <div class="page">
     <header class="card team-hero">
+      <nav class="site-switch" aria-label="Related NBA sites">
+        <button type="button" class="site-switch-toggle" aria-expanded="false" aria-haspopup="true">NBA Injuries</button>
+        <ul class="site-switch-menu">
+          <li><a href="https://nbainjury.app/" aria-current="page">NBA Injuries</a></li>
+          <li><a href="https://nbaage.com/">NBA Age</a></li>
+          <li><a href="https://nbawp.com/">NBA-WP</a></li>
+        </ul>
+      </nav>
       <p class="back"><a href="index.html" id="backLink">← All teams</a></p>
       <h1 class="header" id="teamTitle">Team</h1>
       <p class="sub-header" id="teamQuestion">How many wins has injury cost this team?</p>
@@ -136,5 +144,26 @@
     </footer>
   </div>
   <script src="team.js?v=19"></script>
+  <script>
+    (function () {
+      var nav = document.querySelector(".site-switch");
+      if (!nav) return;
+      var toggle = nav.querySelector(".site-switch-toggle");
+      function setOpen(open) {
+        nav.classList.toggle("open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      }
+      toggle.addEventListener("click", function (event) {
+        event.preventDefault();
+        setOpen(!nav.classList.contains("open"));
+      });
+      document.addEventListener("click", function (event) {
+        if (!event.target.closest(".site-switch")) setOpen(false);
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") setOpen(false);
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -234,8 +234,8 @@ async function loadSeason(file) {
     b.classList.toggle("active", b.dataset.mode === state.mode);
   });
   document.getElementById("updatedAt").textContent = state.data.updated_at
-    ? `Updated ${state.data.updated_at}.`
-    : "";
+    ? `Last Updated: ${formatLastUpdated(state.data.updated_at)}`
+    : "Last Updated:";
   renderAll();
 }
 
@@ -243,6 +243,14 @@ async function fetchJson(url) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url}: ${res.status}`);
   return res.json();
+}
+
+function formatLastUpdated(iso) {
+  const match = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (match) return `${Number(match[2])}/${Number(match[3])}/${match[1]}`;
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return `${date.getMonth() + 1}/${date.getDate()}/${date.getFullYear()}`;
 }
 
 function topByWins(team) {

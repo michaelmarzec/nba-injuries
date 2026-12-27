@@ -183,12 +183,20 @@ function syncUrl() {
   if (backLink) backLink.href = home;
 }
 
+function formatLastUpdated(iso) {
+  const match = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (match) return `${Number(match[2])}/${Number(match[3])}/${match[1]}`;
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return iso;
+  return `${date.getMonth() + 1}/${date.getDate()}/${date.getFullYear()}`;
+}
+
 async function load() {
   const res = await fetch(`data/${state.seasonFile}?v=18`);
   state.data = await res.json();
   document.getElementById("updatedAt").textContent = state.data.updated_at
-    ? `Updated ${state.data.updated_at}.`
-    : "";
+    ? `Last Updated: ${formatLastUpdated(state.data.updated_at)}`
+    : "Last Updated:";
   syncUrl();
   render();
 }

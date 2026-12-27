@@ -12,7 +12,8 @@
         "games_per_season": 82,
         "absence_rule": "Out + Injury/Illness only",
         "formula": "wins = DPM * (MPG/48) * (2.7/82); dollars = (salary/82) * games",
-        "mode": "injury"
+        "mode": "injury",
+        "standings": "if-healthy wins = actual wins + schedule-aware net wins lost; each game transfers wins between the two teams"
       },
       "meta": {
         "absence_rows_rated": 6313,
@@ -2365,7 +2366,8 @@
               "reason": "FractureManagement",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 6.227
         },
         {
           "abbr": "OKC",
@@ -6603,7 +6605,8 @@
               "reason": "Recovery Injury/Illness-RightHamstring;",
               "darko_asof": "2026-01-19"
             }
-          ]
+          ],
+          "wins_lost_net": 5.656
         },
         {
           "abbr": "GSW",
@@ -10289,7 +10292,8 @@
               "reason": "Injury/Illness-RightAnkle;Sprain Injury/Illness-LeftLowBack;Injury",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 4.036
         },
         {
           "abbr": "MIL",
@@ -13499,7 +13503,8 @@
               "reason": "Injury/Illness-RightKnee;Sprain",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 3.531
         },
         {
           "abbr": "MEM",
@@ -17745,7 +17750,8 @@
               "reason": "Soreness Injury/Illness-RightKnee;Surgery",
               "darko_asof": "2026-01-19"
             }
-          ]
+          ],
+          "wins_lost_net": 2.596
         },
         {
           "abbr": "HOU",
@@ -20843,7 +20849,8 @@
               "reason": "Injury/Illness-LeftAnkle;Surgery",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 2.571
         },
         {
           "abbr": "IND",
@@ -25065,7 +25072,8 @@
               "reason": "Injury/Illness-RightACL;Tear Injury/Illness-RightAchillesTendon;",
               "darko_asof": "2026-01-19"
             }
-          ]
+          ],
+          "wins_lost_net": 1.695
         },
         {
           "abbr": "DEN",
@@ -28278,7 +28286,8 @@
               "reason": "Strain Injury/Illness-RightShoulder;",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 1.276
         },
         {
           "abbr": "LAL",
@@ -30939,7 +30948,8 @@
               "reason": "Management Injury/Illness-LeftFoot;Injury",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 1.735
         },
         {
           "abbr": "DAL",
@@ -34100,7 +34110,8 @@
               "reason": "Injury/Illness-RightFoot;Surgery",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 1.634
         },
         {
           "abbr": "CLE",
@@ -37387,7 +37398,8 @@
               "reason": "Injury/Illness-LeftCalf;Strain",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 0.859
         },
         {
           "abbr": "ORL",
@@ -40158,7 +40170,8 @@
               "reason": "Injury/Illness-LeftAnkle;Sprain",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 0.331
         },
         {
           "abbr": "NYK",
@@ -42541,7 +42554,8 @@
               "reason": "ObliqueStrain Injury/Illness-LeftAnkle;LeftAnkle",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 0.996
         },
         {
           "abbr": "PHI",
@@ -45407,7 +45421,8 @@
               "reason": "Recovery Injury/Illness-N/a;Post",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -0.269
         },
         {
           "abbr": "MIA",
@@ -47691,7 +47706,8 @@
               "reason": "Contusion Injury/Illness-RightShoulder;",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": 0.546
         },
         {
           "abbr": "SAS",
@@ -50082,7 +50098,8 @@
               "reason": "Soreness",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -0.42
         },
         {
           "abbr": "POR",
@@ -54288,7 +54305,8 @@
               "reason": "Injury/Illness-LeftCalf;Contusion Injury/Illness-LeftAchillesTendon;",
               "darko_asof": "2026-01-19"
             }
-          ]
+          ],
+          "wins_lost_net": -1.463
         },
         {
           "abbr": "LAC",
@@ -57675,7 +57693,8 @@
               "reason": "Injury/Illness-LeftHip;Fracture",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -0.825
         },
         {
           "abbr": "UTA",
@@ -61889,7 +61908,8 @@
               "reason": "Injury/Illness-Nose;InjuryRecovery",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -1.065
         },
         {
           "abbr": "MIN",
@@ -63555,7 +63575,8 @@
               "reason": "Maintenance Injury/Illness-RightKnee;Injury",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -1.082
         },
         {
           "abbr": "PHX",
@@ -66540,7 +66561,8 @@
               "reason": "Management Injury/Illness-LeftFoot;Injury",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -1.813
         },
         {
           "abbr": "DET",
@@ -68541,7 +68563,8 @@
               "reason": "Injury/Illness-LeftCalf;Strain Injury/Illness-LeftLateral",
               "darko_asof": "2026-01-19"
             }
-          ]
+          ],
+          "wins_lost_net": -2.6
         },
         {
           "abbr": "TOR",
@@ -70515,7 +70538,8 @@
               "reason": "Recovery",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -2.108
         },
         {
           "abbr": "BKN",
@@ -73293,7 +73317,8 @@
               "reason": "Injury/Illness-N/a;Illness",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -3.07
         },
         {
           "abbr": "CHA",
@@ -76195,7 +76220,8 @@
               "reason": "Injury/Illness-RightAnkle;Surgery",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -3.208
         },
         {
           "abbr": "WAS",
@@ -80441,7 +80467,8 @@
               "reason": "Injury/Illness-LeftElbow;Sprain Injury/Illness-Cervical/Lumbar;",
               "darko_asof": "2026-01-19"
             }
-          ]
+          ],
+          "wins_lost_net": -2.899
         },
         {
           "abbr": "ATL",
@@ -82617,7 +82644,8 @@
               "reason": "Inflammation",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -2.687
         },
         {
           "abbr": "CHI",
@@ -86671,7 +86699,8 @@
               "reason": "Contusion Injury/Illness-BilateralPlantar",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -2.933
         },
         {
           "abbr": "NOP",
@@ -89601,7 +89630,8 @@
               "reason": "Fracture Injury/Illness-RightHand/finger;",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -3.671
         },
         {
           "abbr": "SAC",
@@ -93460,7 +93490,8 @@
               "reason": "Strain Injury/Illness-LeftThumb;UCL",
               "darko_asof": "2026-04-12"
             }
-          ]
+          ],
+          "wins_lost_net": -3.577
         }
       ]
     },
@@ -93472,7 +93503,8 @@
         "formula": "wins = DPM * (MPG/48) * (2.7/82) * games_missed; dollars = (salary/82) * games_missed",
         "chart_note": "Cumulative chart spreads each player's season gap evenly across team game dates; season totals are exact. Rotation filter: MPG \u2265 10.",
         "wins_per_team_rating": 2.7,
-        "games_per_season": 82
+        "games_per_season": 82,
+        "standings": "if-healthy wins = actual wins + schedule-aware net wins lost; each game transfers wins between the two teams"
       },
       "meta": {
         "players_with_gap": 449,
@@ -94696,7 +94728,8 @@
               "dollars_lost": 1011566.0,
               "reason": "GP gap (75/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 13.947
         },
         {
           "abbr": "GSW",
@@ -95686,7 +95719,8 @@
               "dollars_lost": 268839.0,
               "reason": "GP gap (73/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 9.24
         },
         {
           "abbr": "SAS",
@@ -96584,7 +96618,8 @@
               "dollars_lost": 1235804.0,
               "reason": "GP gap (77/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 8.603
         },
         {
           "abbr": "ORL",
@@ -97509,7 +97544,8 @@
               "dollars_lost": 564567.0,
               "reason": "GP gap (78/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 6.683
         },
         {
           "abbr": "LAL",
@@ -98480,7 +98516,8 @@
               "dollars_lost": 572372.0,
               "reason": "GP gap (78/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 7.499
         },
         {
           "abbr": "CHA",
@@ -99378,7 +99415,8 @@
               "dollars_lost": 130289.0,
               "reason": "GP gap (81/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 6.577
         },
         {
           "abbr": "MIA",
@@ -100349,7 +100387,8 @@
               "dollars_lost": 289006.0,
               "reason": "GP gap (77/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 6.191
         },
         {
           "abbr": "LAC",
@@ -101339,7 +101378,8 @@
               "dollars_lost": 796768.0,
               "reason": "GP gap (75/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 7.397
         },
         {
           "abbr": "POR",
@@ -102291,7 +102331,8 @@
               "dollars_lost": 466900.0,
               "reason": "GP gap (77/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 7.213
         },
         {
           "abbr": "TOR",
@@ -103189,7 +103230,8 @@
               "dollars_lost": 64040.0,
               "reason": "GP gap (80/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 5.97
         },
         {
           "abbr": "DET",
@@ -104160,7 +104202,8 @@
               "dollars_lost": 450472.0,
               "reason": "GP gap (78/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 6.08
         },
         {
           "abbr": "BOS",
@@ -105226,7 +105269,8 @@
               "dollars_lost": 282237.0,
               "reason": "GP gap (79/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 3.329
         },
         {
           "abbr": "CLE",
@@ -106349,7 +106393,8 @@
               "dollars_lost": 299401.0,
               "reason": "GP gap (72/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 2.674
         },
         {
           "abbr": "NYK",
@@ -107434,7 +107479,8 @@
               "dollars_lost": 4839094.0,
               "reason": "GP gap (75/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 2.288
         },
         {
           "abbr": "OKC",
@@ -108519,7 +108565,8 @@
               "dollars_lost": 378562.0,
               "reason": "GP gap (77/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": 2.056
         },
         {
           "abbr": "MIL",
@@ -109623,7 +109670,8 @@
               "dollars_lost": 0.0,
               "reason": "GP gap (78/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -1.128
         },
         {
           "abbr": "DEN",
@@ -110727,7 +110775,8 @@
               "dollars_lost": 59742.0,
               "reason": "GP gap (80/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -0.87
         },
         {
           "abbr": "HOU",
@@ -111774,7 +111823,8 @@
               "dollars_lost": 378179.0,
               "reason": "GP gap (79/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -0.834
         },
         {
           "abbr": "CHI",
@@ -112878,7 +112928,8 @@
               "dollars_lost": 354842.0,
               "reason": "GP gap (77/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -4.698
         },
         {
           "abbr": "UTA",
@@ -113982,7 +114033,8 @@
               "dollars_lost": 195127.0,
               "reason": "GP gap (77/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -4.161
         },
         {
           "abbr": "MIN",
@@ -115067,7 +115119,8 @@
               "dollars_lost": 1204487.0,
               "reason": "GP gap (79/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -4.959
         },
         {
           "abbr": "IND",
@@ -116209,7 +116262,8 @@
               "dollars_lost": 520249.0,
               "reason": "GP gap (76/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -6.415
         },
         {
           "abbr": "DAL",
@@ -117313,7 +117367,8 @@
               "dollars_lost": 501755.0,
               "reason": "GP gap (77/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -5.135
         },
         {
           "abbr": "SAC",
@@ -118379,7 +118434,8 @@
               "dollars_lost": 1598089.0,
               "reason": "GP gap (77/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -5.515
         },
         {
           "abbr": "ATL",
@@ -119502,7 +119558,8 @@
               "dollars_lost": 788927.0,
               "reason": "GP gap (78/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -6.749
         },
         {
           "abbr": "PHX",
@@ -120587,7 +120644,8 @@
               "dollars_lost": 59742.0,
               "reason": "GP gap (80/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -6.118
         },
         {
           "abbr": "WAS",
@@ -121672,7 +121730,8 @@
               "dollars_lost": 365540.0,
               "reason": "GP gap (74/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -6.911
         },
         {
           "abbr": "NOP",
@@ -122738,7 +122797,8 @@
               "dollars_lost": 67097.0,
               "reason": "GP gap (81/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -8.823
         },
         {
           "abbr": "BKN",
@@ -123842,7 +123902,8 @@
               "dollars_lost": 4287323.0,
               "reason": "GP gap (69/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -10.145
         },
         {
           "abbr": "MEM",
@@ -125060,7 +125121,8 @@
               "dollars_lost": 330153.0,
               "reason": "GP gap (72/82 played)"
             }
-          ]
+          ],
+          "wins_lost_net": -23.285
         }
       ]
     }
@@ -127424,7 +127486,8 @@
           "reason": "FractureManagement",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 6.227
     },
     {
       "abbr": "OKC",
@@ -131662,7 +131725,8 @@
           "reason": "Recovery Injury/Illness-RightHamstring;",
           "darko_asof": "2026-01-19"
         }
-      ]
+      ],
+      "wins_lost_net": 5.656
     },
     {
       "abbr": "GSW",
@@ -135348,7 +135412,8 @@
           "reason": "Injury/Illness-RightAnkle;Sprain Injury/Illness-LeftLowBack;Injury",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 4.036
     },
     {
       "abbr": "MIL",
@@ -138558,7 +138623,8 @@
           "reason": "Injury/Illness-RightKnee;Sprain",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 3.531
     },
     {
       "abbr": "MEM",
@@ -142804,7 +142870,8 @@
           "reason": "Soreness Injury/Illness-RightKnee;Surgery",
           "darko_asof": "2026-01-19"
         }
-      ]
+      ],
+      "wins_lost_net": 2.596
     },
     {
       "abbr": "HOU",
@@ -145902,7 +145969,8 @@
           "reason": "Injury/Illness-LeftAnkle;Surgery",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 2.571
     },
     {
       "abbr": "IND",
@@ -150124,7 +150192,8 @@
           "reason": "Injury/Illness-RightACL;Tear Injury/Illness-RightAchillesTendon;",
           "darko_asof": "2026-01-19"
         }
-      ]
+      ],
+      "wins_lost_net": 1.695
     },
     {
       "abbr": "DEN",
@@ -153337,7 +153406,8 @@
           "reason": "Strain Injury/Illness-RightShoulder;",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 1.276
     },
     {
       "abbr": "LAL",
@@ -155998,7 +156068,8 @@
           "reason": "Management Injury/Illness-LeftFoot;Injury",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 1.735
     },
     {
       "abbr": "DAL",
@@ -159159,7 +159230,8 @@
           "reason": "Injury/Illness-RightFoot;Surgery",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 1.634
     },
     {
       "abbr": "CLE",
@@ -162446,7 +162518,8 @@
           "reason": "Injury/Illness-LeftCalf;Strain",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 0.859
     },
     {
       "abbr": "ORL",
@@ -165217,7 +165290,8 @@
           "reason": "Injury/Illness-LeftAnkle;Sprain",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 0.331
     },
     {
       "abbr": "NYK",
@@ -167600,7 +167674,8 @@
           "reason": "ObliqueStrain Injury/Illness-LeftAnkle;LeftAnkle",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 0.996
     },
     {
       "abbr": "PHI",
@@ -170466,7 +170541,8 @@
           "reason": "Recovery Injury/Illness-N/a;Post",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -0.269
     },
     {
       "abbr": "MIA",
@@ -172750,7 +172826,8 @@
           "reason": "Contusion Injury/Illness-RightShoulder;",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": 0.546
     },
     {
       "abbr": "SAS",
@@ -175141,7 +175218,8 @@
           "reason": "Soreness",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -0.42
     },
     {
       "abbr": "POR",
@@ -179347,7 +179425,8 @@
           "reason": "Injury/Illness-LeftCalf;Contusion Injury/Illness-LeftAchillesTendon;",
           "darko_asof": "2026-01-19"
         }
-      ]
+      ],
+      "wins_lost_net": -1.463
     },
     {
       "abbr": "LAC",
@@ -182734,7 +182813,8 @@
           "reason": "Injury/Illness-LeftHip;Fracture",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -0.825
     },
     {
       "abbr": "UTA",
@@ -186948,7 +187028,8 @@
           "reason": "Injury/Illness-Nose;InjuryRecovery",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -1.065
     },
     {
       "abbr": "MIN",
@@ -188614,7 +188695,8 @@
           "reason": "Maintenance Injury/Illness-RightKnee;Injury",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -1.082
     },
     {
       "abbr": "PHX",
@@ -191599,7 +191681,8 @@
           "reason": "Management Injury/Illness-LeftFoot;Injury",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -1.813
     },
     {
       "abbr": "DET",
@@ -193600,7 +193683,8 @@
           "reason": "Injury/Illness-LeftCalf;Strain Injury/Illness-LeftLateral",
           "darko_asof": "2026-01-19"
         }
-      ]
+      ],
+      "wins_lost_net": -2.6
     },
     {
       "abbr": "TOR",
@@ -195574,7 +195658,8 @@
           "reason": "Recovery",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -2.108
     },
     {
       "abbr": "BKN",
@@ -198352,7 +198437,8 @@
           "reason": "Injury/Illness-N/a;Illness",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -3.07
     },
     {
       "abbr": "CHA",
@@ -201254,7 +201340,8 @@
           "reason": "Injury/Illness-RightAnkle;Surgery",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -3.208
     },
     {
       "abbr": "WAS",
@@ -205500,7 +205587,8 @@
           "reason": "Injury/Illness-LeftElbow;Sprain Injury/Illness-Cervical/Lumbar;",
           "darko_asof": "2026-01-19"
         }
-      ]
+      ],
+      "wins_lost_net": -2.899
     },
     {
       "abbr": "ATL",
@@ -207676,7 +207764,8 @@
           "reason": "Inflammation",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -2.687
     },
     {
       "abbr": "CHI",
@@ -211730,7 +211819,8 @@
           "reason": "Contusion Injury/Illness-BilateralPlantar",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -2.933
     },
     {
       "abbr": "NOP",
@@ -214660,7 +214750,8 @@
           "reason": "Fracture Injury/Illness-RightHand/finger;",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -3.671
     },
     {
       "abbr": "SAC",
@@ -218519,7 +218610,8 @@
           "reason": "Strain Injury/Illness-LeftThumb;UCL",
           "darko_asof": "2026-04-12"
         }
-      ]
+      ],
+      "wins_lost_net": -3.577
     }
   ]
 }

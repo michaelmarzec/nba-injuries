@@ -37,9 +37,31 @@ def test_filters():
     assert not is_injury_illness_reason("NotWithTeam")
 
 
+def test_schedule_nets_sum_to_zero():
+    import pandas as pd
+
+    from standings import schedule_nets_for_mode
+
+    payload = {
+        "dates": ["2026-01-01"],
+        "teams": [
+            {"abbr": "MIN", "series": {"wins": [0.12]}},
+            {"abbr": "OKC", "series": {"wins": [0.02]}},
+        ],
+    }
+    games = pd.DataFrame(
+        [{"game_date": "2026-01-01", "home_abbr": "MIN", "away_abbr": "OKC"}]
+    )
+    nets = schedule_nets_for_mode(payload, games)
+    assert abs(nets["MIN"] - 0.10) < 1e-9
+    assert abs(nets["OKC"] + 0.10) < 1e-9
+    assert abs(sum(nets.values())) < 1e-9
+
+
 if __name__ == "__main__":
     test_jokic_one_game()
     test_negative_dpm()
     test_salary_prorate()
     test_filters()
+    test_schedule_nets_sum_to_zero()
     print("ok")

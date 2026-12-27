@@ -14,6 +14,7 @@ from constants import ABBR_TO_NAME, DATA_DIR, TEAM_COLORS, TEAM_ORDER
 from darko import DarkoStore
 from model import REPLACEMENT_MODE, estimate_absence
 from names import injury_report_to_display
+from standings import attach_schedule_nets
 
 
 def build_season_payload(
@@ -289,7 +290,7 @@ def wrap_dual_modes(
     if gp is not None:
         modes["gp"] = gp
 
-    return {
+    payload = {
         "season": season_key,
         "updated_at": ts,
         "mode_default": "injury",
@@ -301,6 +302,7 @@ def wrap_dual_modes(
         "ticker": injury.get("ticker"),
         "teams": injury.get("teams"),
     }
+    return attach_schedule_nets(payload, season_key)
 
 
 def write_season_json(payload: dict[str, Any], season_key: str) -> Path:

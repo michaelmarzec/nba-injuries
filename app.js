@@ -219,10 +219,10 @@ function updateModeChrome() {
 
 async function loadSeason(file) {
   const clean = file.replace(/^data\//, "");
-  state.data = await fetchJson(`data/${clean}?v=18`);
+  state.data = await fetchJson(`data/${clean}?v=19`);
   const seasonId = clean.replace(/\.json$/, "");
   try {
-    state.standings = await fetchJson(`data/${seasonId}_standings.json?v=18`);
+    state.standings = await fetchJson(`data/${seasonId}_standings.json?v=19`);
   } catch {
     state.standings = null;
   }
@@ -389,14 +389,45 @@ function ordinal(n) {
   return `${n}th`;
 }
 
-function roundWins(n) {
-  return Math.round(n);
+function standingsNet(team) {
+  if (team && team.wins_lost_net != null) return team.wins_lost_net;
+  return team?.wins_lost || 0;
 }
 
 function applyIfHealthyWins(rows) {
+  const target = rows.reduce((sum, r) => sum + (r.wins || 0), 0);
+  const items = rows.map((r) => {
+    const raw = (r.wins || 0) + (r.wins_lost || 0);
+    const clamped = Math.min(r.gp, Math.max(0, raw));
+    const base = Math.min(r.gp, Math.max(0, Math.floor(clamped)));
+    r.adjWinsRaw = raw;
+    return { r, base, frac: clamped - Math.floor(clamped), hi: r.gp };
+  });
+  items.forEach((item) => {
+    item.r.adjWins = item.base;
+  });
+  let remaining = target - items.reduce((sum, item) => sum + item.base, 0);
+  const order = [...items].sort((a, b) => b.frac - a.frac || b.r.wins - a.r.wins);
+  let i = 0;
+  while (remaining > 0 && i < order.length * 2) {
+    const item = order[i % order.length];
+    if (item.r.adjWins < item.hi) {
+      item.r.adjWins += 1;
+      remaining -= 1;
+    }
+    i += 1;
+  }
+  i = 0;
+  const reverse = [...order].reverse();
+  while (remaining < 0 && i < reverse.length * 2) {
+    const item = reverse[i % reverse.length];
+    if (item.r.adjWins > 0) {
+      item.r.adjWins -= 1;
+      remaining += 1;
+    }
+    i += 1;
+  }
   rows.forEach((r) => {
-    r.adjWinsRaw = r.wins + r.wins_lost;
-    r.adjWins = Math.min(r.gp, Math.max(0, roundWins(r.adjWinsRaw)));
     r.adjLosses = r.gp - r.adjWins;
   });
   return rows;
@@ -408,7 +439,7 @@ function standingsRows(conf = state.confFilter) {
   const byAbbr = Object.fromEntries((view().teams || []).map((t) => [t.abbr, t]));
   const league = st.teams.map((r) => {
     const team = byAbbr[r.abbr] || {};
-    const lost = team.wins_lost || 0;
+    const lost = standingsNet(team);
     const gp = r.gp || r.wins + r.losses || 82;
     return {
       abbr: r.abbr,
@@ -483,7 +514,7 @@ function renderStandings() {
         : "Revised Standings use the current records. ";
     method.textContent =
       prefix +
-      "They add each team’s estimated wins lost back to the actual record, so a team that lost 7 wins gets about 7 wins back and a team that lost 1 win gets about 1 win back. If-healthy wins are rounded to the nearest whole win, and 0.5 rounds up. Losses are games played minus those wins, so every team still has 82 games. Because each team is restored on its own, league if-healthy wins can add up to more than the actual season total. League view ranks teams 1–30; East and West rank teams 1–15. Click a column header to sort. This is a first-order what-if, not a full schedule replay.";
+      "Team Table wins lost stay the raw cost versus an average replacement. Revised standings transfer those wins between the two teams in each game, so a win one team lost is a win the opponent gained. If-healthy wins equal actual wins plus that net. Whole-win rounding keeps the league total equal to the actual season win total. Losses are games played minus those wins, so every team still plays the same number of games. League view ranks teams 1–30; East and West rank teams 1–15. Click a column header to sort. This is a first-order what-if, not a full schedule replay.";
   }
   markSortHeaders("#standingsTable", state.standingsSortKey, state.standingsSortDir);
   tbody.innerHTML = rows

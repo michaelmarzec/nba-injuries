@@ -71,6 +71,7 @@ UI toggles:
 - **Metric** — Wins / Minutes / Games / $
 
 Replacement: **average (DPM = 0)** — roster next-man-up is **v2** (hook in `scripts/model.py`).  
+Revised standings use schedule-aware nets so league wins stay conserved.  
 Details: [docs/METHODOLOGY.md](docs/METHODOLOGY.md)
 
 ## Layout

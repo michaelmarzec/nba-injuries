@@ -62,13 +62,14 @@ Players not found in any snapshot still count toward **minutes** and **games** a
 
 ## Revised standings
 
-The team table’s **Wins lost** is the raw estimate versus an average replacement. Revised standings add that same number back to the actual record:
+The team table’s **Wins lost** is the raw estimate versus an average replacement. Adding those numbers independently would inflate league wins, because one game cannot create two wins. Revised standings therefore use a schedule-aware net:
 
-- If-healthy wins = actual wins + wins lost
-- Round to the nearest whole win; 0.5 rounds up
-- Losses = games played − those wins, so every team still has 82 games
+- For each game, `net = team wins lost − opponent wins lost`
+- If-healthy wins = actual wins + net
+- Whole-win rounding uses largest remainders so league if-healthy wins equal the actual season win total
+- Losses = games played − those wins, so every team still plays the same number of games
 
-A team that lost 7 wins gets about 7 back; a team that lost 1 win gets about 1 back. League if-healthy wins can add up to more than the actual season total, because each team is restored on its own. This is a first-order what-if, not a schedule replay.
+A depleted team still gets wins back when it faced healthier opponents. A healthy team that piled up wins against depleted opponents gives some of those wins back. The nets sum to about 0 across the league. This is a first-order what-if, not a schedule replay.
 
 ## Aggregation
 

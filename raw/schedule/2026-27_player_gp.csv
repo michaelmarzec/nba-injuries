@@ -2,63 +2,63 @@ player,team_abbr,gp,mpg
 Luka Doncic,LAL,25,35.92
 Victor Wembanyama,SAS,30,31.866667
 Shai Gilgeous-Alexander,OKC,30,34.5
-Jayson Tatum,BOS,28,35.07143
 Cooper Flagg,DAL,29,35.344826
+Jayson Tatum,BOS,29,35.03448
 Giannis Antetokounmpo,MIA,30,31.933332
-Devin Booker,PHX,31,35.129032
-Jamal Murray,DEN,29,35.793102
+Devin Booker,PHX,32,35.21875
+Jamal Murray,DEN,30,35.833332
 Jalen Brunson,NYK,31,35.451614
 Austin Reaves,LAL,26,35.884617
-Donovan Mitchell,CLE,31,34.16129
+Donovan Mitchell,CLE,32,34.21875
 Darius Acuff Jr.,SAC,30,36.666668
 Franz Wagner,ORL,23,35.565216
 Tyrese Maxey,PHI,31,35.129032
 Anthony Davis,WAS,27,34.51852
-Nikola Jokic,DEN,30,35.733334
+Nikola Jokic,DEN,31,35.741936
 Alperen Sengun,HOU,28,33.357143
-Zion Williamson,NOP,29,33.827587
 Deni Avdija,POR,30,33.566666
 Julius Randle,BKN,32,34.0
+Zion Williamson,NOP,30,33.7
 Pascal Siakam,IND,30,31.5
 Kevin Durant,HOU,31,33.19355
 Karl-Anthony Towns,NYK,30,33.2
 Tyler Herro,MIL,27,31.555555
 Keyonte George,UTA,32,34.125
 Nickeil Alexander-Walker,ATL,31,31.709677
+RJ Barrett,TOR,23,33.565216
 Brandon Miller,CHA,29,31.965517
 Desmond Bane,ORL,30,34.1
+James Harden,CLE,31,34.032257
 Zach LaVine,SAC,23,32.0
-RJ Barrett,TOR,22,33.454544
-James Harden,CLE,30,33.966667
 Bam Adebayo,MIA,32,33.09375
-Michael Porter Jr.,NOP,30,33.166668
 Dylan Harper,SAS,27,30.666666
-LaMelo Ball,MIN,26,29.653847
+Michael Porter Jr.,NOP,31,32.935482
 Darius Garland,LAC,28,31.357143
-Yaxel Lendeborg,GSW,32,32.21875
-Paul George,BOS,25,30.28
+LaMelo Ball,MIN,27,29.592592
+Paul George,BOS,26,30.461538
+Yaxel Lendeborg,GSW,33,32.18182
 LeBron James,PHI,24,32.833332
-Immanuel Quickley,TOR,28,32.25
+Immanuel Quickley,TOR,29,32.13793
 Cedric Coward,MEM,33,29.545454
 Naz Reid,CHA,30,33.3
-Ayo Dosunmu,MIN,33,33.21212
+Ayo Dosunmu,MIN,34,33.205883
 Stephon Castle,SAS,33,31.515152
 Kyshawn George,WAS,31,33.70968
+Jaden McDaniels,MIN,33,34.272728
 Trae Young,WAS,33,34.121212
-Jaden McDaniels,MIN,32,34.28125
 Dillon Brooks,PHX,27,29.148148
 AJ Dybantsa,WAS,29,34.41379
 Ajay Mitchell,OKC,25,28.92
-Brandin Podziemski,GSW,30,33.333332
+Brandin Podziemski,GSW,31,33.258064
 Amen Thompson,HOU,30,32.466667
 Jared McCain,OKC,32,29.0625
 OG Anunoby,NYK,26,33.23077
 Darryn Peterson,UTA,27,30.592592
 Matas Buzelis,CHI,31,27.967741
+Miles Bridges,PHX,32,30.09375
 Onyeka Okongwu,ATL,31,30.451612
 Duncan Robinson,DET,25,29.92
-Jeremiah Fears,NOP,33,31.212122
-Miles Bridges,PHX,31,29.935484
+Jeremiah Fears,NOP,34,31.147058
 Jabari Smith Jr.,HOU,30,31.5
 Mikel Brown Jr.,BKN,27,26.962963
 Daniss Jenkins,DET,32,31.5
@@ -69,16 +69,16 @@ Domantas Sabonis,SAC,29,31.275862
 De'Andre Hunter,SAC,28,33.92857
 Grayson Allen,CHA,26,28.346153
 Jonathan Kuminga,MIN,31,31.741936
+Payton Pritchard,BOS,29,28.689655
+Saddiq Bey,NOP,34,28.382353
 Cam Spencer,MEM,34,26.558823
-Saddiq Bey,NOP,33,28.575758
 Tristan da Silva,ORL,29,30.48276
 Toumani Camara,POR,32,32.375
 Rui Hachimura,DEN,25,29.6
 P.J. Washington,DAL,22,30.454546
-Jalen Green,NOP,30,28.133333
+Jalen Green,NOP,31,28.129032
 Klay Thompson,MIA,31,24.516129
-Derrick White,BOS,29,30.37931
-Payton Pritchard,BOS,28,28.464285
+Derrick White,BOS,30,30.433332
 Jrue Holiday,POR,27,28.62963
 Aaron Wiggins,ATL,26,25.653847
 Anthony Black,ORL,27,31.444445
@@ -87,22 +87,21 @@ Brook Lopez,LAC,31,24.225807
 VJ Edgecombe,PHI,31,34.19355
 Kelly Oubre Jr.,IND,30,26.4
 Kyle Kuzma,MIL,26,27.73077
-Jarrett Allen,CLE,29,28.241379
 Jalen Suggs,ORL,23,29.086956
 Quentin Grimes,LAL,30,29.366667
+Jarrett Allen,CLE,30,28.2
 Bones Hyland,MIN,29,17.896551
 Jalen Smith,CHI,24,25.541666
 Ryan Rollins,MIL,31,26.161291
 Tre Jones,CHI,31,20.483871
 Andrew Nembhard,IND,28,32.17857
 Brayden Burries,MIL,33,25.0
-Christian Braun,DEN,29,31.48276
+Christian Braun,DEN,30,31.6
 John Collins,DET,31,25.258064
 Fred VanVleet,HOU,26,29.423077
 Devin Vassell,SAS,31,31.419355
 Walker Kessler,LAL,31,31.774193
 Ivica Zubac,IND,27,26.222221
-Cameron Johnson,DEN,27,27.666666
 Mikal Bridges,NYK,32,30.59375
 Wendell Carter Jr.,ORL,30,31.566668
 Aday Mara,OKC,27,24.407408
@@ -110,56 +109,57 @@ Kel'el Ware,MIL,33,23.575758
 Scoot Henderson,POR,32,25.5
 Obi Toppin,IND,29,20.275862
 Brice Sensabaugh,UTA,33,20.666666
-Collin Murray-Boyles,TOR,25,24.64
+Brandon Williams,GSW,26,16.23077
+Cameron Johnson,DEN,28,27.571428
+Collin Murray-Boyles,TOR,26,24.846153
 Landry Shamet,NYK,28,28.214285
 Keaton Wagler,LAC,30,21.533333
 Donovan Clingan,POR,32,27.125
 Ausar Thompson,DET,31,29.774193
 Egor Demin,BKN,25,22.28
-Meleek Thomas,CLE,27,21.814816
-Neemias Queta,BOS,28,23.714285
-Derik Queen,NOP,33,21.575758
-Peyton Watson,CLE,27,26.962963
+Neemias Queta,BOS,29,23.689655
+Peyton Watson,CLE,28,27.071428
 Paul Reed,DET,26,24.26923
 Pelle Larsson,MIA,28,27.464285
-Ja'Kobe Walter,TOR,31,31.193548
+Derik Queen,NOP,34,21.5
+Ja'Kobe Walter,TOR,32,30.875
+Meleek Thomas,CLE,28,21.285715
 Tari Eason,HOU,31,24.258064
-Brandon Williams,GSW,25,16.04
 Alex Sarr,WAS,32,26.75
-Derrick Jones Jr.,DEN,29,27.275862
-Collin Gillespie,PHX,26,25.692308
+Jakob Poeltl,TOR,27,25.962963
+Collin Gillespie,PHX,27,25.37037
 Jordan Poole,BKN,28,19.107143
 Julian Champagnie,SAS,34,28.705883
 Aaron Gordon,LAC,27,28.037037
 Buddy Hield,CHI,29,19.172413
 Daniel Gafford,DAL,30,24.866667
 Jerami Grant,MEM,24,21.916666
+Derrick Jones Jr.,DEN,30,26.533333
 Kevin Huerter,DET,31,27.129032
 Luguentz Dort,ATL,29,25.793104
 Josh Giddey,CHI,29,28.689655
-Jakob Poeltl,TOR,26,25.846153
 Isaiah Stewart,MEM,28,18.75
 Collin Sexton,LAL,31,17.419355
 Naji Marshall,DAL,26,22.307692
 Precious Achiuwa,SAC,27,24.777779
 De'Anthony Melton,GSW,24,23.25
+Rudy Gobert,MIN,32,31.125
 Jaylen Wells,MEM,34,25.058823
 Jaxson Hayes,UTA,29,23.37931
 Moussa Diabate,CHA,25,29.64
-Jamison Battle,TOR,27,20.481482
 DeMar DeRozan,DEN,26,20.692308
-Rudy Gobert,MIN,31,30.967741
+Jamison Battle,TOR,28,20.5
 Anfernee Simons,PHI,32,21.53125
 Dyson Daniels,ATL,31,32.29032
 Zaccharie Risacher,DAL,30,24.566668
 Corey Kispert,ATL,23,16.956522
-Charles Bassey,GSW,30,17.666666
+Sam Merrill,CLE,27,25.481482
 Kingston Flemings,ATL,27,26.25926
+Charles Bassey,GSW,31,18.064516
 Day'Ron Sharpe,BKN,31,25.903225
 Zach Edey,MEM,28,20.535715
-Sam Merrill,CLE,26,25.26923
-Gui Santos,GSW,29,21.413794
 Bennett Stirtz,OKC,32,21.0
+Gui Santos,GSW,30,21.6
 Kenrich Williams,OKC,32,23.4375
 Reed Sheppard,HOU,28,19.285715
 Danny Wolf,BKN,27,24.11111
@@ -173,75 +173,76 @@ Andrew Wiggins,MIA,30,23.666666
 Tre Johnson,WAS,30,18.9
 Javon Small,MEM,26,17.73077
 Ryan Conwell,MIA,30,19.966667
-Jordan Goodwin,PHX,27,21.518518
 Caleb Martin,DAL,23,23.826086
 Moritz Wagner,BKN,23,15.217391
-Sam Hauser,BOS,31,20.870968
 Sandro Mamukelashvili,LAL,32,19.84375
+Sam Hauser,BOS,32,20.75
 Malik Monk,SAC,26,15.769231
 Isaac Okoro,CHI,31,25.32258
-Jamal Shead,TOR,31,23.483871
-Khaman Maluach,PHX,31,20.032259
+Jordan Goodwin,PHX,28,21.571428
 Mario Hezonja,CLE,24,17.083334
 Santi Aldama,DAL,21,17.428572
+Jamal Shead,TOR,32,23.53125
 Noah Clowney,BKN,32,21.84375
-Trey Lyles,MIN,33,20.969696
+Khaman Maluach,PHX,32,20.3125
+Trey Lyles,MIN,34,21.058823
 Morez Johnson Jr.,DAL,29,20.0
-Thomas Bryant,CLE,23,14.478261
 Bobby Portis,MIA,32,18.21875
 Marcus Smart,HOU,25,22.4
 Ronald Holland II,DET,29,16.62069
 Sidy Cissoko,POR,32,24.84375
 Isaiah Jackson,LAC,26,16.076923
-Baylor Scheierman,BOS,30,19.8
+Thomas Bryant,CLE,24,14.333333
+Baylor Scheierman,BOS,31,19.67742
 Nate Ament,MIL,27,19.0
 Kobe Sanders,LAC,30,19.7
 Christian Anderson,CHA,30,16.933332
 Jake LaRavia,LAL,31,26.387096
 Walter Clayton Jr.,DAL,29,15.965517
 Svi Mykhailiuk,UTA,28,20.571428
-Tyrese Proctor,CLE,27,17.925926
-Luke Kennard,PHX,25,16.84
+Tyrese Proctor,CLE,28,17.714285
 Max Christie,DAL,27,17.0
 AJ Green,MIL,32,17.25
 Jay Huff,IND,25,13.6
 Patrick Williams,CHI,22,20.09091
+Luke Kennard,PHX,26,16.76923
+Georges Niang,GSW,33,17.69697
 Gradey Dick,LAC,24,15.416667
 Matisse Thybulle,LAL,31,23.580645
 Bilal Coulibaly,WAS,32,23.40625
 Zuby Ejiofor,ATL,25,16.12
-Georges Niang,GSW,32,17.5
-Allen Graves,TOR,31,20.806452
+Marvin Bagley III,DEN,31,13.096774
 Javonte Green,DET,27,16.777779
-Marvin Bagley III,DEN,30,12.966666
 Trevon Brazile,DEN,25,18.0
+Allen Graves,TOR,32,20.71875
 Noa Essengue,CHI,27,13.518518
-Luka Garza,BOS,28,13.035714
+Kris Dunn,DEN,31,23.548388
 Kentavious Caldwell-Pope,PHI,32,23.4375
-Kris Dunn,DEN,30,23.333334
-Jordan Walsh,BOS,29,15.586206
+Jordan Walsh,BOS,30,15.666667
+Luka Garza,BOS,29,12.75862
 Goga Bitadze,ORL,25,18.88
 Tidjane Salaun,CHA,27,13.37037
 Robert Williams III,POR,25,16.48
-Will Richard,GSW,29,17.724138
-Herbert Jones,NOP,31,23.516129
+Will Richard,GSW,30,17.633333
 Nikola Jovic,MIA,23,15.086957
-Oso Ighodaro,PHX,29,23.137932
+Herbert Jones,NOP,32,23.46875
+Mitchell Robinson,BOS,25,19.08
 Will Riley,WAS,30,14.533334
 Jabari Walker,PHI,26,14.038462
+Oso Ighodaro,PHX,30,22.966667
 Jarace Walker,IND,24,15.75
 Joan Beringer,MIN,25,17.48
-Mitchell Robinson,BOS,24,19.041666
 Carter Bryant,SAS,33,16.424242
 Baba Miller,LAC,25,12.4
 Nikola Vucevic,ORL,28,15.821428
-Gary Payton II,GSW,29,14.655172
+Gary Payton II,GSW,30,14.7
 Ryan Kalkbrenner,CHA,30,19.0
-Alijah Martin,TOR,29,13.689655
+Alijah Martin,TOR,30,13.8
 Emanuel Sharp,SAC,30,17.066668
 Jose Alvarado,NYK,24,12.958333
 Sion James,CHA,30,20.566668
 Bub Carrington,WAS,27,14.888889
+Ryan Dunn,PHX,32,17.0
 Jalen Slawson,IND,29,14.413794
 Keon Ellis,BKN,29,18.655172
 Kris Murray,MEM,29,20.137932
@@ -250,8 +251,7 @@ Bogdan Bogdanovic,HOU,27,11.444445
 Al Horford,GSW,28,16.714285
 Draymond Green,GSW,24,25.833334
 Harrison Barnes,SAS,29,13.724138
-Ryan Dunn,PHX,31,16.612904
-Hugo Gonzalez,BOS,31,14.290322
+Hugo Gonzalez,BOS,32,14.0
 Jevon Carter,ORL,25,13.32
 Deandre Ayton,WAS,25,12.96
 Jamal Cain,ORL,24,11.833333
@@ -263,7 +263,7 @@ Luke Kornet,SAS,31,14.774194
 Adem Bona,PHI,24,14.625
 Daeqwon Plowden,SAC,21,10.095238
 Jordan McLaughlin,SAS,24,11.083333
-Tyus Jones,DEN,22,8.954545
+Tyus Jones,DEN,23,8.695652
 Jarred Vanderbilt,LAL,23,10.826087
 Scottie Barnes,TOR,20,34.95
 Norman Powell,CHI,21,29.380953
@@ -273,7 +273,7 @@ Jalen Johnson,ATL,21,33.04762
 Kyrie Irving,DAL,20,30.8
 Coby White,CHA,21,25.52381
 Trey Murphy III,BKN,23,32.913044
-Evan Mobley,CLE,21,32.42857
+Evan Mobley,CLE,22,32.5
 Isaiah Joe,DET,21,26.857143
 Terrence Shannon Jr.,MIN,23,24.782608
 De'Aaron Fox,SAS,22,29.636364
@@ -286,8 +286,8 @@ Miles McBride,NYK,21,18.0
 Mo Bamba,UTA,20,16.9
 Isaiah Collier,UTA,22,15.045455
 Ousmane Dieng,MIL,22,17.90909
-Karlo Matkovic,NOP,20,16.0
-Yves Missi,NOP,21,20.285715
+Karlo Matkovic,NOP,21,15.333333
+Yves Missi,NOP,22,19.681818
 Royce O'Neale,CHA,20,18.5
 Dean Wade,PHI,20,25.55
 Olivier-Maxence Prosper,MEM,23,10.826087
@@ -303,9 +303,8 @@ James Wiseman,NYK,21,10.190476
 Khris Middleton,WAS,23,14.043478
 Dylan Cardwell,SAC,20,12.05
 Labaron Philon Jr.,PHI,22,7.5454545
-Ron Harper Jr.,BOS,19,9.052631
 Micah Potter,POR,20,8.9
-Craig Porter Jr.,CLE,22,13.181818
+Craig Porter Jr.,CLE,23,13.391304
 Tarris Reed Jr.,SAS,22,8.818182
 Brooks Barnhizer,OKC,20,6.0
 Isaiah Crawford,HOU,20,4.8
@@ -322,6 +321,7 @@ Jalen Wilson,ATL,4,9.5
 Devin Carter,BOS,4,6.5
 Chris Cenac Jr.,BOS,11,7.8
 Mike Conley,BOS,13,11.4
+Ron Harper Jr.,BOS,19,9.1
 Dillon Mitchell,BOS,3,5.0
 Amari Williams,BOS,1,3.0
 Tyler Bilodeau,BKN,7,14.1
@@ -358,13 +358,13 @@ Jett Howard,DAL,8,3.6
 Tobi Lawal,DAL,8,4.5
 Dereck Lively II,DAL,7,16.4
 Marcus Sasser,DAL,17,11.4
-Alpha Diallo,DEN,12,6.4
-DaRon Holmes II,DEN,8,2.8
-Bryce Hopkins,DEN,11,13.0
+Alpha Diallo,DEN,13,6.2
+DaRon Holmes II,DEN,9,2.8
+Bryce Hopkins,DEN,12,13.2
 Spencer Jones,DEN,13,16.6
-Ryan Nembhard,DEN,15,11.1
-Julian Strawther,DEN,14,18.8
-Cam Whitmore,DEN,4,6.8
+Ryan Nembhard,DEN,16,10.6
+Julian Strawther,DEN,15,19.3
+Cam Whitmore,DEN,5,6.0
 Cade Cunningham,DET,15,34.8
 Jalen Duren,DET,3,18.7
 Elijah Harkless,DET,13,10.2
@@ -375,12 +375,11 @@ Ugonna Onyenso,DET,0,0.0
 Taurean Prince,DET,3,7.3
 Tolu Smith,DET,19,10.6
 Jimmy Butler III,GSW,38,31.1
-LJ Cryer,GSW,18,10.7
+LJ Cryer,GSW,19,10.5
 Stephen Curry,GSW,19,28.4
-Graham Ike,GSW,17,8.9
-Malevy Leons,GSW,15,6.0
-Moses Moody,GSW,60,25.7
-Kristaps Porzingis,GSW,32,24.0
+Anthony Davis,GSW,27,34.5
+Graham Ike,GSW,18,9.3
+Malevy Leons,GSW,16,7.0
 Steven Adams,HOU,13,12.8
 Clint Capela,HOU,13,11.4
 Quadir Copeland,HOU,1,5.0
@@ -435,23 +434,23 @@ Pete Nance,MIL,16,20.9
 Cormac Ryan,MIL,5,6.6
 Jericho Sims,MIL,19,10.7
 Myles Turner,MIL,19,26.2
-Johni Broome,MIN,9,7.1
+Johni Broome,MIN,10,7.6
 Jaylen Clark,MIN,17,14.2
-Donte DiVincenzo,MIN,1,24.0
+Donte DiVincenzo,MIN,2,22.5
 Anthony Edwards,MIN,4,33.8
-Isaiah Evans,MIN,10,4.5
-Zyon Pullin,MIN,18,12.1
-Cody Williams,MIN,15,5.9
+Isaiah Evans,MIN,11,5.2
+Zyon Pullin,MIN,19,12.4
+Cody Williams,MIN,16,6.9
 Rocco Zikarsky,MIN,2,2.5
 Malik Dia,NOP,2,4.5
 AJ Johnson,NOP,7,6.1
-DeAndre Jordan,NOP,10,12.2
-Terance Mann,NOP,14,10.2
-Bennedict Mathurin,NOP,13,14.5
-Bryce McGowens,NOP,19,15.6
+DeAndre Jordan,NOP,11,12.5
+Terance Mann,NOP,15,10.1
+Bennedict Mathurin,NOP,14,14.3
+Bryce McGowens,NOP,20,15.2
 Jaron Pierre Jr.,NOP,7,14.1
 Julian Reese,NOP,6,5.3
-Trendon Watford,NOP,19,17.1
+Trendon Watford,NOP,20,17.1
 Jaden Akins,NYK,3,2.7
 Jordan Clarkson,NYK,15,10.2
 Pacome Dadiet,NYK,17,9.4
@@ -478,9 +477,9 @@ Tacko Fall,PHI,13,6.0
 Ariel Hukporti,PHI,54,9.2
 Caleb Love,PHI,6,5.8
 Rayan Rupert,PHI,6,7.3
-Jamaree Bouyea,PHX,17,9.6
-Rasheer Fleming,PHX,16,7.6
-Dejounte Murray,PHX,18,27.3
+Jamaree Bouyea,PHX,18,9.2
+Rasheer Fleming,PHX,17,7.5
+Dejounte Murray,PHX,19,27.4
 Koa Peat,PHX,14,4.4
 Duop Reath,PHX,10,4.3
 Pat Spencer,PHX,9,3.9
@@ -507,14 +506,14 @@ Ja'Kobi Gillespie,SAS,14,9.9
 Tobias Harris,SAS,7,22.9
 David Jones Garcia,SAS,11,3.8
 Jayden Quaintance,SAS,0,0.0
-Kyle Anderson,TOR,15,7.0
-Nate Bittle,TOR,8,10.4
-Jaden Bradley,TOR,11,5.2
+Kyle Anderson,TOR,16,6.7
+Nate Bittle,TOR,9,9.8
+Jaden Bradley,TOR,12,5.0
 Trayce Jackson-Davis,TOR,15,8.7
 Tyreke Key,TOR,1,18.0
 Kawhi Leonard,TOR,2,26.0
 Kevin McCullar Jr.,TOR,21,7.4
-Malachi Smith,TOR,12,8.7
+Malachi Smith,TOR,13,8.2
 Jonas Aidoo,UTA,1,1.0
 Kobe Bufkin,UTA,1,1.0
 Harrison Ingram,UTA,1,1.0
@@ -524,8 +523,11 @@ Jusuf Nurkic,UTA,12,21.0
 Cam Thomas,UTA,12,16.7
 Justin Champagnie,WAS,4,18.3
 Anthony Gill,WAS,8,3.4
+Draymond Green,WAS,24,25.8
 Tre Mann,WAS,15,4.5
+Moses Moody,WAS,60,25.7
 Felix Okpara,WAS,5,2.0
+Kristaps Porzingis,WAS,32,24.0
 John Ukomadu,WAS,4,8.8
 Tristan Vukcevic,WAS,49,13.7
 Jamir Watkins,WAS,50,20.6

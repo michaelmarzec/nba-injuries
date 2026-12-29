@@ -41,8 +41,8 @@
   },
   {
     "game_date":"2026-10-21",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -651,8 +651,8 @@
   },
   {
     "game_date":"2026-10-23",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -1061,8 +1061,8 @@
   },
   {
     "game_date":"2026-10-24",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -1771,8 +1771,8 @@
   },
   {
     "game_date":"2026-10-26",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -2461,8 +2461,8 @@
   },
   {
     "game_date":"2026-10-28",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -2981,8 +2981,8 @@
   },
   {
     "game_date":"2026-10-30",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -3821,26 +3821,6 @@
   },
   {
     "game_date":"2026-11-01",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Draymond Green",
-    "player_key":"draymond green",
-    "status":"Out",
-    "reason":"InjuryManagement",
-    "report_time":"2026-11-01T17:30:00"
-  },
-  {
-    "game_date":"2026-11-01",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Injury\/Illness-LeftPatellarTendon Repair\/Surgery",
-    "report_time":"2026-11-01T17:30:00"
-  },
-  {
-    "game_date":"2026-11-01",
     "team":"Indiana Pacers",
     "team_abbr":"IND",
     "player":"Obi Toppin",
@@ -4101,8 +4081,8 @@
   },
   {
     "game_date":"2026-11-02",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -5183,16 +5163,6 @@
     "game_date":"2026-11-05",
     "team":"Golden State Warriors",
     "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery",
-    "report_time":"2026-11-05T17:30:00"
-  },
-  {
-    "game_date":"2026-11-05",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
     "player":"Gui Santos",
     "player_key":"gui santos",
     "status":"Out",
@@ -5731,8 +5701,8 @@
   },
   {
     "game_date":"2026-11-07",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -6441,8 +6411,8 @@
   },
   {
     "game_date":"2026-11-09",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -7051,8 +7021,8 @@
   },
   {
     "game_date":"2026-11-11",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -7787,16 +7757,6 @@
     "player_key":"brandon williams",
     "status":"Out",
     "reason":"Injury\/Illness-LeftHamstringStrain",
-    "report_time":"2026-11-13T17:30:00"
-  },
-  {
-    "game_date":"2026-11-13",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery",
     "report_time":"2026-11-13T17:30:00"
   },
   {
@@ -9001,8 +8961,8 @@
   },
   {
     "game_date":"2026-11-16",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -9701,8 +9661,8 @@
   },
   {
     "game_date":"2026-11-18",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -10207,16 +10167,6 @@
     "player_key":"draymond green",
     "status":"Out",
     "reason":"Management Injury\/Illness-LeftPatellarTendon",
-    "report_time":"2026-11-19T17:30:00"
-  },
-  {
-    "game_date":"2026-11-19",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery",
     "report_time":"2026-11-19T17:30:00"
   },
   {
@@ -11291,8 +11241,8 @@
   },
   {
     "game_date":"2026-11-22",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -12551,16 +12501,6 @@
   },
   {
     "game_date":"2026-11-25",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery",
-    "report_time":"2026-11-25T17:30:00"
-  },
-  {
-    "game_date":"2026-11-25",
     "team":"San Antonio Spurs",
     "team_abbr":"SAS",
     "player":"Dylan Harper",
@@ -12907,16 +12847,6 @@
     "player_key":"vit krejci",
     "status":"Out",
     "reason":"Injury\/Illness-LeftAnkleFracture Injury\/Illness-RightCalfTightness\/",
-    "report_time":"2026-11-27T17:30:00"
-  },
-  {
-    "game_date":"2026-11-27",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery",
     "report_time":"2026-11-27T17:30:00"
   },
   {
@@ -13737,16 +13667,6 @@
     "player_key":"lamelo ball",
     "status":"Out",
     "reason":"Injury\/Illness-LeftAnkleSprain",
-    "report_time":"2026-11-29T17:30:00"
-  },
-  {
-    "game_date":"2026-11-29",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery",
     "report_time":"2026-11-29T17:30:00"
   },
   {
@@ -14627,16 +14547,6 @@
     "player_key":"jaylen clark",
     "status":"Out",
     "reason":"Injury\/Illness-RightHamstringStrain Injury\/Illness-RightAchillesTendon",
-    "report_time":"2026-12-01T17:30:00"
-  },
-  {
-    "game_date":"2026-12-01",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery Injury\/Illness-LeftKneeContusion\/",
     "report_time":"2026-12-01T17:30:00"
   },
   {
@@ -16401,16 +16311,6 @@
   },
   {
     "game_date":"2026-12-07",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery Injury\/Illness-LeftKneeEffusion\/",
-    "report_time":"2026-12-07T17:30:00"
-  },
-  {
-    "game_date":"2026-12-07",
     "team":"New Orleans Pelicans",
     "team_abbr":"NOP",
     "player":"Bennedict Mathurin",
@@ -16721,8 +16621,8 @@
   },
   {
     "game_date":"2026-12-10",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -17541,8 +17441,8 @@
   },
   {
     "game_date":"2026-12-12",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -18321,8 +18221,8 @@
   },
   {
     "game_date":"2026-12-14",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -18861,8 +18761,8 @@
   },
   {
     "game_date":"2026-12-16",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -19601,8 +19501,8 @@
   },
   {
     "game_date":"2026-12-18",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -20131,8 +20031,8 @@
   },
   {
     "game_date":"2026-12-20",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -20277,16 +20177,6 @@
     "player_key":"aaron gordon",
     "status":"Out",
     "reason":"Reconditioning",
-    "report_time":"2026-12-20T17:30:00"
-  },
-  {
-    "game_date":"2026-12-20",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Draymond Green",
-    "player_key":"draymond green",
-    "status":"Out",
-    "reason":"Management Injury\/Illness-LeftKneeInjury",
     "report_time":"2026-12-20T17:30:00"
   },
   {
@@ -21421,8 +21311,8 @@
   },
   {
     "game_date":"2026-12-22",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -21741,8 +21631,8 @@
   },
   {
     "game_date":"2026-12-23",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -22537,16 +22427,6 @@
     "player_key":"deaaron fox",
     "status":"Out",
     "reason":"Injury\/Illness-RightHamstringStrain",
-    "report_time":"2026-12-25T17:30:00"
-  },
-  {
-    "game_date":"2026-12-25",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
-    "player":"Moses Moody",
-    "player_key":"moses moody",
-    "status":"Out",
-    "reason":"Repair\/Surgery",
     "report_time":"2026-12-25T17:30:00"
   },
   {
@@ -23451,8 +23331,8 @@
   },
   {
     "game_date":"2026-12-27",
-    "team":"Golden State Warriors",
-    "team_abbr":"GSW",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
     "player":"Moses Moody",
     "player_key":"moses moody",
     "status":"Out",
@@ -23948,5 +23828,205 @@
     "status":"Out",
     "reason":"Injury\/Illness-RightAnkleSprain",
     "report_time":"2026-12-27T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Denver Nuggets",
+    "team_abbr":"DEN",
+    "player":"Spencer Jones",
+    "player_key":"spencer jones",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftThumbSprain",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Minnesota Timberwolves",
+    "team_abbr":"MIN",
+    "player":"Terrence ShannonJr",
+    "player_key":"terrence shannon",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftWristContusion",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Toronto Raptors",
+    "team_abbr":"TOR",
+    "player":"Scottie Barnes",
+    "player_key":"scottie barnes",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightKneeStrain",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Toronto Raptors",
+    "team_abbr":"TOR",
+    "player":"Trayce Jackson-Davis",
+    "player_key":"trayce jackson-davis",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftAnkleSprain",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Toronto Raptors",
+    "team_abbr":"TOR",
+    "player":"Kawhi Leonard",
+    "player_key":"kawhi leonard",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftKneeSurgery",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Cleveland Cavaliers",
+    "team_abbr":"CLE",
+    "player":"Nae'Qwan Tomlin",
+    "player_key":"naeqwan tomlin",
+    "status":"Out",
+    "reason":"Reaction Injury\/Illness-RightAnkleInjury",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Golden State Warriors",
+    "team_abbr":"GSW",
+    "player":"Jimmy ButlerIII",
+    "player_key":"jimmy butler",
+    "status":"Out",
+    "reason":"Surgery",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Golden State Warriors",
+    "team_abbr":"GSW",
+    "player":"Stephen Curry",
+    "player_key":"stephen curry",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightKneeSoreness Injury\/Illness-BilateralLowBack",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Golden State Warriors",
+    "team_abbr":"GSW",
+    "player":"Draymond Green",
+    "player_key":"draymond green",
+    "status":"Out",
+    "reason":"InjuryManagement Injury\/Illness-BilateralLowBack",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Golden State Warriors",
+    "team_abbr":"GSW",
+    "player":"Al Horford",
+    "player_key":"al horford",
+    "status":"Out",
+    "reason":"InjuryManagement Injury\/Illness-LeftKneeInjury",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Denver Nuggets",
+    "team_abbr":"DEN",
+    "player":"Trevon Brazile",
+    "player_key":"trevon brazile",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightThumbSprain",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Golden State Warriors",
+    "team_abbr":"GSW",
+    "player":"De'Anthony Melton",
+    "player_key":"deanthony melton",
+    "status":"Out",
+    "reason":"Management Injury\/Illness-LeftPatellarTendon",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Phoenix Suns",
+    "team_abbr":"PHX",
+    "player":"Dillon Brooks",
+    "player_key":"dillon brooks",
+    "status":"Out",
+    "reason":"Strain Injury\/Illness-LeftAnkleBoney",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Phoenix Suns",
+    "team_abbr":"PHX",
+    "player":"Koa Peat",
+    "player_key":"koa peat",
+    "status":"Out",
+    "reason":"Edema",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Phoenix Suns",
+    "team_abbr":"PHX",
+    "player":"Mark Williams",
+    "player_key":"mark williams",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftShoulderSurgery",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Minnesota Timberwolves",
+    "team_abbr":"MIN",
+    "player":"Joan Beringer",
+    "player_key":"joan beringer",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftKneeSprain",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Minnesota Timberwolves",
+    "team_abbr":"MIN",
+    "player":"Jaylen Clark",
+    "player_key":"jaylen clark",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightHamstringStrain",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Minnesota Timberwolves",
+    "team_abbr":"MIN",
+    "player":"Anthony Edwards",
+    "player_key":"anthony edwards",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightKnee Arthroscopy",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Minnesota Timberwolves",
+    "team_abbr":"MIN",
+    "player":"Bones Hyland",
+    "player_key":"bones hyland",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightAnkleSprain",
+    "report_time":"2026-12-28T17:30:00"
+  },
+  {
+    "game_date":"2026-12-28",
+    "team":"Minnesota Timberwolves",
+    "team_abbr":"MIN",
+    "player":"Jonathan Kuminga",
+    "player_key":"jonathan kuminga",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightShoulderSprain",
+    "report_time":"2026-12-28T17:30:00"
   }
 ]

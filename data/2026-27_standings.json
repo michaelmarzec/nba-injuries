@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "full_season": false,
   "teams": [
     {
@@ -10,16 +10,16 @@
       "gp": 34
     },
     {
-      "abbr": "LAL",
+      "abbr": "BOS",
       "wins": 24,
       "losses": 8,
       "gp": 32
     },
     {
-      "abbr": "BOS",
-      "wins": 23,
+      "abbr": "LAL",
+      "wins": 24,
       "losses": 8,
-      "gp": 31
+      "gp": 32
     },
     {
       "abbr": "HOU",
@@ -34,16 +34,16 @@
       "gp": 34
     },
     {
+      "abbr": "MIN",
+      "wins": 22,
+      "losses": 12,
+      "gp": 34
+    },
+    {
       "abbr": "PHI",
       "wins": 21,
       "losses": 11,
       "gp": 32
-    },
-    {
-      "abbr": "MIN",
-      "wins": 21,
-      "losses": 12,
-      "gp": 33
     },
     {
       "abbr": "MIA",
@@ -64,13 +64,13 @@
       "gp": 32
     },
     {
-      "abbr": "DEN",
+      "abbr": "ATL",
       "wins": 18,
-      "losses": 12,
-      "gp": 30
+      "losses": 13,
+      "gp": 31
     },
     {
-      "abbr": "ATL",
+      "abbr": "DEN",
       "wins": 18,
       "losses": 13,
       "gp": 31
@@ -94,12 +94,6 @@
       "gp": 32
     },
     {
-      "abbr": "GSW",
-      "wins": 16,
-      "losses": 16,
-      "gp": 32
-    },
-    {
       "abbr": "NYK",
       "wins": 16,
       "losses": 16,
@@ -107,15 +101,21 @@
     },
     {
       "abbr": "PHX",
-      "wins": 15,
+      "wins": 16,
       "losses": 16,
-      "gp": 31
+      "gp": 32
+    },
+    {
+      "abbr": "GSW",
+      "wins": 16,
+      "losses": 17,
+      "gp": 33
     },
     {
       "abbr": "CLE",
       "wins": 15,
-      "losses": 17,
-      "gp": 32
+      "losses": 18,
+      "gp": 33
     },
     {
       "abbr": "IND",
@@ -137,9 +137,9 @@
     },
     {
       "abbr": "TOR",
-      "wins": 12,
+      "wins": 13,
       "losses": 19,
-      "gp": 31
+      "gp": 32
     },
     {
       "abbr": "BKN",
@@ -162,8 +162,8 @@
     {
       "abbr": "NOP",
       "wins": 8,
-      "losses": 25,
-      "gp": 33
+      "losses": 26,
+      "gp": 34
     },
     {
       "abbr": "LAC",

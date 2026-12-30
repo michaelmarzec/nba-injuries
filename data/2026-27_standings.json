@@ -1,13 +1,19 @@
 {
   "season": "2026-27",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "full_season": false,
   "teams": [
     {
       "abbr": "SAS",
-      "wins": 28,
+      "wins": 29,
       "losses": 6,
-      "gp": 34
+      "gp": 35
+    },
+    {
+      "abbr": "LAL",
+      "wins": 25,
+      "losses": 8,
+      "gp": 33
     },
     {
       "abbr": "BOS",
@@ -16,22 +22,16 @@
       "gp": 32
     },
     {
-      "abbr": "LAL",
-      "wins": 24,
-      "losses": 8,
+      "abbr": "HOU",
+      "wins": 22,
+      "losses": 10,
       "gp": 32
     },
     {
-      "abbr": "HOU",
+      "abbr": "PHI",
       "wins": 22,
-      "losses": 9,
-      "gp": 31
-    },
-    {
-      "abbr": "MEM",
-      "wins": 22,
-      "losses": 12,
-      "gp": 34
+      "losses": 11,
+      "gp": 33
     },
     {
       "abbr": "MIN",
@@ -40,22 +40,28 @@
       "gp": 34
     },
     {
-      "abbr": "PHI",
-      "wins": 21,
+      "abbr": "MEM",
+      "wins": 22,
+      "losses": 13,
+      "gp": 35
+    },
+    {
+      "abbr": "DAL",
+      "wins": 20,
       "losses": 11,
-      "gp": 32
+      "gp": 31
     },
     {
       "abbr": "MIA",
       "wins": 20,
-      "losses": 12,
-      "gp": 32
+      "losses": 13,
+      "gp": 33
     },
     {
-      "abbr": "DAL",
+      "abbr": "ATL",
       "wins": 19,
-      "losses": 11,
-      "gp": 30
+      "losses": 13,
+      "gp": 32
     },
     {
       "abbr": "DET",
@@ -64,10 +70,10 @@
       "gp": 32
     },
     {
-      "abbr": "ATL",
-      "wins": 18,
-      "losses": 13,
-      "gp": 31
+      "abbr": "OKC",
+      "wins": 19,
+      "losses": 14,
+      "gp": 33
     },
     {
       "abbr": "DEN",
@@ -76,19 +82,13 @@
       "gp": 31
     },
     {
-      "abbr": "OKC",
+      "abbr": "POR",
       "wins": 18,
-      "losses": 14,
-      "gp": 32
+      "losses": 15,
+      "gp": 33
     },
     {
       "abbr": "ORL",
-      "wins": 17,
-      "losses": 14,
-      "gp": 31
-    },
-    {
-      "abbr": "POR",
       "wins": 17,
       "losses": 15,
       "gp": 32
@@ -119,21 +119,21 @@
     },
     {
       "abbr": "IND",
+      "wins": 15,
+      "losses": 18,
+      "gp": 33
+    },
+    {
+      "abbr": "CHA",
       "wins": 14,
       "losses": 18,
       "gp": 32
     },
     {
-      "abbr": "CHA",
-      "wins": 13,
-      "losses": 18,
-      "gp": 31
-    },
-    {
       "abbr": "CHI",
       "wins": 13,
-      "losses": 18,
-      "gp": 31
+      "losses": 19,
+      "gp": 32
     },
     {
       "abbr": "TOR",
@@ -144,8 +144,8 @@
     {
       "abbr": "BKN",
       "wins": 12,
-      "losses": 20,
-      "gp": 32
+      "losses": 21,
+      "gp": 33
     },
     {
       "abbr": "WAS",
@@ -168,20 +168,20 @@
     {
       "abbr": "LAC",
       "wins": 6,
-      "losses": 25,
-      "gp": 31
+      "losses": 26,
+      "gp": 32
     },
     {
       "abbr": "MIL",
       "wins": 5,
-      "losses": 28,
-      "gp": 33
+      "losses": 29,
+      "gp": 34
     },
     {
       "abbr": "SAC",
       "wins": 4,
-      "losses": 26,
-      "gp": 30
+      "losses": 27,
+      "gp": 31
     }
   ]
 }

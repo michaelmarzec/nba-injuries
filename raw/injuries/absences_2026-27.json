@@ -24518,5 +24518,295 @@
     "status":"Out",
     "reason":"Injury\/Illness-RightFootSurgery",
     "report_time":"2026-12-29T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Chicago Bulls",
+    "team_abbr":"CHI",
+    "player":"Jalen Smith",
+    "player_key":"jalen smith",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftCalfStrain",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Golden State Warriors",
+    "team_abbr":"GSW",
+    "player":"Jimmy ButlerIII",
+    "player_key":"jimmy butler",
+    "status":"Out",
+    "reason":"Surgery Injury\/Illness-RightKneeContusion",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"New Orleans Pelicans",
+    "team_abbr":"NOP",
+    "player":"Saddiq Bey",
+    "player_key":"saddiq bey",
+    "status":"Out",
+    "reason":"Injury\/Illness-Illness",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"New Orleans Pelicans",
+    "team_abbr":"NOP",
+    "player":"Michael Porter Jr.",
+    "player_key":"michael porter",
+    "status":"Out",
+    "reason":"Injury\/Illness-Illness",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Detroit Pistons",
+    "team_abbr":"DET",
+    "player":"John Collins",
+    "player_key":"john collins",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftAnkleSprain Injury\/Illness-RightKnee",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Detroit Pistons",
+    "team_abbr":"DET",
+    "player":"Cade Cunningham",
+    "player_key":"cade cunningham",
+    "status":"Out",
+    "reason":"Tendinopathy Injury\/Illness-RightHamstringInjury",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Detroit Pistons",
+    "team_abbr":"DET",
+    "player":"Taurean Prince",
+    "player_key":"taurean prince",
+    "status":"Out",
+    "reason":"Arthroscopy",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
+    "player":"Justin Champagnie",
+    "player_key":"justin champagnie",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightFootSurgery",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
+    "player":"Kyshawn George",
+    "player_key":"kyshawn george",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightGroinStrain",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
+    "player":"Will Riley",
+    "player_key":"will riley",
+    "status":"Out",
+    "reason":"Injury\/Illness-Migraine",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
+    "player":"Tristan Vukcevic",
+    "player_key":"tristan vukcevic",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftHipImpingement Injury\/Illness-LeftACLRepair\/",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Washington Wizards",
+    "team_abbr":"WAS",
+    "player":"Jamir Watkins",
+    "player_key":"jamir watkins",
+    "status":"Out",
+    "reason":"Surgery",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Toronto Raptors",
+    "team_abbr":"TOR",
+    "player":"Scottie Barnes",
+    "player_key":"scottie barnes",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightKneeStrain Injury\/Illness-RightShin\/Tibia",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Toronto Raptors",
+    "team_abbr":"TOR",
+    "player":"Trayce Jackson-Davis",
+    "player_key":"trayce jackson-davis",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftAnkleSprain",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Toronto Raptors",
+    "team_abbr":"TOR",
+    "player":"Kawhi Leonard",
+    "player_key":"kawhi leonard",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftKneeSurgery",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Boston Celtics",
+    "team_abbr":"BOS",
+    "player":"Devin Carter",
+    "player_key":"devin carter",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightWristSprain",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"New York Knicks",
+    "team_abbr":"NYK",
+    "player":"Mohamed Diawara",
+    "player_key":"mohamed diawara",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftCalfStrain",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"New York Knicks",
+    "team_abbr":"NYK",
+    "player":"Miles McBride",
+    "player_key":"miles mcbride",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftAthleticPubalgia",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Utah Jazz",
+    "team_abbr":"UTA",
+    "player":"Josh Green",
+    "player_key":"josh green",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightAnkleSprain",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Utah Jazz",
+    "team_abbr":"UTA",
+    "player":"Jusuf Nurkic",
+    "player_key":"jusuf nurkic",
+    "status":"Out",
+    "reason":"InjuryManagement",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Utah Jazz",
+    "team_abbr":"UTA",
+    "player":"Darryn Peterson",
+    "player_key":"darryn peterson",
+    "status":"Out",
+    "reason":"Injury\/Illness-RightAdductorStrain Injury\/Illness-LeftAnkle",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Philadelphia 76ers",
+    "team_abbr":"PHI",
+    "player":"Joel Embiid",
+    "player_key":"joel embiid",
+    "status":"Out",
+    "reason":"Sprain\/BoneBruiseInjury Management Injury\/Illness-RightAchillesTendon",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Philadelphia 76ers",
+    "team_abbr":"PHI",
+    "player":"Ariel Hukporti",
+    "player_key":"ariel hukporti",
+    "status":"Out",
+    "reason":"Rupture\/Tear Injury\/Illness-LowBack\/Sciatica",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Philadelphia 76ers",
+    "team_abbr":"PHI",
+    "player":"LeBron James",
+    "player_key":"lebron james",
+    "status":"Out",
+    "reason":"Management Injury\/Illness-LeftKneeTendon",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Phoenix Suns",
+    "team_abbr":"PHX",
+    "player":"Dillon Brooks",
+    "player_key":"dillon brooks",
+    "status":"Out",
+    "reason":"Strain Injury\/Illness-LeftAnkleBoney",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Phoenix Suns",
+    "team_abbr":"PHX",
+    "player":"Koa Peat",
+    "player_key":"koa peat",
+    "status":"Out",
+    "reason":"Edema",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Phoenix Suns",
+    "team_abbr":"PHX",
+    "player":"Mark Williams",
+    "player_key":"mark williams",
+    "status":"Out",
+    "reason":"Injury\/Illness-LeftShoulderSurgery",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Houston Rockets",
+    "team_abbr":"HOU",
+    "player":"Fred VanVleet",
+    "player_key":"fred vanvleet",
+    "status":"Out",
+    "reason":"Management Injury\/Illness-RightACLRepair\/",
+    "report_time":"2026-12-30T17:30:00"
+  },
+  {
+    "game_date":"2026-12-30",
+    "team":"Golden State Warriors",
+    "team_abbr":"GSW",
+    "player":"Stephen Curry",
+    "player_key":"stephen curry",
+    "status":"Out",
+    "reason":"\/BoneBruise",
+    "report_time":"2026-12-30T17:30:00"
   }
 ]
